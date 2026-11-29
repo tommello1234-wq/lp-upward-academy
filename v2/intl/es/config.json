@@ -11,7 +11,7 @@
     "core/roleta.js",
     "core/funil.js"
   ],
-  "checkoutUrl": "https://pay.hotmart.com/R108605886E",
+  "checkoutUrl": "https://pay.hotmart.com/R108605886E?checkoutMode=10",
   "pixel": "1158438137073176",
   "price": 27,
   "currencySymbol": "US$ "

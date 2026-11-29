@@ -1,10 +1,10 @@
 {
   "version": "2.0.0",
   "css": "wdf.09e27223d3.css",
-  "js": "wdf.a45bb206eb.js",
+  "js": "wdf.b4b365c3ae.js",
   "gzip": {
     "css": 27538,
-    "js": 37052
+    "js": 37238
   },
   "sections": [
     "hero",
@@ -23,5 +23,5 @@
     "footer"
   ],
   "minified": true,
-  "builtAt": "2026-11-28T14:31:02.723Z"
+  "builtAt": "2026-11-29T22:10:49.340Z"
 }

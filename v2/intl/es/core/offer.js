@@ -4,7 +4,7 @@
 const WDF = window.WDF, core = WDF.core, d = document;
 
 const OFFER = /*OFFER*/{
-  "checkoutUrl": "https://pay.hotmart.com/R108605886E",
+  "checkoutUrl": "https://pay.hotmart.com/R108605886E?checkoutMode=10",
   "currency": "USD",
   "currencySymbol": "US$ ",
   "installments": null,
@@ -94,14 +94,14 @@ if (sum !== OFFER.anchor) console.error('[WDF] OFFER: soma dos itens (' + sum + 
 /* repasse de parâmetros ao checkout — função pura (WDF.debug.forward); só é APLICADA com OFFER.forwardParams */
 const FWD = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'src', 'sck'];
 function forward(search) {
-  let q; try { q = new URLSearchParams(search || ''); } catch (e) { return OFFER.checkoutUrl; }
-  const out = new URLSearchParams();
+  // 29/11: o link da Hotmart já tem "?checkoutMode=10" (abre o checkout com o bump); por isso new URL + set, nunca + '?'
+  let q, u; try { q = new URLSearchParams(search || ''); u = new URL(OFFER.checkoutUrl); } catch (e) { return OFFER.checkoutUrl; }
+  const vistos = new Set();
   q.forEach((v, k) => {
-    if (!FWD.includes(k) || out.has(k) || !v) return;
-    if (v.length <= (k === 'fbclid' ? 500 : 200)) out.set(k, v);
+    if (!FWD.includes(k) || vistos.has(k) || !v) return;
+    if (v.length <= (k === 'fbclid' ? 500 : 200)) { u.searchParams.set(k, v); vistos.add(k); }
   });
-  const s = out.toString();
-  return s ? OFFER.checkoutUrl + '?' + s : OFFER.checkoutUrl;
+  return u.toString();
 }
 
 WDF.offer = OFFER;
@@ -115,16 +115,32 @@ core.forward = forward;
 function hotmartUrl(href) {
   let u, q;
   try { u = new URL(forward(window.location.search)); q = new URLSearchParams(window.location.search); } catch (e) { return href; }
-  const corta = (s) => String(s).slice(0, 200);
-  if (!u.searchParams.get('src') && q.get('utm_content')) u.searchParams.set('src', corta(q.get('utm_content')));
-  if (!u.searchParams.get('sck') && q.get('utm_campaign')) u.searchParams.set('sck', corta(q.get('utm_campaign') + (q.get('utm_term') ? '__' + q.get('utm_term') : '')));
-  return u.searchParams.toString() ? u.toString() : href;
+  // sem UTM na URL desta visita (ex.: o anúncio em inglês não manda src/sck), vale a 1ª origem guardada pelo track.js
+  let acq = {};
+  try { acq = JSON.parse(window.localStorage.getItem('upw_acquisition_v1') || '{}') || {}; } catch (_) { /* sem storage */ }
+  const utm = (k) => q.get(k) || acq[k] || '';
+  const limpa = (s) => String(s).replace(/[^A-Za-z0-9_-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 200);
+  if (!u.searchParams.get('src') && utm('utm_content')) u.searchParams.set('src', limpa(utm('utm_content')));
+  if (!u.searchParams.get('sck') && utm('utm_campaign')) u.searchParams.set('sck', limpa(utm('utm_campaign') + (utm('utm_term') ? '__' + utm('utm_term') : '')));
+  return u.toString();
 }
+const ehHotmart = (a) => { try { return /(^|\.)hotmart\.com$/.test(new URL(a.href).hostname); } catch (_) { return false; } };
 d.addEventListener('click', (e) => {
   const a = e.target && e.target.closest && e.target.closest('a[data-checkout]');
-  if (!a || !/(^|\.)hotmart\.com$/.test((() => { try { return new URL(a.href).hostname; } catch (_) { return ''; } })())) return;
+  if (!a || !ehHotmart(a)) return;
   a.href = hotmartUrl(a.href);
 }, true);
+/* xcod (29/11, pedido do dono via Tráfego): a Hotmart ignora o client_reference_id e devolve só o xcod na venda
+   (purchase.origin.xcod). Na fase de bolha, depois do track.js (captura) pôr o client_reference_id=j_<uuid>, o mesmo
+   código vai também em xcod, e o lead tracker liga venda → visita → anúncio. Não toca no Pixel nem no track.js. */
+d.addEventListener('click', (e) => {
+  try {
+    const a = e.target && e.target.closest && e.target.closest('a[data-checkout]');
+    if (!a || !ehHotmart(a)) return;
+    const u = new URL(a.href), j = u.searchParams.get('client_reference_id') || '';
+    if (/^j_[0-9a-f-]{36}$/.test(j)) { u.searchParams.set('xcod', j); a.href = u.toString(); }
+  } catch (_) { /* nunca impede o checkout */ }
+});
 core.hotmartUrl = hotmartUrl;
 core.offerText = offerText;
 core.offerSum = sum;
