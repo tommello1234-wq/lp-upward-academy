@@ -24,8 +24,8 @@
     <title>Oferta única · Desenvolvimento de Sistemas com IA | Upward Academy</title>
     <link rel="icon" href="/dds-oferta/assets/upward-icone-DZdji3lB.svg" type="image/svg+xml" />
     <style>html{background:#07060d}</style>
-    <script type="module" crossorigin src="/dds-oferta/assets/index-Cj_48_qH.js"></script>
-    <link rel="stylesheet" crossorigin href="/dds-oferta/assets/index-DNrGwrEs.css">
+    <script type="module" crossorigin src="/dds-oferta/assets/index-DFiIgX-R.js"></script>
+    <link rel="stylesheet" crossorigin href="/dds-oferta/assets/index-2M9Jnbsx.css">
   </head>
   <body>
     <div class="aprovado" role="status">
@@ -249,7 +249,12 @@
               </button>
               <p class="oferta__erro" data-u="erro" role="alert" hidden></p>
               <button class="btn btn--secundario oferta__pix-btn" type="button" data-u="ir-pix" hidden>Pagar no Pix</button>
-              <button class="oferta__outro-meio" type="button" data-u="prefiro-pix" hidden>Prefiro pagar no Pix</button>
+              <!-- cartão novo (contrato v3): quem comprou no Pix paga no cartão; quem tem cartão salvo pode usar outro -->
+              <button class="btn btn--secundario oferta__cartao-novo" type="button" data-u="cartao-novo" hidden>Pagar no cartão</button>
+              <div class="oferta__outros-meios">
+                <button class="oferta__outro-meio" type="button" data-u="prefiro-pix" hidden>Prefiro pagar no Pix</button>
+                <button class="oferta__outro-meio" type="button" data-u="outro-cartao" hidden>Usar outro cartão</button>
+              </div>
 
               <p class="oferta__garantia">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 19 6v5.4c0 4.3-2.9 7.9-7 9.4-4.1-1.5-7-5.1-7-9.4V6l7-2.8Z" /><path d="m9 12.1 2.1 2.1 4-4.2" /></svg>
@@ -269,6 +274,9 @@
               </div>
               <p class="pix__espera"><span class="ponto-vivo ponto-vivo--acento" aria-hidden="true"></span>Esperando o pagamento…</p>
               <button class="oferta__outro-meio" type="button" data-u="voltar-cartao" hidden>Voltar para o cartão</button>
+              <button class="oferta__outro-meio" type="button" data-u="pix-cartao-novo" hidden>Prefiro pagar no cartão</button>
+              <p class="pix__nota" data-u="pix-nota" hidden>Ao pagar no cartão, o Pix gerado antes deixa de valer.</p>
+              <p class="oferta__erro" data-u="pix-erro" role="alert" hidden></p>
             </div>
 
             <!-- aprovado -->
@@ -289,6 +297,16 @@
                 <span class="btn__rotulo">Ir para a área</span>
                 <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </a>
+            </div>
+
+            <!-- falha passageira (rede ou 'erro' no info): NÃO é "indisponível"; dá para tentar de novo (contrato v3) -->
+            <div class="painel painel--erro">
+              <p class="painel__titulo">Não conseguimos carregar a oferta agora.</p>
+              <p class="texto">Pode ser a internet. Tente de novo em instantes.</p>
+              <button class="btn btn--primario btn--grande" type="button" data-u="tentar-de-novo">
+                <span class="btn__rotulo">Tentar de novo</span>
+                <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7" /></svg></span>
+              </button>
             </div>
 
             <!-- oferta indisponível (código inválido, expirado, usado, já tem o curso) -->
