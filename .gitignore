@@ -71,3 +71,8 @@ ads-media/
 !black-combo/
 !black-combo/assets/
 !black-combo/assets/*.mp4
+
+# Upsell do Desenvolvimento de Sistemas (/dds-oferta, 29/11/2026): vídeo da página da KS Ótica no case.
+!dds-oferta/
+!dds-oferta/assets/
+!dds-oferta/assets/*.mp4
