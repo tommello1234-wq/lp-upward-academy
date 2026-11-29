@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // O código de uso único chega no fragmento (#u=…). Ler e LIMPAR da barra antes de qualquer outra coisa,
+      // para ele não ficar no histórico nem ir em referer. Guardado na aba (sessionStorage) para sobreviver a um F5.
+      (function () {
+        var c = '';
+        try {
+          var m = /(?:^|[#&])u=([^&]+)/.exec(location.hash || '');
+          if (m) c = decodeURIComponent(m[1]);
+          if (m) history.replaceState(null, '', location.pathname + location.search);
+          if (c) sessionStorage.setItem('dds_upsell_u', c);
+          else c = sessionStorage.getItem('dds_upsell_u') || '';
+        } catch (e) {}
+        window.__upsellCodigo = c;
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#07060d" />
+    <title>Oferta única · Desenvolvimento de Sistemas com IA | Upward Academy</title>
+    <link rel="icon" href="/dds-oferta/assets/upward-icone-DZdji3lB.svg" type="image/svg+xml" />
+    <style>html{background:#07060d}</style>
+    <script type="module" crossorigin src="/dds-oferta/assets/index-f6Fcw54B.js"></script>
+    <link rel="stylesheet" crossorigin href="/dds-oferta/assets/index-BzmOL8Fe.css">
+  </head>
+  <body>
+    <div class="aprovado" role="status">
+      <span class="aprovado__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" /></svg></span>
+      <span><b>Pagamento aprovado:</b> seu acesso ao Web Designer do Futuro já está liberado.</span>
+    </div>
+
+    <main>
+      <!-- 1 · topo + vídeo -->
+      <section class="topo">
+        <div class="topo__luz" aria-hidden="true"></div>
+        <div class="miolo">
+          <p class="rotulo">Oferta única <b>· só nesta página</b></p>
+          <h1 class="titulo titulo--hero topo__titulo">Antes de entrar, me dá <em>um minuto.</em></h1>
+          <p class="texto texto--lead topo__sub">Quem compra a página quase sempre volta pedindo um sistema. Veja como vender os dois.</p>
+
+          <div class="video" id="video">
+            <!-- Vídeo da sessão Criativos e vídeos (16:9, ~1 min). Quando chegar: <video controls playsinline preload="metadata" poster="…"><source src="…mp4" type="video/mp4"></video> no lugar do .video__espera -->
+            <div class="video__espera">
+              <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" /></svg></span>
+              <span class="mono">Vídeo · 1 min</span>
+            </div>
+          </div>
+
+          <a class="btn btn--primario btn--grande topo__botao" href="#oferta">
+            <span class="btn__rotulo">Sim, quero adicionar</span>
+            <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" /></svg></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 2 · quem compra a página volta pedindo mais -->
+      <section class="bloco">
+        <div class="miolo">
+          <p class="rotulo">O próximo pedido</p>
+          <h2 class="titulo titulo--medio">Quem compra a página <em>volta pedindo mais.</em></h2>
+          <p class="texto">Você vai aprender a vender páginas. E é aí que começa:</p>
+
+          <ul class="pedidos">
+            <li class="pedido">
+              <span class="pedido__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="3" /><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3" /></svg></span>
+              <span class="pedido__quem">Dentista</span>
+              <span class="pedido__o-que">quer agenda online.</span>
+            </li>
+            <li class="pedido">
+              <span class="pedido__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="3" /><path d="M3.5 9h17M9 9v11M12.5 13h4.5M12.5 16.5h3" /></svg></span>
+              <span class="pedido__quem">Advogado</span>
+              <span class="pedido__o-que">quer um painel para organizar os clientes.</span>
+            </li>
+            <li class="pedido">
+              <span class="pedido__icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M21 19H3" /></svg></span>
+              <span class="pedido__quem">Loja</span>
+              <span class="pedido__o-que">quer um CRM para não perder venda.</span>
+            </li>
+          </ul>
+
+          <p class="frase">Isso é <strong>sistema</strong>. E sistema se vende por bem mais do que uma página. Hoje dá para construir com IA, sem ser programador.</p>
+        </div>
+      </section>
+
+      <!-- 3 · o caso da ótica -->
+      <section class="bloco bloco--faixa">
+        <div class="miolo">
+          <p class="rotulo">Foi assim comigo</p>
+          <h2 class="titulo titulo--medio">Primeiro a página. <em>Depois o sistema.</em></h2>
+
+          <div class="caso">
+            <div class="caso__marca">
+              <span class="caso__logo"><img src="/dds-oferta/assets/case-ksotica-CFuPvvdf.svg" alt="" width="30" height="29" /></span>
+              <span><strong>KS Ótica</strong><small>rede com 6 lojas</small></span>
+            </div>
+            <ol class="caso__passos">
+              <li class="caso__passo">
+                <span class="mono caso__n">01</span>
+                <span class="caso__o-que">A página de um produto</span>
+                <span class="caso__valor">R$ 3.000</span>
+              </li>
+              <li class="caso__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></li>
+              <li class="caso__passo caso__passo--forte">
+                <span class="mono caso__n">02</span>
+                <span class="caso__o-que">O sistema inteiro da rede</span>
+                <span class="caso__valor">R$ 18.000</span>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · o que você leva -->
+      <section class="bloco">
+        <div class="miolo">
+          <p class="rotulo">O que você leva</p>
+          <h2 class="titulo titulo--medio">Do pedido do cliente <em>ao sistema no ar.</em></h2>
+
+          <div class="capas" aria-hidden="true">
+            <img src="/dds-oferta/assets/capa-01-vibe-coding-360-DQyAA-fn.webp" alt="" width="360" height="540" loading="lazy" decoding="async" />
+            <img src="/dds-oferta/assets/capa-02-primeiro-sistema-360-NO5CINic.webp" alt="" width="360" height="540" loading="lazy" decoding="async" />
+            <img src="/dds-oferta/assets/capa-03-configuracoes-360-BhfH48io.webp" alt="" width="360" height="540" loading="lazy" decoding="async" />
+            <img src="/dds-oferta/assets/capa-04-area-de-membros-360-0yttWmZ4.webp" alt="" width="360" height="540" loading="lazy" decoding="async" />
+          </div>
+
+          <ul class="leva">
+            <li><b>Desenvolvimento de Sistemas com IA:</b> o caminho todo, do pedido do cliente ao sistema no ar. 4 módulos e 18 aulas no ar.</li>
+            <li><b>As skills prontas que o Tom usa:</b> escopo, visual, pagamento, checkout, segurança e LGPD.</li>
+            <li><b>Bônus: reuniões reais com cliente</b>, da primeira conversa ao alinhamento do projeto.</li>
+            <li><b>SaaS e CRM</b> entram no seu acesso quando forem lançados.</li>
+            <li><b>Acesso vitalício</b>, na mesma área do Web Designer do Futuro.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 5 · oferta (o preço e o pagamento vêm da função da área; o HTML traz o preço combinado como reserva) -->
+      <section class="bloco oferta" id="oferta">
+        <div class="miolo">
+          <div class="cartao-oferta" data-estado="carregando">
+            <div class="cartao-oferta__luz" aria-hidden="true"></div>
+
+            <!-- oferta aberta -->
+            <div class="painel painel--oferta">
+              <p class="oferta__ancora">Sozinho, o treinamento é vendido por <s>R$ 997</s>.</p>
+              <p class="oferta__rotulo">Só nesta página, sai por</p>
+              <p class="oferta__preco" data-u="preco">R$ 497</p>
+              <p class="oferta__depois">Se quiser comprar depois, vai poder, mas pelo preço normal.</p>
+
+              <div class="pagamento" data-u="pagamento" hidden>
+                <!-- cartão: final + parcelas; Pix: só o valor -->
+                <p class="pagamento__cartao" data-u="cartao" hidden>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3" /><path d="M2.5 10h19M6 15h4" /></svg>
+                  <span>No cartão final <b data-u="final">0000</b></span>
+                </p>
+                <label class="pagamento__parcelas" data-u="parcelas-campo" hidden>
+                  <span class="sr-only">Parcelas</span>
+                  <select data-u="parcelas"></select>
+                </label>
+                <p class="pagamento__pix" data-u="pix-valor" hidden>
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 9-9 9-9-9z" /><path d="m8.5 12 3.5 3.5 3.5-3.5L12 8.5z" /></svg>
+                  <span data-u="pix-texto">R$ 497 no Pix</span>
+                </p>
+              </div>
+
+              <p class="oferta__instrucao">É só clicar no botão abaixo e finalizar a sua compra.</p>
+
+              <button class="btn btn--primario btn--grande oferta__botao" type="button" data-u="comprar">
+                <span class="btn__rotulo">Sim, quero adicionar</span>
+                <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </button>
+              <p class="oferta__erro" data-u="erro" role="alert" hidden></p>
+              <button class="btn btn--secundario oferta__pix-btn" type="button" data-u="ir-pix" hidden>Pagar no Pix</button>
+
+              <p class="oferta__garantia">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 19 6v5.4c0 4.3-2.9 7.9-7 9.4-4.1-1.5-7-5.1-7-9.4V6l7-2.8Z" /><path d="m9 12.1 2.1 2.1 4-4.2" /></svg>
+                <span><strong>7 dias de garantia.</strong> Se não for para você, devolvemos 100%.</span>
+              </p>
+            </div>
+
+            <!-- Pix: QR + copia e cola -->
+            <div class="painel painel--pix">
+              <p class="painel__titulo">Pague com Pix</p>
+              <p class="texto">Escaneie o QR ou copie o código. A tela atualiza sozinha quando o pagamento cair.</p>
+              <img class="pix__qr" data-u="pix-qr" alt="QR code do Pix" width="220" height="220" />
+              <p class="pix__valor" data-u="pix-total"></p>
+              <div class="pix__copia">
+                <input type="text" readonly data-u="pix-codigo" aria-label="Código Pix copia e cola" />
+                <button class="btn btn--claro" type="button" data-u="copiar">Copiar código</button>
+              </div>
+              <p class="pix__espera"><span class="ponto-vivo ponto-vivo--acento" aria-hidden="true"></span>Esperando o pagamento…</p>
+            </div>
+
+            <!-- aprovado -->
+            <div class="painel painel--ok">
+              <span class="painel__check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7" /></svg></span>
+              <p class="painel__titulo">Pronto! O Desenvolvimento de Sistemas já está na sua área.</p>
+              <a class="btn btn--primario btn--grande" href="https://app.upwardacademy.com.br/app">
+                <span class="btn__rotulo">Ir para a área</span>
+                <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
+            </div>
+
+            <!-- cartão em análise -->
+            <div class="painel painel--analise">
+              <p class="painel__titulo">Seu pagamento está em análise.</p>
+              <p class="texto" data-u="analise-texto">Assim que aprovar, o curso aparece na sua área.</p>
+              <a class="btn btn--primario btn--grande" href="https://app.upwardacademy.com.br/app">
+                <span class="btn__rotulo">Ir para a área</span>
+                <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
+            </div>
+
+            <!-- oferta indisponível (código inválido, expirado, usado, já tem o curso) -->
+            <div class="painel painel--fora">
+              <p class="painel__titulo">Esta oferta não está mais disponível.</p>
+              <a class="btn btn--primario btn--grande" href="https://app.upwardacademy.com.br/app">
+                <span class="btn__rotulo">Ir para a minha área</span>
+                <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+              </a>
+            </div>
+          </div>
+
+          <a class="recusar" href="https://app.upwardacademy.com.br/app" data-u="recusar">Não, obrigado. Quero ir para a minha área →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="rodape">
+      <img src="/dds-oferta/assets/upward-logo-DHPXwi1Z.svg" alt="Upward Academy" width="120" height="22" />
+      <p class="mono">© 2026 Upward Academy</p>
+    </footer>
+
+  </body>
+</html>
