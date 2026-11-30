@@ -1,0 +1,46 @@
+{
+ "src": "julio-f0.png",
+ "blocks": [
+  {
+   "id": "j1",
+   "x": 70,
+   "base1": 539,
+   "pitch": 20,
+   "n_old": 2,
+   "width": 628,
+   "font": "system-ui",
+   "size": 15,
+   "ls": 0.12,
+   "color": "rgb(250,250,250)",
+   "erase": [
+    64,
+    521,
+    706,
+    569
+   ],
+   "fill": [
+    38,
+    38,
+    38
+   ],
+   "keep": [
+    [
+     648,
+     545,
+     707,
+     567
+    ]
+   ],
+   "ins_y": 545,
+   "ts_x0": 652,
+   "ts_extra": 16,
+   "blur": 0.35,
+   "text": {
+    "pt": "Boa noite pessoal. Como estão? Preciso de uma opinião sincera, críticas são bem vindas tb kkk",
+    "en": "Evening guys. How's everyone doing? I need an honest opinion, criticism is welcome too lol",
+    "es": "Buenas noches gente. ¿Cómo están? Necesito una opinión sincera, las críticas también son bienvenidas jaja"
+   },
+   "weight": 600
+  }
+ ]
+}

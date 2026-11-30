@@ -1,0 +1,314 @@
+{
+ "src": "../../../img/depoimento-01-anon.webp",
+ "dpr": 4,
+ "bolhas": [
+  {
+   "id": "b1",
+   "lado": "in",
+   "caixa": [
+    15,
+    0,
+    290,
+    68
+   ],
+   "costura": 240,
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "hora": [
+    254,
+    50,
+    279,
+    61
+   ],
+   "hora_inline": false,
+   "gap": 12.6,
+   "ts_extra": 16,
+   "wmax": 255.5,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 24.5,
+     "base1": 21.0,
+     "pitch": 17.5,
+     "n_old": 2,
+     "font": "-apple-system",
+     "size": 14,
+     "ls": 0,
+     "color": "rgb(255,255,255)",
+     "width": 255.5,
+     "erase": [
+      [
+       20,
+       5,
+       285,
+       46
+      ]
+     ],
+     "ins_y": 8,
+     "text": {
+      "pt": "Já fiz minha primeira página de vendas e vou subir hoje para a hospedagem",
+      "en": "Just finished my first sales page, uploading it to the hosting today",
+      "es": "Ya hice mi primera página de ventas y hoy la subo al hosting"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "lado": "out",
+   "caixa": [
+    138,
+    78,
+    416,
+    204
+   ],
+   "costura": 305,
+   "fill": [
+    37,
+    77,
+    57
+   ],
+   "hora": [
+    361,
+    185,
+    405,
+    197
+   ],
+   "hora_inline": false,
+   "gap": 11.8,
+   "ts_extra": 16,
+   "wmax": 255.5,
+   "principal": "r",
+   "blocos": [
+    {
+     "id": "q",
+     "x": 153.75,
+     "base1": 125.0,
+     "pitch": 17.5,
+     "n_old": 2,
+     "font": "-apple-system",
+     "size": 13.125,
+     "ls": 0,
+     "color": "rgb(205,212,210)",
+     "width": 249,
+     "pad_r": 0.25,
+     "fill": [
+      29,
+      61,
+      46
+     ],
+     "erase": [
+      [
+       150,
+       111,
+       406,
+       148
+      ]
+     ],
+     "ins_y": 113,
+     "text": {
+      "pt": "Já fiz minha primeira página de vendas e vou subir hoje para a hospedagem",
+      "en": "Just finished my first sales page, uploading it to the hosting today",
+      "es": "Ya hice mi primera página de ventas y hoy la subo al hosting"
+     },
+     "miolo": [
+      147,
+      410
+     ]
+    },
+    {
+     "id": "r",
+     "x": 147.5,
+     "base1": 175.0,
+     "pitch": 17.5,
+     "n_old": 1,
+     "font": "-apple-system",
+     "size": 14,
+     "ls": 0,
+     "color": "rgb(255,255,255)",
+     "width": 255.5,
+     "erase": [
+      [
+       146,
+       162,
+       400,
+       181
+      ]
+     ],
+     "ins_y": 163,
+     "text": {
+      "pt": "show, depois me manda pra eu ver",
+      "en": "nice, send it to me later so I can check it out",
+      "es": "genial, después me la mandas para verla"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lado": "in",
+   "caixa": [
+    14,
+    214,
+    268,
+    264
+   ],
+   "costura": 200,
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "hora": [
+    230,
+    245,
+    257,
+    256
+   ],
+   "hora_inline": false,
+   "gap": 12.6,
+   "ts_extra": 16,
+   "wmax": 255.5,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 24.5,
+     "base1": 234.5,
+     "pitch": 17.5,
+     "n_old": 1,
+     "font": "-apple-system",
+     "size": 14,
+     "ls": 0,
+     "color": "rgb(255,255,255)",
+     "width": 255.5,
+     "erase": [
+      [
+       20,
+       219,
+       262,
+       242
+      ]
+     ],
+     "ins_y": 220,
+     "text": {
+      "pt": "e já vendi uma hoje kkkk top demais",
+      "en": "and I already sold one today lol so sick",
+      "es": "y ya vendí una hoy jajaja buenísimo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lado": "in",
+   "caixa": [
+    13,
+    265,
+    250,
+    298
+   ],
+   "costura": 205,
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "hora": [
+    212,
+    279,
+    239,
+    292
+   ],
+   "hora_inline": true,
+   "gap": 12.6,
+   "ts_extra": 16,
+   "wmax": 255.5,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 24.75,
+     "base1": 285.5,
+     "pitch": 17.5,
+     "n_old": 1,
+     "font": "-apple-system",
+     "size": 14,
+     "ls": 0,
+     "color": "rgb(255,255,255)",
+     "width": 255.5,
+     "erase": [
+      [
+       20,
+       270,
+       209,
+       293
+      ]
+     ],
+     "ins_y": 271,
+     "text": {
+      "pt": "nem terminei o curso ainda",
+      "en": "haven't even finished the course yet",
+      "es": "y todavía ni terminé el curso"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "lado": "out",
+   "caixa": [
+    190,
+    309,
+    416,
+    340
+   ],
+   "costura": 300,
+   "fill": [
+    37,
+    77,
+    57
+   ],
+   "hora": [
+    361,
+    318,
+    406,
+    334
+   ],
+   "hora_inline": true,
+   "gap": 11.8,
+   "ts_extra": 16,
+   "wmax": 255.5,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 200.25,
+     "base1": 329.0,
+     "pitch": 17.5,
+     "n_old": 1,
+     "font": "-apple-system",
+     "size": 14,
+     "ls": 0,
+     "color": "rgb(255,255,255)",
+     "width": 255.5,
+     "erase": [
+      [
+       196,
+       314,
+       356,
+       336
+      ]
+     ],
+     "ins_y": 315,
+     "text": {
+      "pt": "ah garoto, boaa, isso ai",
+      "en": "that's my boy, niceee, that's it",
+      "es": "¡ese es mi chico! buenaaa, así se hace"
+     }
+    }
+   ]
+  }
+ ],
+ "css": "-webkit-font-smoothing:auto;font-variant-ligatures:none"
+}

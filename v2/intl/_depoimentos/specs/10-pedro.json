@@ -1,0 +1,125 @@
+{
+ "src": "../../../img/depoimentos/grupo-06-pedro.webp",
+ "dsf": 3,
+ "reducao": "bicubic",
+ "blocks": [
+  {
+   "id": "b1",
+   "x": 112.5,
+   "base1": 645.25,
+   "pitch": 47.5,
+   "n_old": 8,
+   "width": 646,
+   "font": "-apple-system",
+   "size": 36.7,
+   "ls": -1.3,
+   "css": "font-variation-settings:'opsz' 17",
+   "blur": 0.2,
+   "color": "rgb(255,255,255)",
+   "erase": [
+    106,
+    612,
+    768,
+    1000
+   ],
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "keep": [
+    [
+     686,
+     970,
+     766,
+     998
+    ]
+   ],
+   "ins_y": [
+    660,
+    940
+   ],
+   "ts_x0": 690,
+   "ts_extra": 28.5,
+   "text": {
+    "pt": "fala manoos .... boa tarde!\nsou novo por aqui ... comecei o curso recente!!!\nestou curtindo muito hein .... nem terminei e ja entreguei meu primeiro projeto\ndeem uma olhada no efeito que fiz que legal!!!",
+    "en": "what’s up guyss .... good afternoon!\nI’m new around here ... just started the course!!!\nreally loving it .... haven’t even finished and I already delivered my first project\ncheck out this effect I made, so cool!!!",
+    "es": "¿qué tal gente? .... ¡buenas tardes!\nsoy nuevo por aquí ... ¡¡¡empecé el curso hace poco!!!\nme está encantando .... ni lo terminé y ya entregué mi primer proyecto\n¡¡¡miren el efecto que hice, qué genial!!!"
+   },
+   "gutters": [
+    [
+     0,
+     87
+    ],
+    [
+     786,
+     792
+    ]
+   ]
+  }
+ ],
+ "fontes_parede": [
+  {
+   "src": "../../../img/depoimentos/grupo-07-aretz.webp",
+   "bloqueio": []
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-09-emerson.webp",
+   "bloqueio": [
+    [
+     90,
+     70,
+     330,
+     305
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-10-mariana1.webp",
+   "bloqueio": [
+    [
+     95,
+     70,
+     330,
+     305
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-12-fabiano2.webp",
+   "bloqueio": [
+    [
+     85,
+     0,
+     500,
+     850
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-13-fabiano1.webp",
+   "bloqueio": [
+    [
+     95,
+     65,
+     330,
+     305
+    ],
+    [
+     95,
+     690,
+     330,
+     925
+    ]
+   ]
+  }
+ ],
+ "bloqueio_parede": [
+  [
+   85,
+   0,
+   792,
+   590
+  ]
+ ]
+}

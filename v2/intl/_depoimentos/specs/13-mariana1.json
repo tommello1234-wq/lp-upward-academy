@@ -1,0 +1,138 @@
+{
+ "src": "../../../img/depoimentos/grupo-10-mariana1.webp",
+ "dsf": 3,
+ "reducao": "bicubic",
+ "imgs": {
+  "mt": {
+   "rect": [
+    253,
+    404,
+    476,
+    460
+   ],
+   "base": 444.5,
+   "ml": -6.42,
+   "mr": -1.5
+  }
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "x": 112.5,
+   "base1": 349.5,
+   "pitch": 47.5,
+   "n_old": 5,
+   "width": 646,
+   "font": "-apple-system",
+   "size": 36.7,
+   "ls": -1.3,
+   "css": "font-variation-settings:'opsz' 17",
+   "blur": 0.2,
+   "color": "rgb(255,255,255)",
+   "erase": [
+    106,
+    316,
+    768,
+    562
+   ],
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "keep": [
+    [
+     688,
+     532,
+     766,
+     560
+    ]
+   ],
+   "ins_y": [
+    370,
+    505
+   ],
+   "ts_x0": 690,
+   "ts_extra": 28.5,
+   "text": {
+    "pt": "Boa noite pessoal! Esse é o meu primeiro site, fiz de teste assistindo as aulas do [[mt]], vocês podem dar uma olhadinha e me dar feedbacks?",
+    "en": "Good evening everyone! This is my first site, I made it as a test while watching [[mt]]’s lessons, could you take a quick look and give me some feedback?",
+    "es": "¡Buenas noches gente! Este es mi primer sitio, lo hice de prueba viendo las clases de [[mt]], ¿pueden echarle un vistazo y darme feedback?"
+   },
+   "gutters": [
+    [
+     0,
+     87
+    ],
+    [
+     787,
+     792
+    ]
+   ]
+  }
+ ],
+ "fontes_parede": [
+  {
+   "src": "../../../img/depoimentos/grupo-06-pedro.webp",
+   "bloqueio": [
+    [
+     85,
+     0,
+     792,
+     590
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-07-aretz.webp",
+   "bloqueio": []
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-09-emerson.webp",
+   "bloqueio": [
+    [
+     90,
+     70,
+     330,
+     305
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-12-fabiano2.webp",
+   "bloqueio": [
+    [
+     85,
+     0,
+     500,
+     850
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-13-fabiano1.webp",
+   "bloqueio": [
+    [
+     95,
+     65,
+     330,
+     305
+    ],
+    [
+     95,
+     690,
+     330,
+     925
+    ]
+   ]
+  }
+ ],
+ "bloqueio_parede": [
+  [
+   95,
+   70,
+   330,
+   305
+  ]
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "src": "../../../img/depoimentos/privado-01-3250-destaque.webp",
+ "estilos": {
+  "hl": "background:rgb(157,66,33);padding:0 4px 3px;border-radius:5px;white-space:nowrap"
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "x": 79,
+   "base1": 46,
+   "pitch": 40,
+   "n_old": 4,
+   "width": 701,
+   "font": "Roboto",
+   "size": 28,
+   "ls": 0.2,
+   "color": "rgb(249,251,250)",
+   "erase": [
+    66,
+    18,
+    792,
+    188
+   ],
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "keep": [
+    [
+     718,
+     158,
+     788,
+     186
+    ]
+   ],
+   "ins_y": 100,
+   "ts_x0": 724,
+   "ts_extra": 24,
+   "text": {
+    "pt": "Irmão agradeço muito você e sua vida. Comprei seu curso e os templates, um 14 dias eu <hl>já fiz R$ 3.250,00</hl> já se pagou muito .\nDEUS abençoe sua vida.",
+    "en": "Bro, I'm so grateful for you, seriously. I bought your course and the templates, and in 14 days <hl>I've already made R$ 3,250.00</hl>. It's paid for itself many times over.\nGOD bless you, man.",
+    "es": "Hermano, te agradezco muchísimo, de verdad. Compré tu curso y los templates, y en 14 días <hl>ya hice R$ 3.250,00</hl>. Ya se pagó con creces.\nDIOS bendiga tu vida."
+   }
+  },
+  {
+   "id": "b2",
+   "x": 607,
+   "base1": 310,
+   "pitch": 40,
+   "n_old": 1,
+   "width": 420,
+   "font": "Roboto",
+   "size": 28,
+   "ls": 0.2,
+   "color": "rgb(248,251,245)",
+   "erase": [
+    600,
+    279,
+    926,
+    326
+   ],
+   "fill": [
+    40,
+    75,
+    57
+   ],
+   "ins_y": 300,
+   "emoji": [
+    836,
+    279,
+    916,
+    324
+   ],
+   "emoji_base": 310,
+   "emoji_gap": 15,
+   "text": {
+    "pt": "Ai simmm mano!",
+    "en": "Let's gooo bro!",
+    "es": "¡Esooo hermano!"
+   }
+  },
+  {
+   "id": "b3",
+   "x": 325,
+   "base1": 382,
+   "pitch": 40,
+   "n_old": 1,
+   "width": 700,
+   "font": "Roboto",
+   "size": 28,
+   "ls": 0.2,
+   "color": "rgb(248,251,245)",
+   "erase": [
+    316,
+    352,
+    1034,
+    397
+   ],
+   "fill": [
+    41,
+    75,
+    57
+   ],
+   "ins_y": 380,
+   "text": {
+    "pt": "Que maravilha mano, fico feliz com seu resultado!",
+    "en": "That's amazing bro, so happy with your results!",
+    "es": "¡Qué maravilla hermano, me alegra mucho tu resultado!"
+   }
+  }
+ ]
+}

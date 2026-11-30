@@ -1,0 +1,286 @@
+{
+ "src": "../../../../ASSETS/Depoimentos/Depoimento 02.webp",
+ "dpr": 4,
+ "css": "-webkit-font-smoothing:auto;font-variant-ligatures:none",
+ "estilos": {
+  "em": "font-size:20.75px;vertical-align:-2.4px"
+ },
+ "bolhas": [
+  {
+   "id": "hoje",
+   "lado": "centro",
+   "caixa": [
+    231,
+    4,
+    290,
+    31
+   ],
+   "costura": 260,
+   "fill": [
+    28,
+    28,
+    28
+   ],
+   "blocos": [
+    {
+     "id": "t",
+     "x": 244.0,
+     "base1": 21.75,
+     "pitch": 20,
+     "n_old": 1,
+     "font": "-apple-system",
+     "size": 13.5,
+     "ls": 0,
+     "weight": 600,
+     "color": "rgb(160,160,160)",
+     "width": 200,
+     "erase": [
+      [
+       238,
+       9,
+       282,
+       27
+      ]
+     ],
+     "ins_y": 10,
+     "text": {
+      "pt": "Hoje",
+      "en": "Today",
+      "es": "Hoy"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b1",
+   "lado": "in",
+   "caixa": [
+    22,
+    40,
+    426,
+    129
+   ],
+   "costura": 360,
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "hora": [
+    384,
+    108,
+    416,
+    120
+   ],
+   "hora_inline": true,
+   "gap": 10,
+   "ts_extra": 22,
+   "wmax": 377,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 39.6,
+     "base1": 67.0,
+     "pitch": 22.25,
+     "n_old": 3,
+     "font": "-apple-system",
+     "size": 16.1,
+     "ls": 0.1,
+     "color": "rgb(255,255,255)",
+     "width": 377,
+     "erase": [
+      [
+       30,
+       49,
+       418,
+       106
+      ],
+      [
+       30,
+       106,
+       380,
+       122
+      ]
+     ],
+     "ins_y": 51,
+     "text": {
+      "pt": "Olá! Só passando pra agradecer pelo conhecimento, didática muito boa. Tô aprendendo bem rápido e já colocando em prática!",
+      "en": "Hi! Just stopping by to thank you for everything you're teaching, you explain things really well. I'm learning super fast and already putting it into practice!",
+      "es": "¡Hola! Solo pasaba a agradecerte por todo lo que enseñas, explicas muy bien. ¡Estoy aprendiendo rapidísimo y ya lo estoy poniendo en práctica!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "lado": "out",
+   "caixa": [
+    99,
+    138,
+    499,
+    201
+   ],
+   "costura": 300,
+   "fill": [
+    37,
+    77,
+    57
+   ],
+   "hora": [
+    434,
+    181,
+    486,
+    193
+   ],
+   "hora_inline": true,
+   "gap": 10,
+   "ts_extra": 22,
+   "wmax": 377,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 109.0,
+     "base1": 163.0,
+     "pitch": 22.25,
+     "n_old": 2,
+     "font": "-apple-system",
+     "size": 16.1,
+     "ls": 0.1,
+     "color": "rgb(255,255,255)",
+     "width": 377,
+     "erase": [
+      [
+       106,
+       145,
+       490,
+       170
+      ],
+      [
+       106,
+       170,
+       432,
+       197
+      ]
+     ],
+     "ins_y": 147,
+     "text": {
+      "pt": "Que massa, depois me manda os resultados <em>👊🏼🔥🔥</em>",
+      "en": "Love it, send me your results later <em>👊🏼🔥🔥</em>",
+      "es": "¡Qué bueno! Después me mandas los resultados <em>👊🏼🔥🔥</em>"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lado": "in",
+   "caixa": [
+    21,
+    209,
+    425,
+    277
+   ],
+   "costura": 360,
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "hora": [
+    384,
+    255,
+    416,
+    267
+   ],
+   "hora_inline": true,
+   "gap": 10,
+   "ts_extra": 22,
+   "wmax": 377,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 39.6,
+     "base1": 236.5,
+     "pitch": 22.25,
+     "n_old": 2,
+     "font": "-apple-system",
+     "size": 16.1,
+     "ls": 0.1,
+     "color": "rgb(255,255,255)",
+     "width": 377,
+     "erase": [
+      [
+       30,
+       219,
+       418,
+       252
+      ],
+      [
+       30,
+       252,
+       380,
+       269
+      ]
+     ],
+     "ins_y": 221,
+     "text": {
+      "pt": "Pode deixar, vou começar montar o portfólio, ai mando no grupo dos alunos.",
+      "en": "Will do, I'm gonna start putting my portfolio together, then I'll post it in the student group.",
+      "es": "¡Claro! Voy a empezar a armar mi portafolio y después lo mando al grupo de alumnos."
+     }
+    }
+   ]
+  },
+  {
+   "id": "campo",
+   "lado": "nenhum",
+   "caixa": [
+    60,
+    296,
+    500,
+    352
+   ],
+   "keep": [
+    [
+     75,
+     312,
+     78,
+     338
+    ]
+   ],
+   "blocos": [
+    {
+     "id": "t",
+     "x": 76.5,
+     "base1": 330.5,
+     "pitch": 22,
+     "n_old": 1,
+     "font": "-apple-system",
+     "size": 16.7,
+     "ls": 0.15,
+     "color": "rgb(148,149,149)",
+     "width": 400,
+     "fill": [
+      36,
+      38,
+      37
+     ],
+     "erase": [
+      [
+       78,
+       312,
+       300,
+       338
+      ]
+     ],
+     "ins_y": 313,
+     "text": {
+      "pt": "Digite uma mensagem",
+      "en": "Type a message",
+      "es": "Escribe un mensaje"
+     }
+    }
+   ]
+  }
+ ]
+}

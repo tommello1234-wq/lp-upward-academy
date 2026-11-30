@@ -1,0 +1,20 @@
+{
+ "src": "../../../img/depoimentos/grupo-16-mariana2.webp",
+ "nota": "Grupo B (iPhone). Rodar com ferramenta-B/compose.py. <lk> = link verde sublinhado como no print.",
+ "estilos": {"lk": "color:rgb(66,174,114);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;text-decoration-color:rgba(70,168,112,0.72);text-decoration-skip-ink:none"},
+ "blocks": [
+  {
+   "id": "m1", "x": 113, "base1": 94, "pitch": 47.57, "n_old": 3, "width": 634,
+   "font": "SFV", "size": 36, "ls": -0.39, "css": "font-variation-settings:'opsz' 19", "color": "rgb(249,251,250)",
+   "erase": [98, 54, 756, 209], "fill": [36, 38, 37],
+   "keep": [[672, 182, 746, 208]],
+   "ins_y": 110, "bolha": [87, 770], "src_row": 109,
+   "ts_x0": 676,
+   "text": {
+    "pt": "fiz o meu site para divulgar meu trabalho: <lk>marianasabatier.com</lk> Qualquer dica é bem vinda !",
+    "en": "made my own site to promote my work: <lk>marianasabatier.com</lk> Any tips are welcome !",
+    "es": "hice mi sitio para mostrar mi trabajo: <lk>marianasabatier.com</lk> ¡Cualquier consejo es bienvenido!"
+   }
+  }
+ ]
+}

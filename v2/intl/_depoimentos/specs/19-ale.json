@@ -1,0 +1,30 @@
+{
+ "src": "../../../img/depoimentos/grupo-17-ale.webp",
+ "nota": "Grupo B (iPhone). Rodar com ferramenta-B/compose.py. Dois blocos (antes e depois do link); o link fica com os pixels do original.",
+ "blocks": [
+  {
+   "id": "p1", "x": 113, "base1": 350, "pitch": 47.57, "n_old": 8, "width": 651,
+   "font": "SFV", "size": 36, "ls": -0.39, "css": "font-variation-settings:'opsz' 19", "color": "rgb(249,251,250)",
+   "erase": [98, 310, 772, 700], "fill": [36, 38, 37],
+   "ins_y": 640, "bolha": [87, 788], "src_row": 639,
+   "text": {
+    "pt": "Boa tarde pessoal. Primeiro gostaria de agradecer pelas dicas, feedbacks e ensinamentos que temos todos os dias compartilhando nossas experiências, tem feito eu aprender muito. Hoje criei meu instagram, e gostaria de pedir para que, se possível, possam me ajudar seguindo.",
+    "en": "Good afternoon everyone. First I’d like to thank you for the tips, feedback and lessons we get every day by sharing our experiences, it’s been teaching me a lot. Today I created my instagram, and I’d like to ask, if possible, for you to help me out with a follow.",
+    "es": "Buenas tardes gente. Primero quiero agradecerles por los consejos, el feedback y todo lo que aprendemos cada día compartiendo nuestras experiencias, me ha enseñado muchísimo. Hoy creé mi instagram y quería pedirles, si pueden, que me ayuden siguiéndome."
+   }
+  },
+  {
+   "id": "p2", "x": 113, "base1": 873, "pitch": 47.57, "n_old": 4, "width": 651,
+   "font": "SFV", "size": 36, "ls": -0.39, "css": "font-variation-settings:'opsz' 19", "color": "rgb(249,251,250)",
+   "erase": [98, 834, 772, 1036], "fill": [36, 38, 37],
+   "keep": [[688, 1008, 764, 1034]],
+   "ins_y": 982, "bolha": [87, 788], "src_row": 981,
+   "ts_x0": 693,
+   "text": {
+    "pt": "Mais uma vez, sou grato por toda essa troca, e tenho certeza que vamos evoluir juntos cada vez mais. Vocês são demais!!!!",
+    "en": "Once again, I’m grateful for all this sharing, and I’m sure we’ll keep growing together more and more. You guys are awesome!!!!",
+    "es": "Una vez más, gracias por todo este intercambio, estoy seguro de que vamos a crecer juntos cada vez más. ¡¡¡¡Son lo máximo!!!!"
+   }
+  }
+ ]
+}

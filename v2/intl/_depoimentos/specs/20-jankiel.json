@@ -1,0 +1,26 @@
+{
+ "src": "../../../img/depoimentos/grupo-18-jankiel.webp",
+ "nota": "Grupo B (iPhone). Rodar com ferramenta-B/compose.py. Balão com vídeo: largura de quebra 561.",
+ "blocks": [
+  {
+   "id": "ed", "x": 497, "base1": 993, "pitch": 30, "n_old": 1, "width": 300, "align": "right",
+   "font": "SFV", "size": 25, "ls": 0.333, "css": "font-variation-settings:'opsz' 17", "color": "rgb(167,169,168)",
+   "erase": [494, 969, 590, 999], "fill": [36, 38, 37],
+   "ins_y": 999,
+   "text": {"pt": "Editada", "en": "Edited", "es": "Editado"}
+  },
+  {
+   "id": "m1", "x": 113, "base1": 854, "pitch": 47.57, "n_old": 3, "width": 561,
+   "font": "SFV", "size": 36, "ls": -0.39, "css": "font-variation-settings:'opsz' 19", "color": "rgb(249,251,250)",
+   "erase": [98, 816, 682, 962], "fill": [36, 38, 37],
+   "keep": [[490, 966, 674, 999]],
+   "ins_y": 916, "bolha": [87, 696], "src_row": 915,
+   "ts_old": true, "ts_x0": {"pt": 499, "en": 513, "es": 498},
+   "text": {
+    "pt": "Bom dia fml, to testando algumas coisas que to aprendendo na aula. O que acharam dessa parte?",
+    "en": "Morning fam, testing some stuff I’m learning in the lessons. What do you think of this part?",
+    "es": "Buen día familia, estoy probando algunas cosas que estoy aprendiendo en las clases. ¿Qué les parece esta parte?"
+   }
+  }
+ ]
+}

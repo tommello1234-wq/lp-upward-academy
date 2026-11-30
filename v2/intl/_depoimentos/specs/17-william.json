@@ -1,0 +1,27 @@
+{
+ "src": "../../../img/depoimentos/grupo-15-william.webp",
+ "nota": "Grupo B (iPhone). Rodar com ferramenta-B/compose.py. A 1ª linha (@Tom Melo + link) e o pedaço do link na 2ª ficam com os pixels do original (keep); <tr> = texto invisível só para a quebra cair no mesmo lugar.",
+ "estilos": {"tr": "color:transparent"},
+ "blocks": [
+  {
+   "id": "ed", "x": 588, "base1": 490, "pitch": 30, "n_old": 1, "width": 300, "align": "right",
+   "font": "SFV", "size": 25, "ls": 0.333, "css": "font-variation-settings:'opsz' 17", "color": "rgb(167,169,168)",
+   "erase": [585, 466, 684, 496], "fill": [36, 38, 37],
+   "ins_y": 496,
+   "text": {"pt": "Editada", "en": "Edited", "es": "Editado"}
+  },
+  {
+   "id": "m1", "x": 113, "base1": 399, "pitch": 47.57, "n_old": 2, "width": 651,
+   "font": "SFV", "size": 36, "ls": -0.39, "css": "font-variation-settings:'opsz' 19", "color": "rgb(249,251,250)",
+   "erase": [98, 362, 772, 462], "fill": [36, 38, 37],
+   "keep": [[98, 358, 452, 414], [584, 464, 768, 497]],
+   "ins_y": 416, "bolha": [87, 788], "src_row": 415,
+   "ts_old": true, "ts_x0": {"pt": 590, "en": 604, "es": 589},
+   "text": {
+    "pt": "<tr>redesign.vercel.app/</tr> fiz para estudos galera vejam o que vocês acham!",
+    "en": "<tr>redesign.vercel.app/</tr> made it for practice guys, let me know what you think!",
+    "es": "<tr>redesign.vercel.app/</tr> lo hice para practicar gente, ¡díganme qué les parece!"
+   }
+  }
+ ]
+}

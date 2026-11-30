@@ -1,0 +1,169 @@
+{
+ "src": "../../../img/depoimentos/grupo-13-fabiano1.webp",
+ "dsf": 3,
+ "reducao": "bicubic",
+ "fontes_parede": [
+  {
+   "src": "../../../img/depoimentos/grupo-06-pedro.webp",
+   "bloqueio": [
+    [
+     85,
+     0,
+     792,
+     590
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-07-aretz.webp",
+   "bloqueio": []
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-09-emerson.webp",
+   "bloqueio": [
+    [
+     90,
+     70,
+     330,
+     305
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-10-mariana1.webp",
+   "bloqueio": [
+    [
+     95,
+     70,
+     330,
+     305
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-12-fabiano2.webp",
+   "bloqueio": [
+    [
+     85,
+     0,
+     500,
+     850
+    ]
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "id": "bA",
+   "x": 112.5,
+   "base1": 467.75,
+   "pitch": 47.5,
+   "n_old": 1,
+   "width": 646,
+   "font": "-apple-system",
+   "size": 36.7,
+   "ls": -1.3,
+   "css": "font-variation-settings:'opsz' 17",
+   "blur": 0.2,
+   "color": "rgb(255,255,255)",
+   "erase": [
+    106,
+    424,
+    530,
+    494
+   ],
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "ins_y": 480,
+   "hb": {
+    "yt": 416.3,
+    "yb": 500.05,
+    "xr": 640.34,
+    "R": 42,
+    "C": [
+     36,
+     38,
+     37
+    ],
+    "Wd": 10,
+    "time": [
+     542,
+     461,
+     617,
+     487
+    ]
+   },
+   "text": {
+    "pt": "Me deem opiniões sobre",
+    "en": "Let me know what you think",
+    "es": "Denme su opinión"
+   }
+  },
+  {
+   "id": "bB",
+   "x": 112.5,
+   "base1": 560.75,
+   "pitch": 47.5,
+   "n_old": 1,
+   "width": 646,
+   "font": "-apple-system",
+   "size": 36.7,
+   "ls": -1.3,
+   "css": "font-variation-settings:'opsz' 17",
+   "blur": 0.2,
+   "color": "rgb(255,255,255)",
+   "erase": [
+    106,
+    517,
+    345,
+    588
+   ],
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "ins_y": 570,
+   "hb": {
+    "yt": 508.3,
+    "yb": 592.94,
+    "xr": 456.74,
+    "R": 42,
+    "C": [
+     36,
+     38,
+     37
+    ],
+    "Wd": 10,
+    "time": [
+     358,
+     554,
+     433,
+     580
+    ]
+   },
+   "text": {
+    "pt": "Fiz ele ontem",
+    "en": "Made it yesterday",
+    "es": "Lo hice ayer"
+   }
+  }
+ ],
+ "bloqueio_parede": [
+  [
+   95,
+   65,
+   330,
+   305
+  ],
+  [
+   95,
+   690,
+   330,
+   925
+  ]
+ ]
+}

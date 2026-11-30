@@ -1,0 +1,49 @@
+{
+ "src": "guto-f0.png",
+ "estilos": {
+  "lk": "color:rgb(35,222,104);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px"
+ },
+ "blocks": [
+  {
+   "id": "g1",
+   "x": 95,
+   "base1": 675,
+   "pitch": 37,
+   "n_old": 6,
+   "width": 506,
+   "font": "-apple-system",
+   "size": 28,
+   "ls": -0.9,
+   "color": "rgb(247,250,249)",
+   "erase": [
+    88,
+    646,
+    614,
+    880
+   ],
+   "fill": [
+    34,
+    37,
+    35
+   ],
+   "keep": [
+    [
+     538,
+     852,
+     612,
+     880
+    ]
+   ],
+   "ins_y": 740,
+   "ts_x0": 545,
+   "ts_extra": 30,
+   "blur": 0.4,
+   "text": {
+    "pt": "Ai pessoal.. novo site finalizando para apresentar para o cliente.\n\n<lk>https://thesign-studio.github.io/lerocks/</lk>\n(ainda não está no dominio próprio. só depois de aprovado).",
+    "en": "Hey guys.. new site almost done to show the client.\n\n<lk>https://thesign-studio.github.io/lerocks/</lk>\n(not on its own domain yet. only after it's approved).",
+    "es": "Hola gente.. sitio nuevo casi listo para mostrárselo al cliente.\n\n<lk>https://thesign-studio.github.io/lerocks/</lk>\n(todavía no está en su propio dominio. solo cuando lo aprueben)."
+   },
+   "css": "font-variation-settings:\"opsz\" 17"
+  }
+ ]
+}

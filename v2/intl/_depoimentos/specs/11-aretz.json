@@ -1,0 +1,142 @@
+{
+ "src": "../../../img/depoimentos/grupo-07-aretz.webp",
+ "dsf": 3,
+ "reducao": "bicubic",
+ "estilos": {
+  "nb": "white-space:nowrap",
+  "lk": "color:rgb(58,176,108);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4.3px;text-decoration-color:rgb(88,170,126)"
+ },
+ "imgs": {
+  "elo": {
+   "rect": [
+    112,
+    454,
+    162,
+    506
+   ],
+   "base": 494.5,
+   "ml": -0.5,
+   "mr": 0
+  }
+ },
+ "blocks": [
+  {
+   "id": "b1",
+   "x": 112.5,
+   "base1": 351.75,
+   "pitch": 47.5,
+   "n_old": 5,
+   "width": 646,
+   "font": "-apple-system",
+   "size": 36.7,
+   "ls": -1.3,
+   "css": "font-variation-settings:'opsz' 17",
+   "blur": 0.2,
+   "color": "rgb(255,255,255)",
+   "erase": [
+    106,
+    318,
+    768,
+    562
+   ],
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "keep": [
+    [
+     686,
+     534,
+     766,
+     562
+    ]
+   ],
+   "ins_y": [
+    370,
+    530
+   ],
+   "ts_x0": 690,
+   "ts_extra": 28.5,
+   "text": {
+    "pt": "Esse aqui é o meu primeiro site com IA e foi pra um cliente, oq acham?\n\n[[elo]] Acesse o site: <lk>https://cute-<nb>halva-63726a.netlify.app</nb></lk>",
+    "en": "This is my first site made with AI and it was for a client, what do you guys think?\n\n[[elo]] Visit the site: <lk>https://cute-<nb>halva-63726a.netlify.app</nb></lk>",
+    "es": "Este es mi primer sitio hecho con IA y fue para un cliente, ¿qué les parece?\n\n[[elo]] Visita el sitio: <lk>https://cute-<nb>halva-63726a.netlify.app</nb></lk>"
+   },
+   "gutters": [
+    [
+     0,
+     87
+    ],
+    [
+     787,
+     792
+    ]
+   ]
+  }
+ ],
+ "fontes_parede": [
+  {
+   "src": "../../../img/depoimentos/grupo-06-pedro.webp",
+   "bloqueio": [
+    [
+     85,
+     0,
+     792,
+     590
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-09-emerson.webp",
+   "bloqueio": [
+    [
+     90,
+     70,
+     330,
+     305
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-10-mariana1.webp",
+   "bloqueio": [
+    [
+     95,
+     70,
+     330,
+     305
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-12-fabiano2.webp",
+   "bloqueio": [
+    [
+     85,
+     0,
+     500,
+     850
+    ]
+   ]
+  },
+  {
+   "src": "../../../img/depoimentos/grupo-13-fabiano1.webp",
+   "bloqueio": [
+    [
+     95,
+     65,
+     330,
+     305
+    ],
+    [
+     95,
+     690,
+     330,
+     925
+    ]
+   ]
+  }
+ ],
+ "bloqueio_parede": []
+}

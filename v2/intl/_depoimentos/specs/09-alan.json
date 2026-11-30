@@ -1,0 +1,333 @@
+{
+ "src": "../../../../ASSETS/Depoimentos/frame_1171275335_1x.webp",
+ "dpr": 4,
+ "css": "-webkit-font-smoothing:auto;font-variant-ligatures:none",
+ "bolhas": [
+  {
+   "id": "b1",
+   "lado": "in",
+   "caixa": [
+    12,
+    0,
+    438,
+    56
+   ],
+   "costura": 380,
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "hora": [
+    397,
+    40,
+    430,
+    50
+   ],
+   "hora_inline": true,
+   "gap": 6.3,
+   "ts_extra": 19,
+   "wmax": 400,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 29.0,
+     "base1": 23.75,
+     "pitch": 19.25,
+     "n_old": 2,
+     "font": "-apple-system",
+     "size": 13.6,
+     "ls": 0.1,
+     "color": "rgb(255,255,255)",
+     "width": 400,
+     "erase": [
+      [
+       25,
+       8,
+       433,
+       30
+      ],
+      [
+       25,
+       30,
+       392,
+       51
+      ]
+     ],
+     "ins_y": 10,
+     "text": {
+      "pt": "Cara, eu tô abismado com o curso, tu é doido, essa é a melhor forma de criar páginas.",
+      "en": "Dude, I'm blown away by the course, you're insane, this is the best way to build pages.",
+      "es": "Hermano, estoy impresionado con el curso, estás loco, esta es la mejor forma de crear páginas."
+     }
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "lado": "in",
+   "caixa": [
+    18,
+    56,
+    438,
+    152
+   ],
+   "costura": 380,
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "hora": [
+    397,
+    132,
+    430,
+    143
+   ],
+   "hora_inline": true,
+   "gap": 6.3,
+   "ts_extra": 19,
+   "wmax": 400,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 29.0,
+     "base1": 77.75,
+     "pitch": 19.25,
+     "n_old": 4,
+     "font": "-apple-system",
+     "size": 13.6,
+     "ls": 0.1,
+     "color": "rgb(255,255,255)",
+     "width": 400,
+     "erase": [
+      [
+       25,
+       62,
+       433,
+       125
+      ],
+      [
+       25,
+       125,
+       392,
+       144
+      ]
+     ],
+     "ins_y": 64,
+     "src_h": 29,
+     "text": {
+      "pt": "A liberdade criativa, a facilidade, ainda mais com os templates q tu disponibiliza. Facilmente o meu ticket médio por página vai aumentar umas 5x depois q eu começar vender páginas assim.",
+      "en": "The creative freedom, how easy it is, especially with the templates you give us. My average price per page is easily gonna go up like 5x once I start selling pages like this.",
+      "es": "La libertad creativa, lo fácil que es, y más con los templates que nos das. Fácil mi precio promedio por página va a subir unas 5 veces cuando empiece a vender páginas así."
+     },
+     "ins_y2": 115,
+     "src_h2": 17
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "lado": "out",
+   "caixa": [
+    207,
+    158,
+    580,
+    194
+   ],
+   "costura": 400,
+   "fill": [
+    37,
+    77,
+    57
+   ],
+   "hora": [
+    524,
+    180,
+    569,
+    190
+   ],
+   "hora_inline": true,
+   "gap": 6.3,
+   "ts_extra": 19,
+   "wmax": 400,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 218.75,
+     "base1": 180.0,
+     "pitch": 19.25,
+     "n_old": 1,
+     "font": "-apple-system",
+     "size": 13.6,
+     "ls": 0.1,
+     "color": "rgb(255,255,255)",
+     "width": 400,
+     "erase": [
+      [
+       214,
+       165,
+       520,
+       190
+      ]
+     ],
+     "ins_y": 166,
+     "text": {
+      "pt": "Opaaa mano, obrigado pelo depoimento mano.",
+      "en": "Heyyy bro, thanks for the testimonial bro.",
+      "es": "¡Holaaa hermano, gracias por el testimonio!"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b4",
+   "lado": "in",
+   "caixa": [
+    18,
+    202,
+    438,
+    277
+   ],
+   "costura": 380,
+   "fill": [
+    36,
+    38,
+    37
+   ],
+   "hora": [
+    402,
+    260,
+    430,
+    270
+   ],
+   "hora_inline": true,
+   "gap": 6.3,
+   "ts_extra": 19,
+   "wmax": 400,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 29.0,
+     "base1": 224.5,
+     "pitch": 19.25,
+     "n_old": 3,
+     "font": "-apple-system",
+     "size": 13.6,
+     "ls": 0.1,
+     "color": "rgb(255,255,255)",
+     "width": 400,
+     "erase": [
+      [
+       25,
+       209,
+       433,
+       251
+      ],
+      [
+       25,
+       251,
+       398,
+       272
+      ]
+     ],
+     "ins_y": 211,
+     "text": {
+      "pt": "Mas tipo assim, pq ainda ninguem ta falando sobre isso? Acho q não existe nenhum curso q ensina isso q tu ensina aqui no brazil",
+      "en": "But like, why is nobody talking about this yet? I don't think there's any other course teaching what you teach here in brazil",
+      "es": "Pero o sea, ¿por qué nadie está hablando de esto todavía? Creo que no existe ningún curso que enseñe lo que tú enseñas aquí en brasil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b5",
+   "lado": "out",
+   "caixa": [
+    156,
+    285,
+    580,
+    360
+   ],
+   "costura": 300,
+   "fill": [
+    37,
+    77,
+    57
+   ],
+   "hora": [
+    477,
+    343,
+    569,
+    354
+   ],
+   "hora_inline": true,
+   "gap": 6.3,
+   "ts_extra": 19,
+   "wmax": 400,
+   "principal": "t",
+   "blocos": [
+    {
+     "id": "t",
+     "x": 167.75,
+     "base1": 307.5,
+     "pitch": 19.25,
+     "n_old": 3,
+     "font": "-apple-system",
+     "size": 13.6,
+     "ls": 0.1,
+     "color": "rgb(255,255,255)",
+     "width": 400,
+     "erase": [
+      [
+       163,
+       292,
+       571,
+       335
+      ],
+      [
+       163,
+       335,
+       470,
+       356
+      ]
+     ],
+     "ins_y": 294,
+     "text": {
+      "pt": "Pois é, o pessoal ainda fica meio discrente com IA, mas esse é o nivel q ta hoje, todo o processo com IA. Quem ta no curso tá muito na frente!",
+      "en": "Right, people are still kinda skeptical about AI, but this is where things are at today, the whole process done with AI. Whoever's in the course is way ahead!",
+      "es": "Así es, la gente todavía es medio escéptica con la IA, pero este es el nivel de hoy, todo el proceso con IA. ¡Quien está en el curso va muy adelante!"
+     }
+    },
+    {
+     "id": "ed",
+     "segue_hora": true,
+     "x": 437.6,
+     "base1": 352.75,
+     "pitch": 16,
+     "n_old": 1,
+     "font": "-apple-system",
+     "size": 11.4,
+     "ls": 0,
+     "color": "rgb(160,190,175)",
+     "width": 80,
+     "css": "text-align:right;white-space:nowrap",
+     "erase": [
+      [
+       474,
+       341,
+       520,
+       356
+      ]
+     ],
+     "ins_y": 341,
+     "text": {
+      "pt": "Editada",
+      "en": "Edited",
+      "es": "Editado"
+     }
+    }
+   ]
+  }
+ ]
+}

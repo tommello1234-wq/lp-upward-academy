@@ -1,0 +1,19 @@
+{
+ "src": "../../../img/depoimentos/grupo-14-claudio.webp",
+ "nota": "Grupo B (iPhone). Fonte: SF do sistema via ferramenta-B (família SFV, opsz 19). Rodar com ferramenta-B/compose.py.",
+ "blocks": [
+  {
+   "id": "m1", "x": 113, "base1": 895, "pitch": 47.57, "n_old": 3, "width": 651,
+   "font": "SFV", "size": 36, "ls": -0.39, "css": "font-variation-settings:'opsz' 19", "color": "rgb(249,251,250)",
+   "erase": [98, 856, 772, 1010], "fill": [36, 38, 37],
+   "keep": [[688, 982, 764, 1008]],
+   "ins_y": 912, "bolha": [87, 790], "src_row": 958,
+   "ts_x0": 693,
+   "text": {
+    "pt": "Home finalizada.. quem quiser dar uma olhada, peguei a ideia de um template que vi nos arquivos",
+    "en": "Home page done.. anyone wanna take a look, I got the idea from a template I saw in the files",
+    "es": "Home terminada.. el que quiera echarle un vistazo, saqué la idea de un template que vi en los archivos"
+   }
+  }
+ ]
+}

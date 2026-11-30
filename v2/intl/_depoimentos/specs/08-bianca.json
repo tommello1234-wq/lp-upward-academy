@@ -1,0 +1,28 @@
+{
+ "src": "../../../../ASSETS/Depoimentos/Depoimento 03.webp",
+ "dpr": 4,
+ "css": "-webkit-font-smoothing:auto;font-variant-ligatures:none",
+ "bolhas": [
+  {"id": "b1", "lado": "out", "caixa": [136, 10, 597, 107], "costura": 300, "fill": [37, 77, 57],
+   "hora": [525, 84, 586, 98], "hora_inline": false, "gap": 11, "ts_extra": 25, "wmax": 437,
+   "blocos": [{"id": "t", "x": 148.4, "base1": 39.0, "pitch": 25.25, "n_old": 2, "font": "-apple-system", "size": 18.1, "ls": 0.3,
+     "color": "rgb(255,255,255)", "width": 437, "erase": [[145, 20, 590, 72]], "ins_y": 22,
+     "text": {"pt": "Opa, boa tarde. Já tem uma semana aqui que você comprou o treinamento, o que está achando?",
+              "en": "Hey, good afternoon. It's been a week since you got the course, how are you liking it?",
+              "es": "¡Hola, buenas tardes! Ya pasó una semana desde que compraste el curso, ¿qué te está pareciendo?"}}]},
+  {"id": "b2", "lado": "in", "caixa": [55, 118, 517, 239], "costura": 440, "fill": [36, 38, 37],
+   "hora": [466, 218, 505, 231], "hora_inline": true, "gap": 11, "ts_extra": 25, "wmax": 437,
+   "blocos": [{"id": "t", "x": 67.5, "base1": 146.25, "pitch": 25.25, "n_old": 4, "font": "-apple-system", "size": 18.1, "ls": 0.3,
+     "color": "rgb(255,255,255)", "width": 437, "erase": [[62, 127, 510, 205], [62, 205, 460, 233]], "ins_y": 129,
+     "text": {"pt": "eae mano, cara ta incrivel mano, nunca foi tao facil construir páginas, esse método teu é oq vai colocar dinheiro no bolso da galera agora. Elementor nunca mais.",
+              "en": "yo bro, dude it's insane bro, building pages has never been this easy, this method of yours is what's gonna put money in people's pockets now. Never touching Elementor again.",
+              "es": "qué onda hermano, está increíble, nunca fue tan fácil crear páginas, este método tuyo es lo que va a poner dinero en el bolsillo de la gente ahora. Elementor nunca más."}}]},
+  {"id": "b3", "lado": "out", "caixa": [136, 251, 597, 347], "costura": 300, "fill": [37, 77, 57],
+   "hora": [523, 326, 586, 340], "hora_inline": true, "gap": 11, "ts_extra": 25, "wmax": 437,
+   "blocos": [{"id": "t", "x": 148.4, "base1": 279.75, "pitch": 25.25, "n_old": 3, "font": "-apple-system", "size": 18.1, "ls": 0.3,
+     "color": "rgb(255,255,255)", "width": 437, "erase": [[145, 260, 590, 313], [145, 313, 515, 341]], "ins_y": 262,
+     "text": {"pt": "Que massa, pior q é verdade mano, dessa forma vc não tem restrição, você pode construir sua página como quiser. Vlw pelo feedback mano!",
+              "en": "Love that, and it's so true bro, this way there are no limits, you can build your page however you want. Thanks for the feedback bro!",
+              "es": "¡Qué bueno! Y es la pura verdad hermano, así no tienes límites, puedes crear tu página como quieras. ¡Gracias por el feedback hermano!"}}]}
+ ]
+}

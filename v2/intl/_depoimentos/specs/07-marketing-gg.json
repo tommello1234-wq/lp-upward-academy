@@ -1,0 +1,73 @@
+{
+ "src": "../../../../ASSETS/Depoimentos/depoimento-04-v2.png",
+ "dpr": 2,
+ "css": "-webkit-font-smoothing:auto;font-variant-ligatures:none;font-variation-settings:'opsz' 17",
+ "estilos": {
+  "hl": {
+   "abre": "<span style=\"position:relative;white-space:nowrap;margin-right:16px;color:rgb(255,250,250)\"><span style=\"position:absolute;left:-6px;right:-17px;top:2.4px;height:30.8px;background:rgb(207,0,25);border-radius:15.5px;z-index:-1;transform:rotate(-0.64deg)\"></span>",
+   "fecha": "</span>"
+  },
+  "lk": "color:rgb(35,192,99);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:2px"
+ },
+ "bolhas": [
+  {
+   "id": "b",
+   "lado": "nenhum",
+   "caixa": [
+    77,
+    28,
+    1056,
+    432
+   ],
+   "fill": [
+    36,
+    38,
+    38
+   ],
+   "hora": [
+    979,
+    398,
+    1034,
+    421
+   ],
+   "hora_inline": true,
+   "gap": 20,
+   "ts_extra": 32,
+   "wmax": 932,
+   "blocos": [
+    {
+     "id": "t",
+     "x": 111.5,
+     "base1": 281.0,
+     "pitch": 32,
+     "n_old": 5,
+     "font": "-apple-system",
+     "size": 26.5,
+     "ls": -0.65,
+     "color": "rgb(250,250,250)",
+     "width": 932,
+     "erase": [
+      [
+       105,
+       252,
+       1047,
+       352
+      ],
+      [
+       105,
+       352,
+       975,
+       425
+      ]
+     ],
+     "ins_y": 254,
+     "text": {
+      "pt": "Pessoal boa tarde, quero agradecer ao Tom, <hl>vendi o projeto por R$1.500,00</hl> o cliente aprovou e ja foi entregue e recebido: <lk>https://<wbr>centerbyteeducacao.com.br/</lk>\n\nagora vamos estudar e realmente ficar bom nisso",
+      "en": "Good afternoon everyone, I want to thank Tom, <hl>I sold the project for R$1,500.00</hl> the client approved it, it's delivered and I've been paid: <lk>https://<wbr>centerbyteeducacao.com.br/</lk>\n\nnow let's keep studying and get really good at this",
+      "es": "Buenas tardes gente, quiero agradecerle a Tom, <hl>vendí el proyecto por R$1.500,00</hl> el cliente lo aprobó, ya lo entregué y ya me pagaron: <lk>https://<wbr>centerbyteeducacao.com.br/</lk>\n\nahora a seguir estudiando y volverme bueno de verdad en esto"
+     }
+    }
+   ]
+  }
+ ]
+}

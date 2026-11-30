@@ -1,0 +1,32 @@
+{
+ "src": "../../../img/depoimentos/grupo-19-joao.webp",
+ "nota": "Grupo B (iPhone). Fonte: SF do sistema via ferramenta-B (família SFV, opsz 19). Rodar com ferramenta-B/compose.py.",
+ "blocks": [
+  {
+   "id": "m1", "x": 113, "base1": 859, "pitch": 47.57, "n_old": 1, "width": 561,
+   "font": "SFV", "size": 36, "ls": -0.39, "css": "font-variation-settings:'opsz' 19", "color": "rgb(249,251,250)",
+   "erase": [98, 824, 686, 905], "fill": [36, 38, 37],
+   "keep": [[596, 880, 672, 905]],
+   "ins_y": 872, "bolha": [87, 695], "src_row": 871,
+   "ts_old": true, "ts_x0": 600,
+   "text": {
+    "pt": "casa de ferreiro, espeto de... ferro",
+    "en": "the cobbler’s kids finally got... shoes",
+    "es": "en casa de herrero, cuchillo de... acero"
+   }
+  },
+  {
+   "id": "m2", "x": 113, "base1": 1029, "pitch": 47.57, "n_old": 1, "width": 651,
+   "font": "SFV", "size": 36, "ls": -0.39, "css": "font-variation-settings:'opsz' 19", "color": "rgb(249,251,250)",
+   "erase": [100, 997, 752, 1050], "fill": [36, 38, 37],
+   "keep": [[670, 1022, 747, 1049]],
+   "ins_y": 1007, "ins_y_fora": 1000, "bolha": [87, 769], "src_row": 1030,
+   "ts_x0": 675,
+   "text": {
+    "pt": "finalmente mexendo no meu site",
+    "en": "finally working on my own site",
+    "es": "por fin trabajando en mi propio sitio"
+   }
+  }
+ ]
+}
