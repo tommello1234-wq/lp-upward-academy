@@ -11,6 +11,21 @@
       "permanent": false
     },
     {
+      "source": "/dds-es",
+      "destination": "/dds-es/",
+      "permanent": false
+    },
+    {
+      "source": "/DDS-ES",
+      "destination": "/dds-es/",
+      "permanent": false
+    },
+    {
+      "source": "/DDS-ES/",
+      "destination": "/dds-es/",
+      "permanent": false
+    },
+    {
       "source": "/dds",
       "destination": "/dds/",
       "permanent": false

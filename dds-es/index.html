@@ -1,0 +1,2111 @@
+<!doctype html>
+<!--
+  Desarrollo de Sistemas con IA · versión en español (/dds-es/, 03/12/2026) de la página /dds · Upward Academy
+  Fonte: intl/es/ por cima de src/ (ver vite.config.js e intl/es/TRADUCAO.md).
+  © 2026 Upward Academy. Todos os direitos reservados (código, layout, textos e animações).
+  Cada dobra mora em src/partials/<id>.html + src/styles/sections/<id>.css + src/js/sections/<id>.js. Ver DESIGN.md.
+-->
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Desarrollo de Sistemas con IA · Curso con Tom Melo | Upward Academy</title>
+    <meta
+      name="description"
+      content="Construye cualquier sistema con inteligencia artificial: front-end, back-end, pagos y automatización, sin saber programar. Con Claude Code, Supabase, Vercel y Lovable. Con Tom Melo. 7 días de garantía."
+    />
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href="https://lp.upwardacademy.com.br/dds-es/" />
+    <meta name="theme-color" content="#07060d" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="author" content="Upward Academy" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://lp.upwardacademy.com.br/dds-es/" />
+    <meta property="og:site_name" content="Upward Academy" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content="Desarrollo de Sistemas con IA · con Tom Melo" />
+    <meta property="og:description" content="Front-end, back-end, pagos y automatización: tú dices lo que quieres, la IA escribe el código y tú lo pones en línea." />
+    <link rel="icon" href="/dds-es/assets/case-upward-DZdji3lB.svg" type="image/svg+xml" />
+    <style>html{background:#07060d}html.js:not(.estilos-ok) body{visibility:hidden}html.js:not(.estilos-ok) *,html.js:not(.estilos-ok) :before,html.js:not(.estilos-ok) :after{transition:none!important}</style>
+    <script>
+      (function () {
+        var h = document.documentElement;
+        h.classList.add('js');
+        h.classList.add('estilos-ok');
+        if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          h.classList.add('js-motion');
+          setTimeout(function () {
+            if (!window.__movimentoOk) h.classList.remove('js-motion');
+          }, 8000);
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Course",
+  "@id": "https://lp.upwardacademy.com.br/dds-es/#curso",
+  "name": "Desarrollo de Sistemas con IA",
+  "description": "Construye sistemas completos con inteligencia artificial: front-end, back-end, pagos y automatización, con Claude Code, Supabase, Vercel y Lovable.",
+  "url": "https://lp.upwardacademy.com.br/dds-es/",
+  "inLanguage": "es",
+  "provider": { "@type": "EducationalOrganization", "name": "Upward Academy", "url": "https://upwardacademy.com.br/" },
+  "instructor": { "@type": "Person", "name": "Tom Melo" },
+  "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "online" }
+}
+    </script>
+    <script type="module" crossorigin src="/dds-es/assets/index-sZvy_jI_.js"></script>
+    <link rel="modulepreload" crossorigin href="/dds-es/assets/motion-DTtLhP7r.js">
+    <link rel="stylesheet" crossorigin href="/dds-es/assets/index-B0nm-0qE.css">
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Saltar al contenido</a>
+    <!-- NAV · barra flutuante de vidro (pronta; ver DESIGN.md) -->
+<header class="nav" id="nav">
+  <div class="nav__barra">
+    <a class="nav__marca" href="#abertura" aria-label="Upward Academy, volver al inicio">
+      <img src="/dds-es/assets/upward-logo-DHPXwi1Z.svg" alt="" width="122" height="26" />
+    </a>
+    <nav class="nav__links" aria-label="Secciones de la página">
+      <a href="#como">Cómo funciona</a>
+      <a href="#curso">El curso</a>
+      <a href="#skills">Skills</a>
+      <a href="#oferta">Precio</a>
+      <a href="#duvidas">Preguntas</a>
+    </nav>
+    <a class="btn btn--claro nav__cta" href="#oferta">
+      <span class="btn__rotulo">Quiero construir</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+    </a>
+  </div>
+</header>
+
+    <main id="conteudo">
+      <!-- abertura · o topo (ver DESIGN.md, seção 3). Fundo vivo em WebGL (abertura.js) com reserva em CSS. -->
+<section class="abertura" id="abertura" aria-labelledby="abertura-titulo">
+  <div class="abertura__fundo" aria-hidden="true">
+    <div class="abertura__reserva"></div>
+    <canvas class="abertura__gl"></canvas>
+    <div class="abertura__grade"></div>
+  </div>
+
+  <div class="container abertura__conteudo">
+    <a class="selo abertura__selo" href="#instrutor">
+      <span class="selo__tag">Nuevo</span>
+      <img class="abertura__avatar" src="/dds-es/assets/construir-tom-avatar-C1YVumho.webp" alt="" width="192" height="192" />
+      <span>Entrenamiento con Tom Melo</span>
+      <svg class="abertura__selo-seta" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5" /></svg>
+    </a>
+
+    <h1 id="abertura-titulo" class="titulo titulo--hero abertura__titulo" data-split="palavras" data-split-delay="0.08">
+      Construye cualquier sistema <em>con&nbsp;IA.</em>
+    </h1>
+
+    <p class="abertura__sub">
+      Front-end, back-end, pagos y automatización, para vender a clientes o usar en tu negocio. Tú dices lo que quieres, la&nbsp;IA escribe el código. Sin necesidad de saber programar.
+    </p>
+
+    <div class="abertura__acoes">
+      <a class="btn btn--primario btn--grande abertura__cta" href="#oferta" data-magnetico="0.12">
+        <span class="btn__rotulo">Quiero construir mi sistema</span>
+        <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+      </a>
+      <a class="btn btn--secundario btn--grande abertura__ver" href="#portfolio"><span class="btn__rotulo">Ver lo que puedes crear</span></a>
+    </div>
+
+    <ul class="garantias abertura__garantias" aria-label="Garantías">
+      <li><span data-oferta="garantia">7 días de garantía</span></li>
+      <li>Acceso inmediato</li>
+      <li><span data-oferta="acesso">Acceso de por vida</span></li>
+    </ul>
+  </div>
+
+  <div class="abertura__palco">
+    <div class="abertura__cena">
+      <figure class="abertura__moldura">
+        <span class="abertura__varredura" aria-hidden="true"></span>
+        <div class="janela abertura__janela">
+          <div class="janela__barra">
+            <i></i><i></i><i></i>
+            <span class="janela__url">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5" /><path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" /></svg>
+              tusistema.com/proyectos
+            </span>
+          </div>
+          <img
+            src="/dds-es/assets/painel-projetos-1600-DeKjQsqS.webp"
+            srcset="/dds-es/assets/painel-projetos-900-BP7SxPuI.webp 900w, /dds-es/assets/painel-projetos-1600-DeKjQsqS.webp 1600w"
+            sizes="(min-width: 1200px) 1120px, (min-width: 768px) 94vw, 540px"
+            width="1600"
+            height="1004"
+            alt="Panel de gestión de proyectos de ejemplo, hecho con la skill SaaS Premium UI: horas de IA del mes, etapas del proyecto y proyectos recientes."
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+      </figure>
+    </div>
+
+    <div class="abertura__cartoes" aria-hidden="true">
+      <div class="abertura__cartao abertura__cartao--banco">
+        <div class="abertura__vidro">
+          <span class="abertura__icone">
+            <svg viewBox="0 0 24 24"><ellipse cx="12" cy="5.8" rx="7" ry="2.6" /><path d="M5 5.8v12.4c0 1.45 3.13 2.6 7 2.6s7-1.15 7-2.6V5.8" /><path d="M5 12c0 1.45 3.13 2.6 7 2.6s7-1.15 7-2.6" /></svg>
+          </span>
+          <span class="abertura__txt"><b>Base de datos conectada</b><small>Supabase · datos protegidos</small></span>
+          <span class="abertura__check"><svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.6 3.5 7.4-8" /></svg></span>
+        </div>
+      </div>
+      <div class="abertura__cartao abertura__cartao--checkout">
+        <div class="abertura__vidro">
+          <span class="abertura__icone">
+            <svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.6" /><path d="M3 10h18M7 14.6h3.5" /></svg>
+          </span>
+          <span class="abertura__txt"><b>Checkout activo</b><small>Pix y tarjeta</small></span>
+          <span class="abertura__chave"><i></i></span>
+        </div>
+      </div>
+      <div class="abertura__cartao abertura__cartao--ar">
+        <div class="abertura__vidro">
+          <span class="abertura__icone abertura__icone--vivo"><span class="ponto-vivo"></span></span>
+          <span class="abertura__txt"><b>Sistema en línea</b><small>tusistema.com</small></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- ferramentas · faixa fina logo depois do topo: o título e as ferramentas do curso (marquee lento, só texto).
+     Os 4 domínios ficam na dobra deles (03). Toque na faixa pausa/continua o movimento. -->
+<section class="ferramentas" id="ferramentas" aria-labelledby="ferramentas-titulo">
+  <div class="container ferramentas__grade">
+    <div class="ferramentas__cabeca" data-reveal>
+      <h2 id="ferramentas-titulo" class="ferramentas__titulo">Las herramientas <em>que vas a dominar</em></h2>
+    </div>
+
+    <div class="ferramentas__faixa" data-reveal data-reveal-delay=".1">
+      <div class="ferramentas__rolo">
+        <ul class="ferramentas__trilho" aria-label="Herramientas del curso">
+          <li class="ferramentas__item"><span class="ferramentas__nome">Claude Code</span><span class="ferramentas__papel">escribe el código</span></li>
+          <li class="ferramentas__item"><span class="ferramentas__nome">Supabase</span><span class="ferramentas__papel">base de datos y login</span></li>
+          <li class="ferramentas__item"><span class="ferramentas__nome">Vercel</span><span class="ferramentas__papel">lo pone en línea</span></li>
+          <li class="ferramentas__item"><span class="ferramentas__nome">Lovable</span><span class="ferramentas__papel">pantallas con IA</span></li>
+        </ul>
+        <ul class="ferramentas__trilho" aria-hidden="true">
+          <li class="ferramentas__item"><span class="ferramentas__nome">Claude Code</span><span class="ferramentas__papel">escribe el código</span></li>
+          <li class="ferramentas__item"><span class="ferramentas__nome">Supabase</span><span class="ferramentas__papel">base de datos y login</span></li>
+          <li class="ferramentas__item"><span class="ferramentas__nome">Vercel</span><span class="ferramentas__papel">lo pone en línea</span></li>
+          <li class="ferramentas__item"><span class="ferramentas__nome">Lovable</span><span class="ferramentas__papel">pantallas con IA</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- oportunidade (01) · por que aprender a construir sistemas: uma página × um sistema, nas palavras (e nos preços) do Tom -->
+<section class="secao oportunidade" id="oportunidade" aria-labelledby="oportunidade-titulo">
+  <div class="oportunidade__atmosfera" aria-hidden="true">
+    <span class="luz" style="--x: 70%; --y: 64%; --tam: 1150px; --forca: 0.2"></span>
+  </div>
+
+  <div class="container">
+    <header class="cabeca">
+      <p class="rotulo">Por qué sistemas</p>
+      <h2 id="oportunidade-titulo" class="titulo" data-split="palavras">La página muestra. <em>El sistema trabaja.</em></h2>
+      <div class="cabeca__texto" data-reveal>
+        <p class="texto texto--lead">
+          Una página presenta el negocio. Un sistema hace que el negocio funcione: registra clientes, guarda los datos,
+          recibe pagos y dispara automatizaciones todos los días. Es un proyecto más grande, y el precio va a la par.
+        </p>
+      </div>
+    </header>
+
+    <div class="oportunidade__cartoes">
+      <!-- uma página -->
+      <article class="cartao spot oportunidade__cartao oportunidade__cartao--pagina" data-reveal>
+        <div class="oportunidade__topo">
+          <h3 class="oportunidade__tipo">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="2.75" width="12" height="14.5" rx="2.25" /><path d="M7 6.75h6M7 9.5h6M7 12.25h3.5" /></svg>
+            Una página
+          </h3>
+        </div>
+        <p class="oportunidade__valor">
+          <span class="sr-only">De 600 a 1.000 dólares.</span>
+          <span class="oportunidade__numero" aria-hidden="true"><span class="oportunidade__moeda">US$</span><span data-contar="600" data-duracao="1.4">600</span><span class="oportunidade__traco">–</span><span data-contar="1000" data-duracao="1.7">1.000</span><span class="oportunidade__mil"></span></span>
+        </p>
+        <p class="oportunidade__fonte">lo que cobro por una página en Brasil</p>
+        <p class="oportunidade__desc">Presenta el negocio y lleva al visitante al contacto o a la compra.</p>
+        <div class="oportunidade__pagina" aria-hidden="true">
+          <div class="oportunidade__pg-barra"><i></i><i></i><i></i></div>
+          <div class="oportunidade__pg-corpo">
+            <div class="oportunidade__pg-nav"><b></b><span></span><span></span><span></span><em></em></div>
+            <span class="oportunidade__pg-linha oportunidade__pg-linha--1"></span>
+            <span class="oportunidade__pg-linha oportunidade__pg-linha--2"></span>
+            <span class="oportunidade__pg-linha oportunidade__pg-linha--3"></span>
+            <span class="oportunidade__pg-botao"></span>
+            <span class="oportunidade__pg-imagem"></span>
+            <span class="oportunidade__pg-blocos"><i></i><i></i><i></i></span>
+          </div>
+        </div>
+      </article>
+
+      <span class="oportunidade__seta" aria-hidden="true">
+        <svg viewBox="0 0 20 20"><path d="M4 10h11.5M11 5.5l4.5 4.5-4.5 4.5" /></svg>
+      </span>
+
+      <!-- um sistema -->
+      <article class="cartao cartao--brilho cartao--acento spot oportunidade__cartao oportunidade__cartao--sistema" data-reveal data-reveal-delay=".12">
+        <div class="oportunidade__topo">
+          <h3 class="oportunidade__tipo">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.75" y="3.25" width="14.5" height="13.5" rx="2.25" /><path d="M7.25 3.25v13.5M7.25 7.75h10M11.5 11.25h3.25M11.5 13.75h3.25" /></svg>
+            Un sistema
+          </h3>
+        </div>
+        <p class="oportunidade__valor">
+          <span class="sr-only">De 3.000 a 5.500 dólares.</span>
+          <span class="oportunidade__numero" aria-hidden="true"><span class="oportunidade__moeda">US$</span><span data-contar="3" data-duracao="1.8">3</span><span class="oportunidade__traco">–</span><span data-contar="5.5" data-casas="1" data-duracao="2.2">5,5</span><span class="oportunidade__mil">mil</span></span>
+        </p>
+        <p class="oportunidade__fonte">lo que cobro por un sistema en Brasil</p>
+        <p class="oportunidade__desc">Login, base de datos, pagos y automatización. El cliente lo usa todos los días para llevar su negocio. <strong>Es lo que aprendes a construir aquí.</strong></p>
+        <div class="oportunidade__feed" aria-hidden="true">
+          <div class="oportunidade__feed-topo">
+            <span><i class="ponto-vivo ponto-vivo--acento"></i>En el sistema del cliente</span>
+            <span class="oportunidade__feed-exemplo"><span class="oportunidade__feed-dados">datos de </span>ejemplo</span>
+          </div>
+          <ul class="oportunidade__eventos">
+            <li class="oportunidade__evento">
+              <span class="oportunidade__ev-icone"><svg viewBox="0 0 16 16"><path d="M9 1.75 3.25 9h4.5L7 14.25 12.75 7h-4.5L9 1.75Z" /></svg></span>
+              <span class="oportunidade__ev-texto"><b>Acceso liberado</b><span>Correo de bienvenida enviado</span></span>
+              <span class="oportunidade__ev-tag">automático</span>
+            </li>
+            <li class="oportunidade__evento">
+              <span class="oportunidade__ev-icone"><svg viewBox="0 0 16 16"><path d="m3.5 8.25 3 3 6-6.5" /></svg></span>
+              <span class="oportunidade__ev-texto"><b>Pago aprobado</b><span>Pix · plan anual</span></span>
+              <span class="oportunidade__ev-tag">pix</span>
+            </li>
+            <li class="oportunidade__evento">
+              <span class="oportunidade__ev-icone"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.5" r="2.75" /><path d="M2.75 14c.6-2.6 2.75-4 5.25-4s4.65 1.4 5.25 4" /></svg></span>
+              <span class="oportunidade__ev-texto"><b>Nuevo registro</b><span>Cuenta creada en el sitio</span></span>
+              <span class="oportunidade__ev-tag">sitio</span>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+
+    <figure class="oportunidade__fala" data-reveal>
+      <blockquote class="oportunidade__citacao">
+        <p>“Por una página cobro de US$&nbsp;600 a 1.000; <span>por un sistema, de US$&nbsp;3.000 a 5.500.”</span></p>
+      </blockquote>
+      <figcaption class="oportunidade__legenda">
+        <span class="oportunidade__autor">
+          <img src="/dds-es/assets/construir-tom-avatar-C1YVumho.webp" alt="" width="192" height="192" loading="lazy" decoding="async" />
+          <span class="oportunidade__autor-texto"><b>Tom Melo</b><span>Instructor del curso. Más de 6 años creando páginas, videos y sistemas para clientes reales.</span></span>
+        </span>
+        <span class="oportunidade__nota">Es lo que cobro a mis clientes en Brasil, no una promesa de ganancias.</span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+      <!-- como (02) · como funciona: você conduz, a IA constrói.
+     Computador: narrativa presa na rolagem (o passo ativo à esquerda, a janela que muda à direita).
+     Celular (e movimento reduzido): os 4 passos empilhados, cada um com a sua tela. -->
+<section class="secao como" id="como" aria-labelledby="como-titulo">
+  <div class="como__atmosfera" aria-hidden="true">
+    <span class="luz" style="--x: 78%; --y: 58%; --tam: 1000px; --forca: 0.16"></span>
+  </div>
+
+  <div class="container">
+    <header class="cabeca">
+      <p class="rotulo">Cómo funciona</p>
+      <h2 id="como-titulo" class="titulo" data-split="palavras">Tú diriges. <em>La IA construye.</em></h2>
+      <div class="cabeca__texto" data-reveal>
+        <p class="texto texto--lead">
+          No necesitas saber programar. Necesitas saber dirigir a la IA: decir lo que quieres, revisar lo que hizo y pedir
+          los ajustes. El código lo escribe ella.
+        </p>
+      </div>
+    </header>
+  </div>
+
+  <div class="como__palco">
+    <div class="como__fundo" aria-hidden="true"></div>
+    <div class="container como__grade">
+      <!-- a moldura que fica parada no computador (as telas dos passos trocam dentro dela) -->
+      <div class="como__moldura" aria-hidden="true">
+        <div class="como__moldura-col">
+          <div class="janela como__janela">
+            <div class="janela__barra">
+              <i></i><i></i><i></i>
+              <span class="janela__url como__url">
+                <span class="como__url-item is-ativo"><svg viewBox="0 0 12 12"><path d="m2 3.5 2.5 2.5L2 8.5M6 9h4" /></svg>Claude Code · propuestas</span>
+                <span class="como__url-item"><svg viewBox="0 0 12 12"><path d="m2 3.5 2.5 2.5L2 8.5M6 9h4" /></svg>Claude Code · propuestas</span>
+                <span class="como__url-item"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="4.25" /><path d="M1.75 6h8.5M6 1.75c1.4 1.3 1.9 2.7 1.9 4.25S7.4 8.95 6 10.25C4.6 8.95 4.1 7.55 4.1 6S4.6 3.05 6 1.75" /></svg>localhost:3000/propuestas</span>
+                <span class="como__url-item"><svg viewBox="0 0 12 12"><rect x="2.5" y="5.25" width="7" height="5" rx="1.25" /><path d="M4 5.25V4a2 2 0 0 1 4 0v1.25" /></svg>propuestas.tudominio.com<i class="ponto-vivo"></i></span>
+              </span>
+            </div>
+            <div class="como__vazio"></div>
+          </div>
+          <p class="como__nota">
+            En la pantalla, cada paso toma segundos. En la vida real, son horas de trabajo dirigido por ti, sin necesidad de saber programar.
+          </p>
+        </div>
+      </div>
+
+      <ol class="como__passos">
+        <!-- 01 · você descreve -->
+        <li class="como__passo is-ativo" data-passo="0">
+          <div class="como__info">
+            <span class="numero-fantasma como__fantasma" aria-hidden="true">01</span>
+            <p class="como__num"><span>01</span></p>
+            <h3 class="titulo titulo--medio como__titulo">Tú <em>describes.</em></h3>
+            <p class="texto como__texto">
+              Explicas en español qué debe hacer el sistema, para quién y cómo debe verse. Sin comandos memorizados,
+              sin lenguaje de programación.
+            </p>
+            <p class="como__curso"><span>En el curso:</span> la skill Kickoff de Proyecto y la clase “Definiendo el alcance del proyecto”.</p>
+          </div>
+          <div class="janela como__tela" aria-hidden="true">
+            <div class="janela__barra">
+              <i></i><i></i><i></i>
+              <span class="janela__url"><svg viewBox="0 0 12 12"><path d="m2 3.5 2.5 2.5L2 8.5M6 9h4" /></svg>Claude Code · propuestas</span>
+            </div>
+            <div class="como__ecra como__ecra--prompt">
+              <div class="como__chat">
+                <p class="como__ola">¿Qué vamos a <em>construir</em> hoy?</p>
+                <div class="como__caixa">
+                  <p class="como__digitado"><span class="como__letras">Quiero un sistema de propuestas para mi agencia: cliente, monto y estado de cada propuesta. Arriba, el total en negociación. Estilo oscuro, que parezca un producto caro.</span><i class="como__cursor"></i></p>
+                  <div class="como__caixa-pe">
+                    <span class="como__mais"><svg viewBox="0 0 16 16"><path d="M8 3.5v9M3.5 8h9" /></svg></span>
+                    <span class="como__anexo"><svg viewBox="0 0 16 16"><path d="M4.5 1.75h4.75l3 3v9.5H4.5z" /><path d="M9.25 1.75v3h3" /></svg>alcance.md</span>
+                    <span class="como__enviar">Enviar<svg viewBox="0 0 16 16"><path d="M12.25 3.5v5.25H4M6.75 6 4 8.75l2.75 2.75" /></svg></span>
+                  </div>
+                </div>
+                <p class="como__ideias"><span>Área de miembros</span><span>CRM</span><span>Checkout con Pix</span></p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- 02 · a IA constrói -->
+        <li class="como__passo" data-passo="1">
+          <div class="como__info">
+            <span class="numero-fantasma como__fantasma" aria-hidden="true">02</span>
+            <p class="como__num"><span>02</span></p>
+            <h3 class="titulo titulo--medio como__titulo">La IA <em>construye.</em></h3>
+            <p class="texto como__texto">
+              La IA convierte tu pedido en pantallas, base de datos y reglas. Ella escribe el código; tú sigues cada etapa y
+              decides el siguiente paso.
+            </p>
+            <p class="como__curso"><span>En el curso:</span> Claude Code y Supabase, del MVP a las nuevas funcionalidades.</p>
+          </div>
+          <div class="janela como__tela" aria-hidden="true">
+            <div class="janela__barra">
+              <i></i><i></i><i></i>
+              <span class="janela__url"><svg viewBox="0 0 12 12"><path d="m2 3.5 2.5 2.5L2 8.5M6 9h4" /></svg>Claude Code · propuestas</span>
+            </div>
+            <div class="como__ecra como__ecra--codigo">
+              <div class="como__ide">
+                <div class="como__arvore">
+                  <p class="como__arvore-raiz">propuestas</p>
+                  <p class="como__pasta">app/propuestas</p>
+                  <p class="como__arq is-ativo">page.tsx</p>
+                  <p class="como__pasta">components</p>
+                  <p class="como__arq">Resumen.tsx</p>
+                  <p class="como__arq">ListaDePropuestas.tsx</p>
+                  <p class="como__pasta">supabase</p>
+                  <p class="como__arq">propuestas.sql</p>
+                </div>
+                <div class="como__editor">
+                  <p class="como__aba"><span>page.tsx</span></p>
+                  <div class="como__codigo">
+                    <span class="como__ln"><i>1</i><b class="k">export default async function</b> <b class="f">Propuestas</b>() {</span>
+                    <span class="como__ln"><i>2</i>  <b class="k">const</b> { data: propuestas } = <b class="k">await</b> supabase</span>
+                    <span class="como__ln"><i>3</i>    .<b class="f">from</b>(<b class="s">'propuestas'</b>)</span>
+                    <span class="como__ln"><i>4</i>    .<b class="f">select</b>(<b class="s">'cliente, monto, estado'</b>)</span>
+                    <span class="como__ln"><i>5</i>    .<b class="f">order</b>(<b class="s">'creada_en'</b>, { ascending: <b class="k">false</b> })</span>
+                    <span class="como__ln"><i>6</i> </span>
+                    <span class="como__ln"><i>7</i>  <b class="k">return</b> (</span>
+                    <span class="como__ln"><i>8</i>    &lt;<b class="f">Panel</b> <b class="a">titulo</b>=<b class="s">"Propuestas"</b>&gt;</span>
+                    <span class="como__ln"><i>9</i>      &lt;<b class="f">Resumen</b> <b class="a">propuestas</b>={propuestas} /&gt;</span>
+                    <span class="como__ln"><i>10</i>      &lt;<b class="f">ListaDePropuestas</b> <b class="a">items</b>={propuestas} /&gt;</span>
+                    <span class="como__ln"><i>11</i>    &lt;/<b class="f">Panel</b>&gt;</span>
+                    <span class="como__ln"><i>12</i>  )</span>
+                    <span class="como__ln"><i>13</i>}</span>
+                  </div>
+                  <div class="como__log">
+                    <p><svg viewBox="0 0 16 16"><path d="m3.5 8.25 3 3 6-6.5" /></svg>Creé la tabla <b>propuestas</b> en Supabase.</p>
+                    <p><svg viewBox="0 0 16 16"><path d="m3.5 8.25 3 3 6-6.5" /></svg>Armé la pantalla: el total en negociación arriba y la lista debajo.</p>
+                  </div>
+                </div>
+              </div>
+              <p class="como__status">
+                <span class="como__status-faz"><i class="como__giro"></i>Escribiendo <b>page.tsx</b></span>
+                <span class="como__status-ok"><svg viewBox="0 0 16 16"><path d="m3.5 8.25 3 3 6-6.5" /></svg>Listo para que lo revises</span>
+              </p>
+            </div>
+          </div>
+        </li>
+
+        <!-- 03 · você revisa e ajusta -->
+        <li class="como__passo" data-passo="2">
+          <div class="como__info">
+            <span class="numero-fantasma como__fantasma" aria-hidden="true">03</span>
+            <p class="como__num"><span>03</span></p>
+            <h3 class="titulo titulo--medio como__titulo">Tú revisas <em>y ajustas.</em></h3>
+            <p class="texto como__texto">
+              Abres el sistema, lo pruebas como lo usaría el cliente y pides los ajustes con palabras simples. Aquí es donde
+              entra tu mirada.
+            </p>
+            <p class="como__curso"><span>En el curso:</span> la clase “Experiencia del usuario” y la skill SaaS Premium UI.</p>
+          </div>
+          <div class="janela como__tela" aria-hidden="true">
+            <div class="janela__barra">
+              <i></i><i></i><i></i>
+              <span class="janela__url"><svg viewBox="0 0 12 12"><circle cx="6" cy="6" r="4.25" /><path d="M1.75 6h8.5M6 1.75c1.4 1.3 1.9 2.7 1.9 4.25S7.4 8.95 6 10.25C4.6 8.95 4.1 7.55 4.1 6S4.6 3.05 6 1.75" /></svg>localhost:3000/propuestas</span>
+            </div>
+            <div class="como__ecra como__ecra--revisa">
+              <img
+                class="como__painel"
+                src="/dds-es/assets/painel-propostas-violeta-1600-CMOKQlb-.webp"
+                srcset="/dds-es/assets/painel-propostas-violeta-900-BZsCuPS4.webp 900w, /dds-es/assets/painel-propostas-violeta-1600-CMOKQlb-.webp 1600w"
+                sizes="(min-width: 1024px) 660px, 92vw"
+                width="1600"
+                height="1128"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <span class="como__marca como__marca--filtros"></span>
+              <span class="como__marca como__marca--linha"></span>
+              <div class="como__pedido">
+                <p class="como__pedido-quem"><span>TÚ</span>Tú pediste</p>
+                <p class="como__pedido-texto">Agrega filtros por cliente y estado, y destaca la propuesta en negociación.</p>
+                <p class="como__pedido-ok"><svg viewBox="0 0 16 16"><path d="m3.5 8.25 3 3 6-6.5" /></svg>Ajuste hecho</p>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- 04 · coloca no ar -->
+        <li class="como__passo" data-passo="3">
+          <div class="como__info">
+            <span class="numero-fantasma como__fantasma" aria-hidden="true">04</span>
+            <p class="como__num"><span>04</span></p>
+            <h3 class="titulo titulo--medio como__titulo">Ponlo <em>en línea.</em></h3>
+            <p class="texto como__texto">
+              Con dominio propio, correos y pagos configurados, el sistema sale en línea listo para que el cliente lo use.
+            </p>
+            <p class="como__curso"><span>En el curso:</span> Vercel y las clases de dominio, correos y pagos.</p>
+          </div>
+          <div class="janela como__tela" aria-hidden="true">
+            <div class="janela__barra">
+              <i></i><i></i><i></i>
+              <span class="janela__url"><svg viewBox="0 0 12 12"><rect x="2.5" y="5.25" width="7" height="5" rx="1.25" /><path d="M4 5.25V4a2 2 0 0 1 4 0v1.25" /></svg>propuestas.tudominio.com<i class="ponto-vivo"></i></span>
+            </div>
+            <div class="como__ecra como__ecra--no-ar">
+              <img
+                class="como__painel"
+                src="/dds-es/assets/painel-propostas-violeta-1600-CMOKQlb-.webp"
+                srcset="/dds-es/assets/painel-propostas-violeta-900-BZsCuPS4.webp 900w, /dds-es/assets/painel-propostas-violeta-1600-CMOKQlb-.webp 1600w"
+                sizes="(min-width: 1024px) 660px, 92vw"
+                width="1600"
+                height="1128"
+                alt=""
+                loading="lazy"
+                decoding="async"
+              />
+              <div class="como__deploy">
+                <p class="como__deploy-topo"><span><i class="ponto-vivo"></i>En línea</span><span class="como__deploy-amb">Producción</span></p>
+                <p class="como__deploy-url">propuestas.tudominio.com</p>
+                <ul class="como__deploy-checks">
+                  <li><svg viewBox="0 0 16 16"><path d="m3.5 8.25 3 3 6-6.5" /></svg>Build completado</li>
+                  <li><svg viewBox="0 0 16 16"><path d="m3.5 8.25 3 3 6-6.5" /></svg>Dominio conectado</li>
+                  <li><svg viewBox="0 0 16 16"><path d="m3.5 8.25 3 3 6-6.5" /></svg>HTTPS activo</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </li>
+      </ol>
+
+      <!-- índice e progresso (só no computador, com a narrativa presa) -->
+      <div class="como__indice">
+        <div class="como__indice-lista" role="group" aria-label="Pasos">
+          <button class="como__indice-item is-ativo" type="button" data-ir="0" aria-label="Paso 1: tú describes" aria-current="step">
+            <span class="como__indice-rot"><b>01</b>Describe</span><span class="como__indice-barra"><i></i></span>
+          </button>
+          <button class="como__indice-item" type="button" data-ir="1" aria-label="Paso 2: la IA construye">
+            <span class="como__indice-rot"><b>02</b>Construye</span><span class="como__indice-barra"><i></i></span>
+          </button>
+          <button class="como__indice-item" type="button" data-ir="2" aria-label="Paso 3: tú revisas y ajustas">
+            <span class="como__indice-rot"><b>03</b>Revisa</span><span class="como__indice-barra"><i></i></span>
+          </button>
+          <button class="como__indice-item" type="button" data-ir="3" aria-label="Paso 4: ponlo en línea">
+            <span class="como__indice-rot"><b>04</b>En línea</span><span class="como__indice-barra"><i></i></span>
+          </button>
+        </div>
+      </div>
+
+      <p class="como__nota como__nota--lista">
+        En la pantalla, cada paso toma segundos. En la vida real, son horas de trabajo dirigido por ti, sin necesidad de saber programar.
+      </p>
+    </div>
+  </div>
+
+  <!-- chamada depois da narrativa (fora do pin): o próximo botão não fica a 10 telas do topo -->
+  <div class="container como__pe" data-reveal>
+    <a class="btn btn--primario btn--grande" href="#oferta" data-magnetico>
+      <span class="btn__rotulo">Quiero construir mi sistema</span>
+      <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+    </a>
+    <ul class="garantias" aria-label="Garantías">
+      <li><span data-oferta="garantia">7 días de garantía</span></li>
+      <li>Acceso inmediato</li>
+      <li><span data-oferta="acesso">Acceso de por vida</span></li>
+    </ul>
+  </div>
+</section>
+
+      <!-- =============================================================================
+     03 · dominios · "Um sistema, quatro partes" (versão 3 "Aura")
+     Bento com 4 cartões de tamanhos diferentes, cada um com uma interface viva feita em HTML/CSS:
+       Front-end  · recorte de um painel real (skill SaaS Premium UI) com o cursor selecionando componentes
+       Back-end   · tabela "alunos" com RLS ligado; um cadastro novo entra a cada venda
+       Pagamento  · checkout com Pix (QR ilustrativo, não é código válido) que passa a "aprovado"
+       Automação  · 3 nós com cabo e pulso de luz: pagamento aprovado → libera o acesso → envia o e-mail
+     Pagamento, automação e banco andam juntos (a venda aprovada dispara o fluxo e cria a linha).
+     Tudo é exemplo (empresa, e-mails e valores fictícios). src/js/sections/dominios.js anima só
+     quando a dobra está na tela; sem JS ou com movimento reduzido fica tudo parado no estado final.
+     ============================================================================= -->
+<section class="secao dominios" id="dominios" aria-labelledby="dominios-titulo">
+  <div class="luz dominios__luz" aria-hidden="true"></div>
+  <div class="container">
+    <header class="cabeca dominios__cabeca">
+      <p class="rotulo" data-reveal>Los 4 dominios</p>
+      <h2 id="dominios-titulo" class="titulo" data-split="palavras">Un sistema, <em>cuatro partes.</em></h2>
+      <div class="cabeca__texto" data-reveal data-reveal-delay=".15">
+        <p class="texto">
+          Front-end, back-end, pagos y automatización: de eso está hecho todo sistema, desde un CRM hasta un área de miembros.
+          En el curso construyes las cuatro partes. Tú diriges, <strong>la IA escribe el código.</strong>
+        </p>
+      </div>
+    </header>
+
+    <div class="dominios__bento" data-reveal data-reveal-grupo>
+      <!-- 01 · Front-end ------------------------------------------------------------ -->
+      <article class="cartao cartao--brilho spot dominios__cartao dominios__cartao--front">
+        <div class="dominios__ui dominios__front">
+          <div class="janela dominios__painel">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <span class="janela__url">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+                app/panel
+              </span>
+            </div>
+            <div class="dominios__tela">
+              <img
+                class="dominios__tela-img"
+                src="/dds-es/assets/painel-postai-violeta-900-DrDyAfIq.webp"
+                srcset="/dds-es/assets/painel-postai-violeta-900-DrDyAfIq.webp 900w, /dds-es/assets/painel-postai-violeta-1600-wAANqtKN.webp 1600w"
+                sizes="(min-width: 1024px) 880px, (min-width: 700px) 100vw, 540px"
+                width="1600"
+                height="1000"
+                alt="Panel de un SaaS de posts con IA, hecho con la skill SaaS Premium UI: menú, generador de posts y próximas publicaciones programadas"
+                loading="lazy"
+                decoding="async"
+              />
+              <!-- componentes que o cursor seleciona (posição em % da tela) -->
+              <span class="dominios__selecao dominios__selecao--lado" style="--x: 18.8%; --y: 8.6%; --w: 21%; --h: 6.8%; --r: 8px" aria-hidden="true"><b>Título de la página</b></span>
+              <span class="dominios__selecao dominios__selecao--abaixo" style="--x: 0.6%; --y: 17.6%; --w: 15.8%; --h: 21.6%" aria-hidden="true"><b>Menú</b></span>
+              <span class="dominios__selecao" style="--x: 20.3%; --y: 27%; --w: 43.4%; --h: 7.6%" aria-hidden="true"><b>Generador con IA</b></span>
+              <span class="dominios__cursor" aria-hidden="true">
+                <i></i>
+                <svg viewBox="0 0 20 22"><path d="M2.2 1.6 17.4 12.1l-6.9 1.2-3.6 6.9z" /></svg>
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="dominios__texto">
+          <div class="dominios__texto-a">
+            <h3 class="dominios__nome">Front-end</h3>
+            <p class="dominios__desc">La pantalla que el cliente ve y usa todos los días: paneles, formularios y áreas internas con aspecto de producto caro.</p>
+          </div>
+          <p class="dominios__curso"><span>Módulo 2</span><span>Skill SaaS Premium UI</span></p>
+        </div>
+      </article>
+
+      <!-- 02 · Back-end ------------------------------------------------------------- -->
+      <article class="cartao spot dominios__cartao dominios__cartao--back">
+        <div
+          class="dominios__ui dominios__banco"
+          role="img"
+          aria-label="Ejemplo de tabla de alumnos en la base de datos, con la seguridad por fila (RLS) activada y un registro nuevo que entra con cada venta."
+        >
+          <div class="dominios__tabela">
+            <div class="dominios__tabela-topo">
+              <span class="dominios__tabela-nome">
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5" /><path d="M3.5 9.5h17M9.5 9.5v10" /></svg>
+                alumnos
+              </span>
+              <span class="dominios__rls">
+                <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+                RLS activo
+              </span>
+            </div>
+            <div class="dominios__cols"><span>alumno</span><span>plan</span><span>acceso</span></div>
+            <div class="dominios__vao">
+              <ul class="dominios__linhas">
+                <li class="dominios__linha"><span>eli•••@email.com</span><span>Anual</span><span class="dominios__acesso">liberado</span></li>
+                <li class="dominios__linha"><span>bru•••@email.com</span><span>Mensual</span><span class="dominios__acesso">liberado</span></li>
+                <li class="dominios__linha"><span>ana•••@email.com</span><span>Anual</span><span class="dominios__acesso">liberado</span></li>
+                <li class="dominios__linha"><span>car•••@email.com</span><span>Anual</span><span class="dominios__acesso">liberado</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="dominios__texto">
+          <div class="dominios__texto-a">
+            <h3 class="dominios__nome">Back-end</h3>
+            <p class="dominios__desc">Login, base de datos y reglas de acceso en Supabase: cada persona solo ve lo suyo.</p>
+          </div>
+          <p class="dominios__curso"><span>Módulos 2 y 4</span><span>Skill Blindar Sistema</span></p>
+        </div>
+      </article>
+
+      <!-- 03 · Pagamento ------------------------------------------------------------ -->
+      <article class="cartao spot dominios__cartao dominios__cartao--pag">
+        <div
+          class="dominios__ui dominios__pix"
+          role="img"
+          aria-label="Ejemplo de checkout con Pix: el código QR, el código para copiar y pegar y el pago aprobado."
+        >
+          <div class="dominios__checkout">
+            <div class="dominios__loja">
+              <span class="dominios__avatar">F</span>
+              <span class="dominios__loja-nome"><b>Curso de Fotografía</b><small>Acceso anual</small></span>
+              <span class="dominios__valor">US$&nbsp;39,00</span>
+            </div>
+            <div class="dominios__abas"><span class="is-ativa">Pix</span><span>Tarjeta</span></div>
+            <div class="dominios__qr-area">
+              <div class="dominios__qr">
+                <svg viewBox="-1.5 -1.5 28 28" aria-hidden="true">
+                  <path
+                    class="dominios__qr-mod"
+                    d="M9 0h1v1h-1zM11 0h1v1h-1zM14 0h2v1h-2zM8 1h1v1h-1zM10 1h1v1h-1zM12 1h2v1h-2zM15 1h2v1h-2zM10 2h1v1h-1zM12 2h3v1h-3zM16 2h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM12 3h3v1h-3zM8 4h1v1h-1zM10 4h1v1h-1zM13 4h2v1h-2zM8 5h2v1h-2zM11 5h1v1h-1zM13 5h3v1h-3zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h2v1h-2zM15 6h2v1h-2zM11 7h1v1h-1zM13 7h1v1h-1zM2 8h1v1h-1zM4 8h1v1h-1zM6 8h3v1h-3zM11 8h2v1h-2zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h3v1h-3zM0 9h2v1h-2zM3 9h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM12 9h1v1h-1zM14 9h1v1h-1zM18 9h1v1h-1zM21 9h4v1h-4zM0 10h1v1h-1zM2 10h2v1h-2zM6 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM12 10h5v1h-5zM18 10h1v1h-1zM20 10h2v1h-2zM24 10h1v1h-1zM0 11h4v1h-4zM6 11h2v1h-2zM10 11h1v1h-1zM12 11h1v1h-1zM14 11h1v1h-1zM16 11h3v1h-3zM23 11h1v1h-1zM3 12h1v1h-1zM6 12h3v1h-3zM10 12h1v1h-1zM12 12h1v1h-1zM15 12h1v1h-1zM19 12h1v1h-1zM21 12h2v1h-2zM6 13h2v1h-2zM10 13h5v1h-5zM16 13h3v1h-3zM20 13h2v1h-2zM24 13h1v1h-1zM0 14h1v1h-1zM4 14h2v1h-2zM7 14h1v1h-1zM10 14h2v1h-2zM13 14h2v1h-2zM18 14h1v1h-1zM20 14h1v1h-1zM23 14h1v1h-1zM0 15h3v1h-3zM6 15h7v1h-7zM15 15h3v1h-3zM19 15h1v1h-1zM21 15h3v1h-3zM0 16h4v1h-4zM7 16h6v1h-6zM15 16h1v1h-1zM22 16h2v1h-2zM10 17h1v1h-1zM13 17h1v1h-1zM15 17h1v1h-1zM22 17h1v1h-1zM8 18h2v1h-2zM11 18h2v1h-2zM15 18h1v1h-1zM23 18h1v1h-1zM8 19h1v1h-1zM12 19h1v1h-1zM21 19h1v1h-1zM23 19h1v1h-1zM8 20h1v1h-1zM12 20h1v1h-1zM14 20h2v1h-2zM21 20h1v1h-1zM23 20h2v1h-2zM8 21h2v1h-2zM13 21h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM23 21h1v1h-1zM10 22h1v1h-1zM14 22h3v1h-3zM18 22h1v1h-1zM21 22h1v1h-1zM24 22h1v1h-1zM8 23h2v1h-2zM11 23h1v1h-1zM13 23h1v1h-1zM18 23h2v1h-2zM24 23h1v1h-1zM8 24h1v1h-1zM11 24h3v1h-3zM15 24h10v1h-10z"
+                  />
+                  <path
+                    class="dominios__qr-marc"
+                    fill-rule="evenodd"
+                    d="M0 0h7v7h-7zM1 1v5h5v-5zM2 2h3v3h-3zM18 0h7v7h-7zM19 1v5h5v-5zM20 2h3v3h-3zM0 18h7v7h-7zM1 19v5h5v-5zM2 20h3v3h-3zM16 16h5v5h-5zM17 17v3h3v-3zM18 18h1v1h-1z"
+                  />
+                </svg>
+                <i class="dominios__scan" aria-hidden="true"></i>
+              </div>
+              <div class="dominios__qr-info">
+                <small>Pix copia y pega</small>
+                <span class="dominios__codigo">00020101021226…</span>
+                <span class="dominios__copiar">
+                  <svg viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2" /><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2" /></svg>
+                  Copiar
+                </span>
+              </div>
+            </div>
+            <div class="dominios__status">
+              <span class="dominios__status-espera"><i class="dominios__giro"></i>Esperando el pago</span>
+              <span class="dominios__status-ok">
+                <i class="dominios__ok"><svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.6 3.6 7.4-8.2" /></svg></i>
+                Pago aprobado
+              </span>
+            </div>
+          </div>
+        </div>
+        <div class="dominios__texto">
+          <div class="dominios__texto-a">
+            <h3 class="dominios__nome">Pagos</h3>
+            <p class="dominios__desc">Pix y tarjeta en tu propio checkout, o conectado a la pasarela de pago que ya usas.</p>
+          </div>
+          <p class="dominios__curso"><span>Módulo 3</span><span>Skills Checkout Asaas y Gateway de Pago</span></p>
+        </div>
+      </article>
+
+      <!-- 04 · Automação ------------------------------------------------------------ -->
+      <article class="cartao spot dominios__cartao dominios__cartao--auto">
+        <div
+          class="dominios__ui dominios__fluxo"
+          role="img"
+          aria-label="Ejemplo de automatización en tres pasos conectados: pago aprobado, libera el acceso en el área de miembros y envía el correo de bienvenida."
+        >
+          <div class="dominios__nos">
+            <div class="dominios__no">
+              <span class="dominios__no-ico">
+                <svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12.5" rx="2.5" /><path d="M3 10.5h18M7 15h3.5" /></svg>
+              </span>
+              <span class="dominios__no-txt"><b>Pago aprobado</b><small>Pix · US$ 39,00</small></span>
+              <span class="dominios__no-ok"><svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.6 3.6 7.4-8.2" /></svg></span>
+            </div>
+            <span class="dominios__cabo"><i class="dominios__pulso"></i></span>
+            <div class="dominios__no">
+              <span class="dominios__no-ico">
+                <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="9.5" rx="2" /><path d="M8 11V8a4 4 0 0 1 7.6-1.8" /></svg>
+              </span>
+              <span class="dominios__no-txt"><b>Libera el acceso</b><small>Área de miembros</small></span>
+              <span class="dominios__no-ok"><svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.6 3.6 7.4-8.2" /></svg></span>
+            </div>
+            <span class="dominios__cabo"><i class="dominios__pulso"></i></span>
+            <div class="dominios__no">
+              <span class="dominios__no-ico">
+                <svg viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" /><path d="m4.5 7.5 7.5 5.6 7.5-5.6" /></svg>
+              </span>
+              <span class="dominios__no-txt"><b>Envía el correo</b><small>Bienvenida</small></span>
+              <span class="dominios__no-ok"><svg viewBox="0 0 24 24"><path d="m6.5 12.5 3.6 3.6 7.4-8.2" /></svg></span>
+            </div>
+          </div>
+        </div>
+        <div class="dominios__texto">
+          <div class="dominios__texto-a">
+            <h3 class="dominios__nome">Automatización</h3>
+            <p class="dominios__desc">El sistema trabaja solo: la venta aprobada libera el acceso y envía el correo; el reembolso corta el acceso.</p>
+          </div>
+          <p class="dominios__curso"><span>Módulos 3 y 4</span><span>Skill Gateway de Pago</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+      <!-- =============================================================================
+     04 · portfolio · "Isso não é site. É sistema." (versão 3 "Aura")
+     Duas faixas de telas REAIS (feitas com a skill SaaS Premium UI e nas aulas) em molduras de
+     navegador, mais 2 molduras tracejadas "o seu sistema aqui" (placeholder honesto: não há
+     projetos de alunos ainda). Com movimento, src/js/sections/portfolio.js liga .is-rolagem e as
+     faixas deslizam devagar com a rolagem, em sentidos opostos (sem prender a dobra).
+     Sem JS ou com movimento reduzido: cada faixa vira um carrossel nativo (arrastar para o lado).
+     Empresas, nomes e números das telas são fictícios (dados de exemplo). Cada tela aparece uma vez na página;
+     as que eram claras ou tinham lima/verde estão em cópias recoloridas (…-violeta, …-escuro), no violeta da página.
+     Cada item tem --ar (largura ÷ altura da imagem): a moldura já nasce do tamanho certo.
+     ============================================================================= -->
+<section class="secao portfolio" id="portfolio" aria-labelledby="portfolio-titulo">
+  <div class="luz portfolio__luz" aria-hidden="true"></div>
+  <div class="container">
+    <header class="cabeca cabeca--centro portfolio__cabeca">
+      <h2 id="portfolio-titulo" class="titulo" data-split="palavras">No es un sitio.<br /><em>Es un sistema.</em></h2>
+      <div class="cabeca__texto" data-reveal data-reveal-delay=".15">
+        <p class="texto">
+          Sistemas de verdad, con login, base de datos y pagos. Las pantallas de abajo se hicieron con IA, en las clases del curso y con
+          la skill <strong>SaaS Premium UI</strong>.
+        </p>
+      </div>
+    </header>
+  </div>
+
+  <div class="portfolio__palco" data-reveal>
+    <!-- faixa A (com a rolagem, anda para a esquerda) -->
+    <ul class="portfolio__trilho portfolio__trilho--a" aria-label="Pantallas de sistemas, parte 1">
+      <li class="portfolio__item" style="--ar: 1.6">
+        <figure class="portfolio__fig">
+          <div class="janela portfolio__janela">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i><span class="janela__url">app/finanzas</span>
+            </div>
+            <img
+              src="/dds-es/assets/painel-financeiro-escuro-900-DV-EsKsC.webp"
+              srcset="/dds-es/assets/painel-financeiro-escuro-900-DV-EsKsC.webp 900w, /dds-es/assets/painel-financeiro-escuro-1600-B-0JSIu-.webp 1600w"
+              sizes="(min-width: 1024px) 480px, (min-width: 700px) 384px, 285px"
+              width="1600"
+              height="1000"
+              alt="Panel financiero de una agencia: ingresos del mes, gastos, saldo en caja, flujo de caja y proyección"
+              loading="lazy"
+              decoding="async"
+              draggable="false"
+            />
+          </div>
+          <figcaption class="portfolio__legenda"><strong>Finanzas de agencia</strong></figcaption>
+        </figure>
+      </li>
+      <li class="portfolio__item" style="--ar: 1.5534">
+        <figure class="portfolio__fig">
+          <div class="janela portfolio__janela">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i><span class="janela__url">app/clases</span>
+            </div>
+            <img
+              src="/dds-es/assets/galeria-membros-violeta-640-BqEHS-Ub.webp"
+              srcset="/dds-es/assets/galeria-membros-violeta-640-BqEHS-Ub.webp 640w, /dds-es/assets/galeria-membros-violeta-960-uTW2v7ap.webp 960w"
+              sizes="(min-width: 1024px) 466px, (min-width: 700px) 373px, 277px"
+              width="960"
+              height="618"
+              alt="Área de miembros: clase para seguir donde se quedó, progreso del alumno y las formaciones en filas"
+              loading="lazy"
+              decoding="async"
+              draggable="false"
+            />
+          </div>
+          <figcaption class="portfolio__legenda"><strong>Área de miembros</strong><span>Módulo 4</span></figcaption>
+        </figure>
+      </li>
+      <li class="portfolio__item portfolio__item--vazio" style="--ar: 1.46">
+        <figure class="portfolio__fig">
+          <div class="janela portfolio__janela portfolio__janela--vazia">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i><span class="janela__url">app/tu-sistema</span>
+            </div>
+            <div class="portfolio__vazio">
+              <div class="portfolio__esqueleto" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <p class="portfolio__vazio-txt"><span class="portfolio__mais" aria-hidden="true"></span><em>Tu sistema aquí.</em></p>
+            </div>
+          </div>
+          <figcaption class="portfolio__legenda"><strong>Para tu negocio</strong></figcaption>
+        </figure>
+      </li>
+      <li class="portfolio__item" style="--ar: 1.6">
+        <figure class="portfolio__fig">
+          <div class="janela portfolio__janela">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i><span class="janela__url">app/crm/lead</span>
+            </div>
+            <img
+              src="/dds-es/assets/painel-crm-lead-900-VIwtDRSt.webp"
+              srcset="/dds-es/assets/painel-crm-lead-900-VIwtDRSt.webp 900w, /dds-es/assets/painel-crm-lead-1600-D9pb0yEB.webp 1600w"
+              sizes="(min-width: 1024px) 480px, (min-width: 700px) 384px, 285px"
+              width="1600"
+              height="1000"
+              alt="Ficha de un lead en el CRM: etapas del embudo, valor estimado, contacto principal e historial de actividades"
+              loading="lazy"
+              decoding="async"
+              draggable="false"
+            />
+          </div>
+          <figcaption class="portfolio__legenda"><strong>CRM · ficha del lead</strong></figcaption>
+        </figure>
+      </li>
+    </ul>
+
+    <!-- faixa B (com a rolagem, anda para a direita) -->
+    <ul class="portfolio__trilho portfolio__trilho--b" aria-label="Pantallas de sistemas, parte 2">
+      <li class="portfolio__item" style="--ar: 1.6">
+        <figure class="portfolio__fig">
+          <div class="janela portfolio__janela">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i><span class="janela__url">app/guias</span>
+            </div>
+            <img
+              src="/dds-es/assets/galeria-guia-640-cnkcXttm.webp"
+              srcset="/dds-es/assets/galeria-guia-640-cnkcXttm.webp 640w, /dds-es/assets/galeria-guia-960-BNiwviWT.webp 960w"
+              sizes="(min-width: 1024px) 480px, (min-width: 700px) 384px, 285px"
+              width="960"
+              height="600"
+              alt="Litoral+, guía de viajes por suscripción: búsqueda por ciudad y fecha, guías de Guarujá y Ubatuba y fotos de las playas"
+              loading="lazy"
+              decoding="async"
+              draggable="false"
+            />
+          </div>
+          <figcaption class="portfolio__legenda"><strong>Guía por suscripción</strong><span>Módulo 2</span></figcaption>
+        </figure>
+      </li>
+      <li class="portfolio__item" style="--ar: 1.4184">
+        <figure class="portfolio__fig">
+          <div class="janela portfolio__janela">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i><span class="janela__url">app/ventas</span>
+            </div>
+            <img
+              src="/dds-es/assets/painel-vendas-violeta-900-CLZLPjQx.webp"
+              srcset="/dds-es/assets/painel-vendas-violeta-900-CLZLPjQx.webp 900w, /dds-es/assets/painel-vendas-violeta-1600-HUgC5jet.webp 1600w"
+              sizes="(min-width: 1024px) 426px, (min-width: 700px) 340px, 252px"
+              width="1600"
+              height="1128"
+              alt="Panel de ventas: meta del mes, ventas por semana, ingresos del año y las últimas ventas"
+              loading="lazy"
+              decoding="async"
+              draggable="false"
+            />
+          </div>
+          <figcaption class="portfolio__legenda"><strong>Panel de ventas</strong></figcaption>
+        </figure>
+      </li>
+      <li class="portfolio__item" style="--ar: 1.6">
+        <figure class="portfolio__fig">
+          <div class="janela portfolio__janela">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i><span class="janela__url">app/crm/leads</span>
+            </div>
+            <img
+              src="/dds-es/assets/painel-crm-lista-escuro-900-BrGzvL8k.webp"
+              srcset="/dds-es/assets/painel-crm-lista-escuro-900-BrGzvL8k.webp 900w, /dds-es/assets/painel-crm-lista-escuro-1600-Q1jdKzWH.webp 1600w"
+              sizes="(min-width: 1024px) 480px, (min-width: 700px) 384px, 285px"
+              width="1600"
+              height="1000"
+              alt="Lista de leads de un CRM: empresa, estado, valor estimado, responsable y última interacción"
+              loading="lazy"
+              decoding="async"
+              draggable="false"
+            />
+          </div>
+          <figcaption class="portfolio__legenda"><strong>CRM · lista de leads</strong></figcaption>
+        </figure>
+      </li>
+      <li class="portfolio__item portfolio__item--vazio" style="--ar: 1.46">
+        <figure class="portfolio__fig">
+          <div class="janela portfolio__janela portfolio__janela--vazia">
+            <div class="janela__barra" aria-hidden="true">
+              <i></i><i></i><i></i><span class="janela__url">app/tu-cliente</span>
+            </div>
+            <div class="portfolio__vazio">
+              <div class="portfolio__esqueleto" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+              <p class="portfolio__vazio-txt"><span class="portfolio__mais" aria-hidden="true"></span><em>Tu sistema aquí.</em></p>
+            </div>
+          </div>
+          <figcaption class="portfolio__legenda"><strong>Para un cliente</strong></figcaption>
+        </figure>
+      </li>
+    </ul>
+  </div>
+
+  <div class="container portfolio__pe" data-reveal>
+    <a class="btn btn--primario" href="#oferta" data-magnetico>
+      <span class="btn__rotulo">Quiero construir el mío</span>
+      <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+    </a>
+    <p class="portfolio__nota">Las empresas, nombres y números de las pantallas son de ejemplo.</p>
+  </div>
+</section>
+
+      <!-- =====================================================================================
+     curso · 05 · "O que tem dentro" (ver DESIGN.md, seção 3)
+     As 6 capas reais num palco: chão de luz, luz violeta embaixo da capa ativa e leve
+     inclinação 3D (data-tilt). Passar o mouse, tocar ou focar uma capa mostra as aulas
+     daquele módulo no painel logo abaixo (padrão de abas: setas, Home e End).
+     No celular as capas viram um carrossel com encaixe; a capa do centro é a ativa.
+     Sem JS: todos os painéis aparecem um embaixo do outro.
+     Aulas = BRIEF (área de membros em 18/11). "Em breve" marcado com honestidade.
+     ===================================================================================== -->
+<section class="secao curso" id="curso" aria-labelledby="curso-titulo">
+  <div class="curso__atmosfera" aria-hidden="true">
+    <div class="luz curso__luz"></div>
+  </div>
+
+  <div class="container">
+    <header class="cabeca curso__cabeca">
+      <p class="rotulo">El curso</p>
+      <h2 id="curso-titulo" class="titulo" data-split="palavras">Por dentro, <em>portada a portada.</em></h2>
+      <div class="cabeca__texto">
+        <p class="texto" data-reveal>
+          Son 18 clases ya disponibles, en 4 módulos: construyes tu primer sistema, configuras dominio, correo y pagos, y
+          montas un área de miembros. Elige una portada para ver las clases.
+        </p>
+        <dl class="curso__numeros" data-reveal data-reveal-grupo>
+          <div class="curso__numero">
+            <dt>Módulos<br />disponibles</dt>
+            <dd data-contar="4">4</dd>
+          </div>
+          <div class="curso__numero">
+            <dt>Clases<br />disponibles</dt>
+            <dd data-contar="18">18</dd>
+          </div>
+          <div class="curso__numero">
+            <dt>Módulos<br />próximamente</dt>
+            <dd>+2</dd>
+          </div>
+        </dl>
+      </div>
+    </header>
+  </div>
+
+  <!-- ---------------------------------------------------------------- o palco das capas -->
+  <div class="curso__palco">
+    <div class="curso__fila" role="tablist" aria-label="Módulos del curso" data-reveal data-reveal-grupo>
+      <button class="curso__capa is-ativa" type="button" role="tab" id="curso-aba-1" aria-selected="true" aria-controls="curso-painel-1" style="--i: 0">
+        <span class="curso__piso" aria-hidden="true"><i></i></span>
+        <span class="curso__capa-corpo">
+          <span class="curso__capa-tilt" data-tilt="7">
+            <img src="/dds-es/assets/capa-01-vibe-coding-360-DQyAA-fn.webp" srcset="/dds-es/assets/capa-01-vibe-coding-360-DQyAA-fn.webp 360w, /dds-es/assets/capa-01-vibe-coding-540-DWS6mtkh.webp 540w" sizes="(min-width: 1024px) 230px, min(64vw, 290px)" width="540" height="860" alt="" loading="lazy" decoding="async" />
+            <span class="curso__capa-veu"></span>
+            <span class="curso__capa-brilho"></span>
+          </span>
+        </span>
+        <span class="sr-only">Módulo 1: Ya no serás el mismo (Vibe Coding)</span>
+      </button>
+
+      <button class="curso__capa" type="button" role="tab" id="curso-aba-2" aria-selected="false" aria-controls="curso-painel-2" tabindex="-1" style="--i: 1">
+        <span class="curso__piso" aria-hidden="true"><i></i></span>
+        <span class="curso__capa-corpo">
+          <span class="curso__capa-tilt" data-tilt="7">
+            <img src="/dds-es/assets/capa-02-primeiro-sistema-360-NO5CINic.webp" srcset="/dds-es/assets/capa-02-primeiro-sistema-360-NO5CINic.webp 360w, /dds-es/assets/capa-02-primeiro-sistema-540-C0TW-B3S.webp 540w" sizes="(min-width: 1024px) 230px, min(64vw, 290px)" width="540" height="860" alt="" loading="lazy" decoding="async" />
+            <span class="curso__capa-veu"></span>
+            <span class="curso__capa-brilho"></span>
+          </span>
+        </span>
+        <span class="sr-only">Módulo 2: Creando tu primer sistema</span>
+      </button>
+
+      <button class="curso__capa" type="button" role="tab" id="curso-aba-3" aria-selected="false" aria-controls="curso-painel-3" tabindex="-1" style="--i: 2">
+        <span class="curso__piso" aria-hidden="true"><i></i></span>
+        <span class="curso__capa-corpo">
+          <span class="curso__capa-tilt" data-tilt="7">
+            <img src="/dds-es/assets/capa-03-configuracoes-360-BhfH48io.webp" srcset="/dds-es/assets/capa-03-configuracoes-360-BhfH48io.webp 360w, /dds-es/assets/capa-03-configuracoes-540-CoECQRbK.webp 540w" sizes="(min-width: 1024px) 230px, min(64vw, 290px)" width="540" height="860" alt="" loading="lazy" decoding="async" />
+            <span class="curso__capa-veu"></span>
+            <span class="curso__capa-brilho"></span>
+          </span>
+        </span>
+        <span class="sr-only">Módulo 3: Configuraciones internas</span>
+      </button>
+
+      <button class="curso__capa" type="button" role="tab" id="curso-aba-4" aria-selected="false" aria-controls="curso-painel-4" tabindex="-1" style="--i: 3">
+        <span class="curso__piso" aria-hidden="true"><i></i></span>
+        <span class="curso__capa-corpo">
+          <span class="curso__capa-tilt" data-tilt="7">
+            <img src="/dds-es/assets/capa-04-area-de-membros-360-0yttWmZ4.webp" srcset="/dds-es/assets/capa-04-area-de-membros-360-0yttWmZ4.webp 360w, /dds-es/assets/capa-04-area-de-membros-540-CeC5cKiu.webp 540w" sizes="(min-width: 1024px) 230px, min(64vw, 290px)" width="540" height="860" alt="" loading="lazy" decoding="async" />
+            <span class="curso__capa-veu"></span>
+            <span class="curso__capa-brilho"></span>
+          </span>
+        </span>
+        <span class="sr-only">Módulo 4: Creando un área de miembros</span>
+      </button>
+
+      <button class="curso__capa curso__capa--breve" type="button" role="tab" id="curso-aba-5" aria-selected="false" aria-controls="curso-painel-5" tabindex="-1" style="--i: 4">
+        <span class="curso__piso" aria-hidden="true"><i></i></span>
+        <span class="curso__capa-corpo">
+          <span class="curso__capa-tilt" data-tilt="7">
+            <img src="/dds-es/assets/capa-05-saas-360-Cq_ZAPzH.webp" srcset="/dds-es/assets/capa-05-saas-360-Cq_ZAPzH.webp 360w, /dds-es/assets/capa-05-saas-540-BbfKTyS-.webp 540w" sizes="(min-width: 1024px) 230px, min(64vw, 290px)" width="540" height="860" alt="" loading="lazy" decoding="async" />
+            <span class="curso__capa-veu"></span>
+            <span class="curso__capa-brilho"></span>
+          </span>
+        </span>
+        <span class="sr-only">Módulo 5: Modelo de negocio con SaaS (próximamente)</span>
+      </button>
+
+      <button class="curso__capa curso__capa--breve" type="button" role="tab" id="curso-aba-6" aria-selected="false" aria-controls="curso-painel-6" tabindex="-1" style="--i: 5">
+        <span class="curso__piso" aria-hidden="true"><i></i></span>
+        <span class="curso__capa-corpo">
+          <span class="curso__capa-tilt" data-tilt="7">
+            <img src="/dds-es/assets/capa-06-crm-360-BE2ZjLQj.webp" srcset="/dds-es/assets/capa-06-crm-360-BE2ZjLQj.webp 360w, /dds-es/assets/capa-06-crm-540-BkBibY7V.webp 540w" sizes="(min-width: 1024px) 230px, min(64vw, 290px)" width="540" height="860" alt="" loading="lazy" decoding="async" />
+            <span class="curso__capa-veu"></span>
+            <span class="curso__capa-brilho"></span>
+          </span>
+        </span>
+        <span class="sr-only">Módulo 6: Construyendo un CRM (próximamente)</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="container">
+    <!-- ---------------------------------------------------------------- as aulas do módulo escolhido -->
+    <div class="curso__paineis" data-reveal>
+      <div class="curso__painel is-ativo" role="tabpanel" id="curso-painel-1" aria-labelledby="curso-aba-1" tabindex="0">
+        <div class="curso__painel-cabeca">
+          <p class="curso__painel-n"><span>Módulo 01 <i>/ 06</i></span><span class="curso__status"><i class="ponto-vivo"></i>Disponible</span></p>
+          <h3 class="titulo titulo--medio curso__painel-titulo">Ya no serás <em>el mismo.</em></h3>
+          <div class="curso__painel-pe">
+            <div class="curso__progresso" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i></div>
+            <p class="curso__painel-resumo">Vibe Coding · 4 clases disponibles</p>
+          </div>
+        </div>
+        <ol class="curso__aulas">
+          <li class="curso__aula"><span class="curso__aula-n">01</span><span class="curso__aula-nome">Ya no serás el mismo después de este entrenamiento</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">02</span><span class="curso__aula-nome">Las herramientas que necesitas</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">03</span><span class="curso__aula-nome">Las posibilidades</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">04</span><span class="curso__aula-nome">Configuraciones iniciales</span></li>
+        </ol>
+      </div>
+
+      <div class="curso__painel" role="tabpanel" id="curso-painel-2" aria-labelledby="curso-aba-2" tabindex="0">
+        <div class="curso__painel-cabeca">
+          <p class="curso__painel-n"><span>Módulo 02 <i>/ 06</i></span><span class="curso__status"><i class="ponto-vivo"></i>Disponible</span></p>
+          <h3 class="titulo titulo--medio curso__painel-titulo">Creando tu <em>primer sistema.</em></h3>
+          <div class="curso__painel-pe">
+            <div class="curso__progresso" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i></i></div>
+            <p class="curso__painel-resumo">5 clases disponibles · 1 próximamente</p>
+          </div>
+        </div>
+        <ol class="curso__aulas">
+          <li class="curso__aula"><span class="curso__aula-n">01</span><span class="curso__aula-nome">Entendiendo el proyecto y creando la identidad visual</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">02</span><span class="curso__aula-nome">Definiendo el alcance del proyecto</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">03</span><span class="curso__aula-nome">Creando el MVP</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">04</span><span class="curso__aula-nome">Agregando nuevas funcionalidades</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">05</span><span class="curso__aula-nome">Experiencia del usuario</span></li>
+          <li class="curso__aula curso__aula--breve"><span class="curso__aula-n">06</span><span class="curso__aula-nome">Haciendo los últimos ajustes</span><span class="curso__breve">Próximamente</span></li>
+        </ol>
+      </div>
+
+      <div class="curso__painel" role="tabpanel" id="curso-painel-3" aria-labelledby="curso-aba-3" tabindex="0">
+        <div class="curso__painel-cabeca">
+          <p class="curso__painel-n"><span>Módulo 03 <i>/ 06</i></span><span class="curso__status"><i class="ponto-vivo"></i>Disponible</span></p>
+          <h3 class="titulo titulo--medio curso__painel-titulo">Configuraciones <em>internas.</em></h3>
+          <div class="curso__painel-pe">
+            <div class="curso__progresso" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i></i><i></i><i></i></div>
+            <p class="curso__painel-resumo">3 clases disponibles · 3 próximamente</p>
+          </div>
+        </div>
+        <ol class="curso__aulas">
+          <li class="curso__aula"><span class="curso__aula-n">01</span><span class="curso__aula-nome">Configurando el dominio</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">02</span><span class="curso__aula-nome">Configurando el envío de correos</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">03</span><span class="curso__aula-nome">Sistema de pagos</span></li>
+          <li class="curso__aula curso__aula--breve"><span class="curso__aula-n">04</span><span class="curso__aula-nome">Creando el botón: Iniciar sesión con Google</span><span class="curso__breve">Próximamente</span></li>
+          <li class="curso__aula curso__aula--breve"><span class="curso__aula-n">05</span><span class="curso__aula-nome">Cómo hacer que tu sistema sea seguro</span><span class="curso__breve">Próximamente</span></li>
+          <li class="curso__aula curso__aula--breve"><span class="curso__aula-n">06</span><span class="curso__aula-nome">Cómo adecuar tu sistema a las leyes de protección de datos</span><span class="curso__breve">Próximamente</span></li>
+        </ol>
+      </div>
+
+      <div class="curso__painel" role="tabpanel" id="curso-painel-4" aria-labelledby="curso-aba-4" tabindex="0">
+        <div class="curso__painel-cabeca">
+          <p class="curso__painel-n"><span>Módulo 04 <i>/ 06</i></span><span class="curso__status"><i class="ponto-vivo"></i>Disponible</span></p>
+          <h3 class="titulo titulo--medio curso__painel-titulo">Creando un <em>área de miembros.</em></h3>
+          <div class="curso__painel-pe">
+            <div class="curso__progresso" aria-hidden="true"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i></div>
+            <p class="curso__painel-resumo">6 clases disponibles</p>
+          </div>
+        </div>
+        <ol class="curso__aulas">
+          <li class="curso__aula"><span class="curso__aula-n">01</span><span class="curso__aula-nome">Vamos a crear un área de miembros</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">02</span><span class="curso__aula-nome">Todas las etapas</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">03</span><span class="curso__aula-nome">Creando el MVP</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">04</span><span class="curso__aula-nome">Configurando el pago y la liberación de las clases</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">05</span><span class="curso__aula-nome">Mejorando la estructura</span></li>
+          <li class="curso__aula"><span class="curso__aula-n">06</span><span class="curso__aula-nome">Finalizando el visual</span></li>
+        </ol>
+      </div>
+
+      <div class="curso__painel curso__painel--breve" role="tabpanel" id="curso-painel-5" aria-labelledby="curso-aba-5" tabindex="0">
+        <div class="curso__painel-cabeca">
+          <p class="curso__painel-n"><span>Módulo 05 <i>/ 06</i></span><span class="curso__status curso__status--breve">Próximamente</span></p>
+          <h3 class="titulo titulo--medio curso__painel-titulo">Modelo de negocio <em>con SaaS.</em></h3>
+        </div>
+        <div class="curso__vazio">
+          <ol class="curso__esqueleto" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+          <p class="curso__vazio-txt">Las clases de este módulo todavía no están disponibles.</p>
+        </div>
+      </div>
+
+      <div class="curso__painel curso__painel--breve" role="tabpanel" id="curso-painel-6" aria-labelledby="curso-aba-6" tabindex="0">
+        <div class="curso__painel-cabeca">
+          <p class="curso__painel-n"><span>Módulo 06 <i>/ 06</i></span><span class="curso__status curso__status--breve">Próximamente</span></p>
+          <h3 class="titulo titulo--medio curso__painel-titulo">Construyendo <em>un CRM.</em></h3>
+        </div>
+        <div class="curso__vazio">
+          <ol class="curso__esqueleto" aria-hidden="true"><li></li><li></li><li></li><li></li></ol>
+          <p class="curso__vazio-txt">Las clases de este módulo todavía no están disponibles.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ---------------------------------------------------------------- o bônus -->
+    <article class="curso__bonus cartao cartao--acento cartao--brilho spot" aria-labelledby="curso-bonus-titulo" data-reveal>
+      <div class="curso__bonus-texto">
+        <p class="curso__bonus-selo"><span class="chip chip--acento">Bono</span></p>
+        <h3 id="curso-bonus-titulo" class="titulo titulo--medio curso__bonus-titulo">Reuniones reales <em>con clientes.</em></h3>
+        <p class="texto curso__bonus-desc">
+          Dos grabaciones de reuniones reales. Ves cómo conduzco un proyecto, desde la primera conversación hasta dejar todo alineado.
+        </p>
+        <ul class="curso__gravacoes">
+          <li class="curso__gravacao">
+            <span class="curso__play" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5.5 3.8v8.4L12 8z" /></svg></span>
+            <span class="curso__gravacao-nome">Reunión inicial con el cliente</span>
+            <span class="curso__gravacao-n" aria-hidden="true">01</span>
+          </li>
+          <li class="curso__gravacao">
+            <span class="curso__play" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M5.5 3.8v8.4L12 8z" /></svg></span>
+            <span class="curso__gravacao-nome">Reunión con el cliente</span>
+            <span class="curso__gravacao-n" aria-hidden="true">02</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- ilustração: a chamada gravada (decorativa; o conteúdo está no texto ao lado) -->
+      <div class="curso__chamada janela" aria-hidden="true">
+        <div class="janela__barra">
+          <i></i><i></i><i></i>
+          <span class="janela__url">
+            <svg viewBox="0 0 12 12"><rect x="2.5" y="5.5" width="7" height="5" rx="1.2" /><path d="M4.2 5.5V4a1.8 1.8 0 0 1 3.6 0v1.5" /></svg>
+            reunión con cliente
+          </span>
+        </div>
+        <div class="curso__chamada-tela">
+          <div class="curso__bloco curso__bloco--tom">
+            <img src="/dds-es/assets/tom-480-CT9vMbFn.webp" srcset="/dds-es/assets/tom-480-CT9vMbFn.webp 480w, /dds-es/assets/tom-760-l3nNgnj6.webp 760w" sizes="(min-width: 1024px) 300px, 44vw" width="480" height="602" alt="" loading="lazy" decoding="async" />
+            <span class="curso__etiqueta"><i class="curso__fala"><b></b><b></b><b></b></i>Tom Melo</span>
+          </div>
+          <div class="curso__bloco curso__bloco--cliente">
+            <span class="curso__avatar"><svg viewBox="0 0 48 48"><circle cx="24" cy="18" r="8" /><path d="M9 41c1.8-8 8-12.5 15-12.5S37.2 33 39 41" /></svg></span>
+            <span class="curso__etiqueta">Cliente</span>
+          </div>
+        </div>
+        <div class="curso__controles">
+          <span class="curso__ctrl"><svg viewBox="0 0 20 20"><rect x="7.5" y="3" width="5" height="9" rx="2.5" /><path d="M5 9.5a5 5 0 0 0 10 0M10 14.5V17" /></svg></span>
+          <span class="curso__ctrl"><svg viewBox="0 0 20 20"><rect x="3" y="6" width="10" height="8" rx="2" /><path d="m13 9 4-2.2v6.4L13 11" /></svg></span>
+          <span class="curso__ctrl"><svg viewBox="0 0 20 20"><rect x="3" y="4" width="14" height="10" rx="2" /><path d="M10 11.5V7m-2 2 2-2 2 2M7 17h6" /></svg></span>
+          <span class="curso__rec"><i class="ponto-vivo ponto-vivo--acento"></i>Grabación</span>
+        </div>
+      </div>
+    </article>
+
+    <div class="curso__cta" data-reveal>
+      <a class="btn btn--primario btn--grande" href="#oferta" data-magnetico>
+        <span class="btn__rotulo">Quiero construir mi sistema</span>
+        <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+      </a>
+      <ul class="garantias" aria-label="Garantías">
+        <li><span data-oferta="garantia">7 días de garantía</span></li>
+        <li>Acceso inmediato</li>
+        <li><span data-oferta="acesso">Acceso de por vida</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+      <!-- =====================================================================================
+     skills · 06 · "7 skills instaladas no seu Claude" (ver DESIGN.md, seção 3)
+     Uma IDE: à esquerda a pasta ~/.claude/skills com as 7 skills (as abas, padrão
+     WAI-ARIA: setas, Home, End); à direita o SKILL.md da escolhida (a descrição entra
+     digitando) e o terminal com um pedido real e o que ela entrega (bloco de saída).
+     Troca sozinha, devagar, enquanto está na tela; para no clique, no mouse em cima,
+     no foco e no botão "Pausar". Movimento reduzido: sem troca automática e sem digitação.
+     Sem JS: os 7 painéis aparecem um embaixo do outro.
+     Textos: BRIEF (seção 1) + COMO-USAR.md / SKILL.md de cada skill (../Skills/).
+     ===================================================================================== -->
+<section class="secao skills" id="skills" aria-labelledby="skills-titulo">
+  <div class="skills__atmosfera" aria-hidden="true">
+    <div class="grade-fundo skills__grade"></div>
+    <div class="luz skills__luz"></div>
+  </div>
+
+  <div class="container">
+    <header class="cabeca skills__cabeca">
+      <p class="rotulo">Las skills</p>
+      <h2 id="skills-titulo" class="titulo" data-split="palavras">7 skills instaladas <em>en tu Claude.</em></h2>
+      <div class="cabeca__texto">
+        <p class="texto" data-reveal>
+          Una skill es un paquete de instrucciones que Claude sigue por su cuenta. La instalas una vez y, cuando pides algo de
+          esa área, ya lo hace de la forma correcta: alcance, pantallas, pagos, seguridad, protección de datos y gamificación.
+        </p>
+      </div>
+    </header>
+
+    <div class="skills__palco" data-reveal>
+      <div class="skills__ide janela spot">
+        <div class="janela__barra skills__barra">
+          <i></i><i></i><i></i>
+          <span class="janela__url">
+            <svg viewBox="0 0 12 12" aria-hidden="true"><rect x="2.5" y="5.5" width="7" height="5" rx="1.2" /><path d="M4.2 5.5V4a1.8 1.8 0 0 1 3.6 0v1.5" /></svg>
+            claude code · ~/.claude/skills
+          </span>
+        </div>
+
+        <div class="skills__corpo">
+          <!-- ------------------------------------------------ explorador (as abas) -->
+          <div class="skills__lateral">
+            <p class="skills__secao-nome" aria-hidden="true">Explorador</p>
+            <p class="skills__raiz" aria-hidden="true">
+              <svg viewBox="0 0 16 16"><path d="M4 6l4 4 4-4" /></svg>
+              .claude/skills
+              <span class="skills__conta">7</span>
+            </p>
+            <div class="skills__arvore" role="tablist" aria-label="Las 7 skills" aria-orientation="vertical">
+              <button class="skills__aba is-ativa" type="button" role="tab" id="skills-aba-1" aria-selected="true" aria-controls="skills-painel-1">
+                <svg class="skills__pasta-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 4.25c0-.55.45-1 1-1h3.1l1.4 1.5h6c.55 0 1 .45 1 1v6.5c0 .55-.45 1-1 1H2.75c-.55 0-1-.45-1-1z" /></svg>
+                <span class="skills__aba-nome" aria-hidden="true">kickoff-de-projeto</span>
+                <span class="sr-only">Kickoff de Proyecto</span>
+                <span class="skills__aba-prog" aria-hidden="true"></span>
+              </button>
+              <button class="skills__aba" type="button" role="tab" id="skills-aba-2" aria-selected="false" aria-controls="skills-painel-2" tabindex="-1">
+                <svg class="skills__pasta-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 4.25c0-.55.45-1 1-1h3.1l1.4 1.5h6c.55 0 1 .45 1 1v6.5c0 .55-.45 1-1 1H2.75c-.55 0-1-.45-1-1z" /></svg>
+                <span class="skills__aba-nome" aria-hidden="true">saas-premium-ui</span>
+                <span class="sr-only">SaaS Premium UI</span>
+                <span class="skills__aba-prog" aria-hidden="true"></span>
+              </button>
+              <button class="skills__aba" type="button" role="tab" id="skills-aba-3" aria-selected="false" aria-controls="skills-painel-3" tabindex="-1">
+                <svg class="skills__pasta-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 4.25c0-.55.45-1 1-1h3.1l1.4 1.5h6c.55 0 1 .45 1 1v6.5c0 .55-.45 1-1 1H2.75c-.55 0-1-.45-1-1z" /></svg>
+                <span class="skills__aba-nome" aria-hidden="true">conectar-gateway-pagamento</span>
+                <span class="sr-only">Gateway de Pago</span>
+                <span class="skills__aba-prog" aria-hidden="true"></span>
+              </button>
+              <button class="skills__aba" type="button" role="tab" id="skills-aba-4" aria-selected="false" aria-controls="skills-painel-4" tabindex="-1">
+                <svg class="skills__pasta-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 4.25c0-.55.45-1 1-1h3.1l1.4 1.5h6c.55 0 1 .45 1 1v6.5c0 .55-.45 1-1 1H2.75c-.55 0-1-.45-1-1z" /></svg>
+                <span class="skills__aba-nome" aria-hidden="true">checkout-asaas</span>
+                <span class="sr-only">Checkout Asaas</span>
+                <span class="skills__aba-prog" aria-hidden="true"></span>
+              </button>
+              <button class="skills__aba" type="button" role="tab" id="skills-aba-5" aria-selected="false" aria-controls="skills-painel-5" tabindex="-1">
+                <svg class="skills__pasta-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 4.25c0-.55.45-1 1-1h3.1l1.4 1.5h6c.55 0 1 .45 1 1v6.5c0 .55-.45 1-1 1H2.75c-.55 0-1-.45-1-1z" /></svg>
+                <span class="skills__aba-nome" aria-hidden="true">blindar-sistema</span>
+                <span class="sr-only">Blindar Sistema</span>
+                <span class="skills__aba-prog" aria-hidden="true"></span>
+              </button>
+              <button class="skills__aba" type="button" role="tab" id="skills-aba-6" aria-selected="false" aria-controls="skills-painel-6" tabindex="-1">
+                <svg class="skills__pasta-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 4.25c0-.55.45-1 1-1h3.1l1.4 1.5h6c.55 0 1 .45 1 1v6.5c0 .55-.45 1-1 1H2.75c-.55 0-1-.45-1-1z" /></svg>
+                <span class="skills__aba-nome" aria-hidden="true">lgpd-para-sistemas</span>
+                <span class="sr-only">LGPD para Sistemas</span>
+                <span class="skills__aba-prog" aria-hidden="true"></span>
+              </button>
+              <button class="skills__aba" type="button" role="tab" id="skills-aba-7" aria-selected="false" aria-controls="skills-painel-7" tabindex="-1">
+                <svg class="skills__pasta-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M1.75 4.25c0-.55.45-1 1-1h3.1l1.4 1.5h6c.55 0 1 .45 1 1v6.5c0 .55-.45 1-1 1H2.75c-.55 0-1-.45-1-1z" /></svg>
+                <span class="skills__aba-nome" aria-hidden="true">gamificacao-area-de-membros</span>
+                <span class="sr-only">Gamificación</span>
+                <span class="skills__aba-prog" aria-hidden="true"></span>
+              </button>
+            </div>
+
+            <!-- o que tem na pasta da skill escolhida (contagem real das pastas em ../Skills) -->
+            <div class="skills__arquivos" aria-hidden="true">
+              <p class="skills__secao-nome">En esta carpeta</p>
+              <ul class="skills__lista is-ativa"><li class="is-md">SKILL.md</li><li>references/<i>5</i></li></ul>
+              <ul class="skills__lista"><li class="is-md">SKILL.md</li><li>references/<i>12</i></li><li>assets/<i>3</i></li><li>scripts/<i>1</i></li></ul>
+              <ul class="skills__lista"><li class="is-md">SKILL.md</li></ul>
+              <ul class="skills__lista"><li class="is-md">SKILL.md</li><li>references/<i>5</i></li><li>assets/<i>11</i></li></ul>
+              <ul class="skills__lista"><li class="is-md">SKILL.md</li><li>references/<i>10</i></li><li>assets/<i>8</i></li><li>scripts/<i>2</i></li></ul>
+              <ul class="skills__lista"><li class="is-md">SKILL.md</li><li>references/<i>10</i></li><li>modelos/<i>8</i></li><li>scripts/<i>1</i></li></ul>
+              <ul class="skills__lista"><li class="is-md">SKILL.md</li><li>references/<i>6</i></li><li>assets/<i>20</i></li><li>scripts/<i>1</i></li></ul>
+            </div>
+          </div>
+
+          <!-- ------------------------------------------------ editor + terminal (os painéis) -->
+          <div class="skills__editor">
+            <div class="skills__guias" aria-hidden="true">
+              <span class="skills__guia is-on">
+                <svg viewBox="0 0 16 16"><path d="M4 2.5h5.5L12.5 5.5v8H4z" /><path d="M9.5 2.5v3h3" /></svg>
+                SKILL.md
+              </span>
+              <span class="skills__guia">COMO-USAR.md</span>
+            </div>
+
+            <div class="skills__paineis">
+              <!-- 01 · Kickoff de Projeto -->
+              <div class="skills__painel is-ativo" role="tabpanel" id="skills-painel-1" aria-labelledby="skills-aba-1" tabindex="0">
+                <p class="skills__migalha" aria-hidden="true">skills <i>›</i> kickoff-de-projeto <i>›</i> <b>SKILL.md</b></p>
+                <div class="skills__doc">
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <p class="skills__l" aria-hidden="true"><span class="skills__k">name:</span> kickoff-de-projeto</p>
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <h3 class="skills__l skills__nome"><span class="skills__cerq" aria-hidden="true">#</span>Kickoff de Proyecto</h3>
+                  <p class="skills__l skills__desc"><span class="skills__desc-txt">Explicas la idea a tu manera. Claude lee el material de la carpeta, investiga el mercado y arma el alcance completo, con cada pantalla.</span></p>
+                </div>
+                <div class="skills__terminal">
+                  <p class="skills__term-topo" aria-hidden="true"><span class="skills__term-aba">Terminal</span><span>claude · ~/patita</span></p>
+                  <p class="skills__pedido"><span class="skills__prompt" aria-hidden="true">›</span><span><span class="sr-only">Ejemplo de pedido: </span>Vamos a crear Patita, una app para agendar baño y corte en la tienda de mascotas del barrio. Investiga qué existe parecido y arma el alcance con cada pantalla.</span></p>
+                  <p class="skills__usa" aria-hidden="true">Skill(<b>kickoff-de-projeto</b>)</p>
+                  <ul class="skills__saida" aria-label="Lo que entrega">
+                    <li class="is-arquivo">escopo/produto.md</li>
+                    <li class="is-arquivo">escopo/benchmark.md</li>
+                    <li class="is-arquivo">escopo/telas.md</li>
+                    <li class="is-arquivo">escopo/fluxos.md</li>
+                    <li class="is-arquivo">escopo/roadmap.md</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- 02 · SaaS Premium UI -->
+              <div class="skills__painel" role="tabpanel" id="skills-painel-2" aria-labelledby="skills-aba-2" tabindex="0">
+                <p class="skills__migalha" aria-hidden="true">skills <i>›</i> saas-premium-ui <i>›</i> <b>SKILL.md</b></p>
+                <div class="skills__doc">
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <p class="skills__l" aria-hidden="true"><span class="skills__k">name:</span> saas-premium-ui</p>
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <h3 class="skills__l skills__nome"><span class="skills__cerq" aria-hidden="true">#</span>SaaS Premium UI</h3>
+                  <p class="skills__l skills__desc"><span class="skills__desc-txt">Paneles y pantallas con aspecto de producto caro, no de plantilla. Los paneles que ves en esta página se hicieron con ella.</span></p>
+                </div>
+                <div class="skills__terminal">
+                  <p class="skills__term-topo" aria-hidden="true"><span class="skills__term-aba">Terminal</span><span>claude · ~/mi-sistema</span></p>
+                  <p class="skills__pedido"><span class="skills__prompt" aria-hidden="true">›</span><span><span class="sr-only">Ejemplo de pedido: </span>Crea el panel de ventas con aspecto de producto caro. Muéstrame las direcciones visuales antes de construir.</span></p>
+                  <p class="skills__usa" aria-hidden="true">Skill(<b>saas-premium-ui</b>)</p>
+                  <ul class="skills__saida" aria-label="Lo que entrega">
+                    <li>2 a 3 direcciones visuales en prototipo</li>
+                    <li>fuentes, colores y componentes de la elegida</li>
+                    <li>pantallas revisadas en 375 y 1280 px</li>
+                    <li>navegación y celular pensados juntos</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- 03 · Gateway de Pagamento -->
+              <div class="skills__painel" role="tabpanel" id="skills-painel-3" aria-labelledby="skills-aba-3" tabindex="0">
+                <p class="skills__migalha" aria-hidden="true">skills <i>›</i> conectar-gateway-pagamento <i>›</i> <b>SKILL.md</b></p>
+                <div class="skills__doc">
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <p class="skills__l" aria-hidden="true"><span class="skills__k">name:</span> conectar-gateway-pagamento</p>
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <h3 class="skills__l skills__nome"><span class="skills__cerq" aria-hidden="true">#</span>Gateway de Pago</h3>
+                  <p class="skills__l skills__desc"><span class="skills__desc-txt">Conecta Hotmart, Kiwify, Eduzz, Stripe, Mercado Pago, Asaas y otros. Venta aprobada libera el acceso; reembolso y contracargo lo cortan solos.</span></p>
+                </div>
+                <div class="skills__terminal">
+                  <p class="skills__term-topo" aria-hidden="true"><span class="skills__term-aba">Terminal</span><span>claude · ~/area-de-miembros</span></p>
+                  <p class="skills__pedido"><span class="skills__prompt" aria-hidden="true">›</span><span><span class="sr-only">Ejemplo de pedido: </span>Mi gateway es Hotmart. Conéctalo a mi área de miembros para liberar el acceso automático después de la compra.</span></p>
+                  <p class="skills__usa" aria-hidden="true">Skill(<b>conectar-gateway-pagamento</b>)</p>
+                  <ul class="skills__saida" aria-label="Lo que entrega">
+                    <li>documentación oficial del gateway leída</li>
+                    <li>venta aprobada libera el acceso</li>
+                    <li>reembolso y contracargo cortan el acceso</li>
+                    <li>aviso repetido no libera dos veces</li>
+                    <li>paso a paso en el panel del gateway</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- 04 · Checkout Asaas -->
+              <div class="skills__painel" role="tabpanel" id="skills-painel-4" aria-labelledby="skills-aba-4" tabindex="0">
+                <p class="skills__migalha" aria-hidden="true">skills <i>›</i> checkout-asaas <i>›</i> <b>SKILL.md</b></p>
+                <div class="skills__doc">
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <p class="skills__l" aria-hidden="true"><span class="skills__k">name:</span> checkout-asaas</p>
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <h3 class="skills__l skills__nome"><span class="skills__cerq" aria-hidden="true">#</span>Checkout Asaas</h3>
+                  <p class="skills__l skills__desc"><span class="skills__desc-txt">Tu propio checkout con Asaas, la pasarela de pago de Brasil (Pix y tarjeta), dentro del sistema. Pagan sin salir del sitio y el acceso se libera solo.</span></p>
+                </div>
+                <div class="skills__terminal">
+                  <p class="skills__term-topo" aria-hidden="true"><span class="skills__term-aba">Terminal</span><span>claude · ~/mi-curso</span></p>
+                  <p class="skills__pedido"><span class="skills__prompt" aria-hidden="true">›</span><span><span class="sr-only">Ejemplo de pedido: </span>Quiero vender mi curso dentro del sistema, con Pix y tarjeta en cuotas por Asaas, sin que la persona salga del sitio.</span></p>
+                  <p class="skills__usa" aria-hidden="true">Skill(<b>checkout-asaas</b>)</p>
+                  <ul class="skills__saida" aria-label="Lo que entrega">
+                    <li>checkout con Pix y tarjeta en cuotas</li>
+                    <li>webhook con cola en Supabase</li>
+                    <li>acceso liberado cuando entra el pago</li>
+                    <li>correo de compra aprobada</li>
+                    <li>reembolso desde el admin</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- 05 · Blindar Sistema -->
+              <div class="skills__painel" role="tabpanel" id="skills-painel-5" aria-labelledby="skills-aba-5" tabindex="0">
+                <p class="skills__migalha" aria-hidden="true">skills <i>›</i> blindar-sistema <i>›</i> <b>SKILL.md</b></p>
+                <div class="skills__doc">
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <p class="skills__l" aria-hidden="true"><span class="skills__k">name:</span> blindar-sistema</p>
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <h3 class="skills__l skills__nome"><span class="skills__cerq" aria-hidden="true">#</span>Blindar Sistema</h3>
+                  <p class="skills__l skills__desc"><span class="skills__desc-txt">La auditoría de seguridad de un especialista, armada a partir de más de 20 problemas reales corregidos en un SaaS en producción.</span></p>
+                </div>
+                <div class="skills__terminal">
+                  <p class="skills__term-topo" aria-hidden="true"><span class="skills__term-aba">Terminal</span><span>claude · ~/mi-sistema</span></p>
+                  <p class="skills__pedido"><span class="skills__prompt" aria-hidden="true">›</span><span><span class="sr-only">Ejemplo de pedido: </span>Quiero blindar mi sistema antes de lanzar. Haz la auditoría de seguridad completa, explícame cada problema de forma simple y corrígelo.</span></p>
+                  <p class="skills__usa" aria-hidden="true">Skill(<b>blindar-sistema</b>)</p>
+                  <ul class="skills__saida" aria-label="Lo que entrega">
+                    <li>claves secretas fuera del código</li>
+                    <li>tablas protegidas por usuario</li>
+                    <li>pago liberado solo con webhook firmado</li>
+                    <li class="is-arquivo">SEGURANCA.md en lenguaje sencillo</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- 06 · LGPD para Sistemas -->
+              <div class="skills__painel" role="tabpanel" id="skills-painel-6" aria-labelledby="skills-aba-6" tabindex="0">
+                <p class="skills__migalha" aria-hidden="true">skills <i>›</i> lgpd-para-sistemas <i>›</i> <b>SKILL.md</b></p>
+                <div class="skills__doc">
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <p class="skills__l" aria-hidden="true"><span class="skills__k">name:</span> lgpd-para-sistemas</p>
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <h3 class="skills__l skills__nome"><span class="skills__cerq" aria-hidden="true">#</span>LGPD para Sistemas</h3>
+                  <p class="skills__l skills__desc"><span class="skills__desc-txt">Basada en la LGPD, la ley de protección de datos de Brasil (en la línea del RGPD europeo): 5 documentos según lo que hace tu sistema, más “descargar mis datos” y “eliminar mi cuenta”.</span></p>
+                </div>
+                <div class="skills__terminal">
+                  <p class="skills__term-topo" aria-hidden="true"><span class="skills__term-aba">Terminal</span><span>claude · ~/mi-sistema</span></p>
+                  <p class="skills__pedido"><span class="skills__prompt" aria-hidden="true">›</span><span><span class="sr-only">Ejemplo de pedido: </span>Quiero poner mi sistema al día en protección de datos. Haz la auditoría completa, corrige lo que se pueda y genera la política de privacidad y los términos.</span></p>
+                  <p class="skills__usa" aria-hidden="true">Skill(<b>lgpd-para-sistemas</b>)</p>
+                  <ul class="skills__saida" aria-label="Lo que entrega">
+                    <li class="is-arquivo">docs/lgpd/politica-de-privacidade.md</li>
+                    <li class="is-arquivo">docs/lgpd/termos-de-uso.md</li>
+                    <li class="is-arquivo">docs/lgpd/politica-de-cookies.md</li>
+                    <li class="is-arquivo">docs/lgpd/registro-das-operacoes.md</li>
+                    <li class="is-arquivo">docs/lgpd/plano-de-incidentes.md</li>
+                  </ul>
+                </div>
+              </div>
+
+              <!-- 07 · Gamificação -->
+              <div class="skills__painel" role="tabpanel" id="skills-painel-7" aria-labelledby="skills-aba-7" tabindex="0">
+                <p class="skills__migalha" aria-hidden="true">skills <i>›</i> gamificacao-area-de-membros <i>›</i> <b>SKILL.md</b></p>
+                <div class="skills__doc">
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <p class="skills__l" aria-hidden="true"><span class="skills__k">name:</span> gamificacao-area-de-membros</p>
+                  <p class="skills__l skills__l--meta" aria-hidden="true">---</p>
+                  <h3 class="skills__l skills__nome"><span class="skills__cerq" aria-hidden="true">#</span>Gamificación</h3>
+                  <p class="skills__l skills__desc"><span class="skills__desc-txt">Convierte tu área de miembros en un juego: XP, niveles, logros, celebraciones, títulos e insignias.</span></p>
+                </div>
+                <div class="skills__terminal">
+                  <p class="skills__term-topo" aria-hidden="true"><span class="skills__term-aba">Terminal</span><span>claude · ~/area-de-miembros</span></p>
+                  <p class="skills__pedido"><span class="skills__prompt" aria-hidden="true">›</span><span><span class="sr-only">Ejemplo de pedido: </span>Quiero gamificar mi área de miembros: XP, niveles, logros y títulos con insignias, estilo Duolingo. Hazlo todo y muéstramelo antes de publicar.</span></p>
+                  <p class="skills__usa" aria-hidden="true">Skill(<b>gamificacao-area-de-membros</b>)</p>
+                  <ul class="skills__saida" aria-label="Lo que entrega">
+                    <li>XP por minuto visto y por clase completada</li>
+                    <li>niveles, logros y ritmo de la semana</li>
+                    <li>celebraciones en pantalla completa</li>
+                    <li>títulos con insignias</li>
+                    <li>bloqueo para no marcar clases sin verlas</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills__status">
+          <span class="skills__status-item"><i class="ponto-vivo ponto-vivo--acento" aria-hidden="true"></i>7 skills instaladas</span>
+          <span class="skills__status-item skills__so-pc" aria-hidden="true">Claude Code · claude.ai</span>
+          <button class="skills__pausa" type="button" hidden>
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path class="skills__pausa-ii" d="M4 2.5v7M8 2.5v7" /><path class="skills__pausa-play" d="M3.6 2.2 9.8 6l-6.2 3.8z" /></svg>
+            <span class="skills__pausa-txt">Pausar rotación</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- =============================================================================
+     07 / QUEM ENSINA (instrutor)
+     À esquerda, o Tom numa "capa" da mesma família das capas dos módulos: luz violeta
+     de recorte atrás dele, feixe de cima, anéis finos, grão e o rodapé das capas
+     (@TOMMELLO.EDIT · DESENVOLVIMENTO DE SISTEMAS). Inclina com o cursor (data-tilt).
+     À direita, o nome no sistema de títulos, a bio curta e os 4 sistemas que ele
+     construiu com IA, cada um com o ponto "no ar".
+     Sem JS ou com movimento reduzido: tudo visível e parado.
+     ============================================================================= -->
+<section class="secao instrutor" id="instrutor" aria-labelledby="instrutor-titulo">
+  <span class="instrutor__luz" aria-hidden="true"></span>
+
+  <div class="container instrutor__grade">
+    <header class="instrutor__cabeca">
+      <h2 class="titulo instrutor__nome" id="instrutor-titulo" data-split="palavras">Tom <em>Melo.</em></h2>
+    </header>
+
+    <figure class="instrutor__retrato" data-tilt="3">
+      <div class="instrutor__capa">
+        <span class="instrutor__feixe" aria-hidden="true"></span>
+        <span class="instrutor__halo" aria-hidden="true"></span>
+        <span class="instrutor__aneis" aria-hidden="true"><i></i><i></i><i></i></span>
+        <img
+          class="instrutor__foto"
+          src="/dds-es/assets/tom-760-l3nNgnj6.webp"
+          srcset="/dds-es/assets/tom-480-CT9vMbFn.webp 480w, /dds-es/assets/tom-760-l3nNgnj6.webp 760w, /dds-es/assets/tom-1100-CUhDHyPZ.webp 1100w"
+          sizes="(min-width: 960px) 560px, 100vw"
+          width="760"
+          height="954"
+          loading="lazy"
+          decoding="async"
+          alt="Tom Melo, el instructor del curso, con lentes, chaqueta negra y camiseta de Upward."
+        />
+        <span class="instrutor__chao" aria-hidden="true"></span>
+        <span class="instrutor__grao" aria-hidden="true"></span>
+
+        <span class="instrutor__topo" aria-hidden="true">
+          <img src="/dds-es/assets/upward-logo-DHPXwi1Z.svg" alt="" width="84" height="18" loading="lazy" />
+        </span>
+        <span class="instrutor__barras" aria-hidden="true"></span>
+        <span class="instrutor__vertical" aria-hidden="true">© by tommello.edit</span>
+
+        <figcaption class="instrutor__legenda">
+          <span>@tommello.edit</span>
+          <span class="instrutor__legenda-curso">
+            Desarrollo de <b>Sistemas</b>
+            <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9 9 3M4.5 3H9v4.5" /></svg>
+          </span>
+        </figcaption>
+        <span class="instrutor__faixa" aria-hidden="true">
+          <svg viewBox="0 0 12 8"><path d="m2 2 4 4 4-4" /></svg>
+        </span>
+        <span class="instrutor__reflexo" aria-hidden="true"></span>
+        <span class="instrutor__varredura" aria-hidden="true"></span>
+      </div>
+    </figure>
+
+    <div class="instrutor__corpo">
+      <p class="texto texto--lead instrutor__bio" data-reveal>
+        Hace más de 6 años que creo páginas, videos y sistemas para clientes reales. Hoy construyo con IA los
+        sistemas de mi propio negocio, y ese es el camino que enseño aquí: <strong>del alcance al sistema publicado.</strong>
+      </p>
+
+      <!-- Cases (texto e números do dono, 18/11/2026): área de membros, Gravyx e KS Ótica, cada um com a logo.
+           Checkout e rastreio de vendas ficam numa linha menor embaixo. -->
+      <div class="instrutor__sistemas">
+        <p class="instrutor__sistemas-cab">Casos construidos con IA</p>
+        <ul class="instrutor__cases">
+          <li class="instrutor__case">
+            <span class="instrutor__logo" aria-hidden="true">
+              <img src="/dds-es/assets/case-upward-DZdji3lB.svg" alt="" width="30" height="30" loading="lazy" />
+            </span>
+            <span class="instrutor__case-txt">
+              <strong>Área de miembros de Upward <i class="ponto-vivo" aria-hidden="true"></i><span class="sr-only">(en línea)</span></strong>
+              <span>La plataforma de cursos de Upward, donde están las clases de este entrenamiento.</span>
+            </span>
+            <span class="instrutor__metrica"><b>+2.000</b><small>alumnos activos</small></span>
+          </li>
+          <li class="instrutor__case">
+            <span class="instrutor__logo" aria-hidden="true">
+              <img src="/dds-es/assets/case-gravyx-ZM-GyN8x.svg" alt="" width="32" height="28" loading="lazy" />
+            </span>
+            <span class="instrutor__case-txt">
+              <strong>Gravyx <i class="ponto-vivo" aria-hidden="true"></i><span class="sr-only">(en línea)</span></strong>
+              <span>SaaS de inteligencia artificial, con suscriptores activos.</span>
+            </span>
+            <span class="instrutor__metrica"><b>+30</b><small>modelos de IA</small></span>
+          </li>
+          <li class="instrutor__case">
+            <span class="instrutor__logo" aria-hidden="true">
+              <img src="/dds-es/assets/case-ksotica-CFuPvvdf.svg" alt="" width="30" height="29" loading="lazy" />
+            </span>
+            <span class="instrutor__case-txt">
+              <strong>KS Ótica <i class="ponto-vivo" aria-hidden="true"></i><span class="sr-only">(en línea)</span></strong>
+              <span>Sistema completo de gestión de una cadena de ópticas.</span>
+            </span>
+            <span class="instrutor__metrica"><b>6</b><small>sucursales</small></span>
+          </li>
+        </ul>
+        <p class="instrutor__tambem">
+          <span class="instrutor__tambem-rot">También en línea</span>
+          <span class="chip"><i class="ponto-vivo" aria-hidden="true"></i>Checkout de Upward</span>
+          <span class="chip"><i class="ponto-vivo" aria-hidden="true"></i>Seguimiento de ventas</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- =============================================================================
+     08 / PARA QUEM É (paraquem)
+     Cabeçalho em 2 colunas (título; texto e botão para a oferta). Embaixo, dois
+     arquivos abertos num editor, lado a lado e com pesos diferentes:
+       requisitos.md      → "É para você se…", aceso, caixas violeta que se marcam
+                            uma a uma (a barra de status conta 0/4 → 4/4);
+       fora-do-escopo.md  → "Não é para você se…", recuado e apagado, com traço e
+                            texto tachado de leve.
+     Sem JS ou com movimento reduzido: tudo marcado e visível.
+     ============================================================================= -->
+<section class="secao paraquem" id="paraquem" aria-labelledby="paraquem-titulo">
+  <span class="paraquem__luz" aria-hidden="true"></span>
+
+  <div class="container">
+    <header class="cabeca paraquem__cabeca">
+      <p class="rotulo">Para quién es</p>
+      <h2 class="titulo" id="paraquem-titulo" data-split="palavras">Hecho para quien <em>quiere construir.</em></h2>
+      <div class="cabeca__texto">
+        <p class="texto" data-reveal>
+          No necesitas saber programar: el código lo escribe la IA. Lo que aprendes es a dirigirla, diciendo lo que
+          quieres, revisando y ajustando hasta que el sistema quede listo.
+        </p>
+        <a class="btn btn--primario" href="#oferta" data-magnetico="0.2" data-reveal data-reveal-delay="0.1">
+          <span class="btn__rotulo">Quiero construir mi sistema</span>
+          <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+        </a>
+      </div>
+    </header>
+
+    <div class="paraquem__mesa">
+      <!-- requisitos.md: é para você (com a luz no chão) -->
+      <div class="paraquem__palco">
+        <span class="paraquem__chao" aria-hidden="true"></span>
+        <article class="janela spot paraquem__arquivo paraquem__arquivo--sim" aria-labelledby="paraquem-sim">
+          <div class="janela__barra paraquem__barra" aria-hidden="true">
+            <i></i><i></i><i></i>
+            <span class="paraquem__aba">
+              <svg class="paraquem__md" viewBox="0 0 22 14"><rect x=".75" y=".75" width="20.5" height="12.5" rx="2.5" /><path d="M4 10V4l2.5 3L9 4v6M15 4v6M12.5 7.6 15 10l2.5-2.4" /></svg>
+              requisitos.md
+            </span>
+            <span class="paraquem__caminho">~/mi-sistema</span>
+          </div>
+
+          <div class="paraquem__doc">
+            <h3 class="paraquem__h" id="paraquem-sim">
+              <span class="paraquem__ln" aria-hidden="true">1</span>
+              <span class="paraquem__h-txt"><span class="paraquem__hash" aria-hidden="true">##</span> Es para ti si…</span>
+            </h3>
+            <ul class="paraquem__lista">
+              <li class="paraquem__item">
+                <span class="paraquem__ln" aria-hidden="true">2</span>
+                <span class="paraquem__caixa" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.6 8.4 6.6 11.3 12.5 4.7" /></svg></span>
+                <p>ya haces páginas o prestas servicios digitales y quieres <strong>cobrar por sistemas</strong>, no solo por páginas;</p>
+              </li>
+              <li class="paraquem__item">
+                <span class="paraquem__ln" aria-hidden="true">3</span>
+                <span class="paraquem__caixa" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.6 8.4 6.6 11.3 12.5 4.7" /></svg></span>
+                <p>tienes la idea de un sistema y quieres <strong>hacerla realidad</strong> sin depender de un programador;</p>
+              </li>
+              <li class="paraquem__item">
+                <span class="paraquem__ln" aria-hidden="true">4</span>
+                <span class="paraquem__caixa" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.6 8.4 6.6 11.3 12.5 4.7" /></svg></span>
+                <p>quieres construir <strong>tu propio SaaS</strong>, un área de miembros, un CRM o las herramientas de tu negocio;</p>
+              </li>
+              <li class="paraquem__item">
+                <span class="paraquem__ln" aria-hidden="true">5</span>
+                <span class="paraquem__caixa" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3.6 8.4 6.6 11.3 12.5 4.7" /></svg></span>
+                <p>quieres dominar las cuatro partes de un sistema: <strong>front-end, back-end, pagos y automatización</strong>.</p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="paraquem__status" aria-hidden="true">
+            <span class="paraquem__pips"><i></i><i></i><i></i><i></i></span>
+            <span class="paraquem__conta-txt"><b class="paraquem__conta">4</b>/4 marcados</span>
+            <span class="paraquem__status-dir">Markdown</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- fora-do-escopo.md: não é para você -->
+      <article class="janela paraquem__arquivo paraquem__arquivo--nao" aria-labelledby="paraquem-nao">
+        <div class="janela__barra paraquem__barra" aria-hidden="true">
+          <i></i><i></i><i></i>
+          <span class="paraquem__aba">
+            <svg class="paraquem__md" viewBox="0 0 22 14"><rect x=".75" y=".75" width="20.5" height="12.5" rx="2.5" /><path d="M4 10V4l2.5 3L9 4v6M15 4v6M12.5 7.6 15 10l2.5-2.4" /></svg>
+            fuera-del-alcance.md
+          </span>
+        </div>
+
+        <div class="paraquem__doc">
+          <h3 class="paraquem__h" id="paraquem-nao">
+            <span class="paraquem__ln" aria-hidden="true">1</span>
+            <span class="paraquem__h-txt"><span class="paraquem__hash" aria-hidden="true">##</span> No es para ti si…</span>
+          </h3>
+          <ul class="paraquem__lista">
+            <li class="paraquem__item">
+              <span class="paraquem__ln" aria-hidden="true">2</span>
+              <span class="paraquem__traco" aria-hidden="true"></span>
+              <p>quieres dinero rápido sin construir nada;</p>
+            </li>
+            <li class="paraquem__item">
+              <span class="paraquem__ln" aria-hidden="true">3</span>
+              <span class="paraquem__traco" aria-hidden="true"></span>
+              <p>esperas que la IA haga todo sola, en segundos, sin que revises nada;</p>
+            </li>
+            <li class="paraquem__item">
+              <span class="paraquem__ln" aria-hidden="true">4</span>
+              <span class="paraquem__traco" aria-hidden="true"></span>
+              <p>quieres aprender programación tradicional, línea por línea.</p>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+      <!-- ================= OFERTA · 09 =================
+     O ponto mais iluminado da página: um feixe de luz desce do título e acende o cartão de preço.
+     Cartão em duas colunas (o que entra × preço); no celular o preço vem primeiro.
+     Só o botão do cartão tem data-checkout (o main.js põe o href do config.js: a oferta de R$ 997; com ?cupom=ALUNODDS, o preço de aluno).
+     Valores em data-oferta="vezes|parcela|avista" (config.js). O cartão fica em .oferta__janela; o funil mede
+     o bloco do preço (.oferta__preco ≥ 50% na tela, a mesma régua do WDF). -->
+<section class="secao oferta" id="oferta" aria-labelledby="oferta-titulo">
+  <div class="oferta__fundo" aria-hidden="true">
+    <div class="grade-fundo oferta__grade"></div>
+    <span class="luz oferta__luz"></span>
+  </div>
+
+  <div class="container">
+    <header class="cabeca cabeca--centro oferta__cabeca">
+      <p class="rotulo">Oferta</p>
+      <h2 id="oferta-titulo" class="titulo oferta__titulo" data-split="palavras">Tu primer sistema <em>empieza aquí.</em></h2>
+    </header>
+
+    <div class="oferta__feixe" aria-hidden="true">
+      <span class="oferta__feixe-linha"></span>
+      <span class="oferta__feixe-no"></span>
+    </div>
+
+    <div class="oferta__janela">
+      <article class="oferta__cartao spot" aria-labelledby="oferta-nome" data-reveal>
+        <span class="oferta__borda" aria-hidden="true"></span>
+        <span class="oferta__brilho" aria-hidden="true"></span>
+
+        <div class="oferta__conteudo">
+          <div class="oferta__produto">
+            <p class="oferta__nome" id="oferta-nome">Desarrollo de Sistemas con IA</p>
+            <p class="oferta__autor">Entrenamiento con Tom Melo · Upward Academy</p>
+          </div>
+
+          <ul class="oferta__itens">
+            <li class="oferta__item">
+              <span class="oferta__check" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m5.8 10.3 2.7 2.7 5.7-5.9" /></svg></span>
+              <div class="oferta__item-corpo">
+                <p class="oferta__item-titulo">4 módulos y 18 clases disponibles</p>
+                <p class="oferta__item-texto">Del primer sistema al área de miembros con pagos. SaaS y CRM se suman a tu acceso cuando se lancen.</p>
+                <ul class="oferta__capas" aria-hidden="true">
+                  <li><img src="/dds-es/assets/capa-01-vibe-coding-360-DQyAA-fn.webp" alt="" width="360" height="573" loading="lazy" decoding="async" /></li>
+                  <li><img src="/dds-es/assets/capa-02-primeiro-sistema-360-NO5CINic.webp" alt="" width="360" height="573" loading="lazy" decoding="async" /></li>
+                  <li><img src="/dds-es/assets/capa-03-configuracoes-360-BhfH48io.webp" alt="" width="360" height="573" loading="lazy" decoding="async" /></li>
+                  <li><img src="/dds-es/assets/capa-04-area-de-membros-360-0yttWmZ4.webp" alt="" width="360" height="573" loading="lazy" decoding="async" /></li>
+                  <li class="oferta__capa-breve"><img src="/dds-es/assets/capa-05-saas-360-Cq_ZAPzH.webp" alt="" width="360" height="573" loading="lazy" decoding="async" /></li>
+                  <li class="oferta__capa-breve"><img src="/dds-es/assets/capa-06-crm-360-BE2ZjLQj.webp" alt="" width="360" height="573" loading="lazy" decoding="async" /></li>
+                </ul>
+              </div>
+            </li>
+            <li class="oferta__item">
+              <span class="oferta__check" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m5.8 10.3 2.7 2.7 5.7-5.9" /></svg></span>
+              <div class="oferta__item-corpo">
+                <p class="oferta__item-titulo">Las 7 skills para Claude</p>
+                <p class="oferta__item-texto">Alcance, interfaz, pagos, checkout, seguridad, protección de datos y gamificación.</p>
+              </div>
+            </li>
+            <li class="oferta__item">
+              <span class="oferta__check" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m5.8 10.3 2.7 2.7 5.7-5.9" /></svg></span>
+              <div class="oferta__item-corpo">
+                <p class="oferta__item-titulo">Bono: reuniones reales con clientes</p>
+                <p class="oferta__item-texto">Cómo conduzco un proyecto, desde la primera conversación hasta dejar todo alineado.</p>
+              </div>
+            </li>
+            <li class="oferta__item">
+              <span class="oferta__check" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="m5.8 10.3 2.7 2.7 5.7-5.9" /></svg></span>
+              <div class="oferta__item-corpo">
+                <p class="oferta__item-titulo">Acceso de por vida, liberado al instante</p>
+                <p class="oferta__item-texto">En el área de miembros de Upward, en cuanto se confirma el pago.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="oferta__preco">
+          <span class="oferta__divisor" aria-hidden="true"></span>
+          <span class="oferta__selo"><span class="ponto-vivo ponto-vivo--acento" aria-hidden="true"></span>Acceso inmediato</span>
+
+          <p class="oferta__valor">
+            <span class="oferta__vezes" data-oferta="vezes">Pago único de</span>
+            <span class="oferta__parcela" data-oferta="parcela">US$ 197</span>
+          </p>
+          <p class="oferta__avista" data-oferta="avista">y acceso de por vida</p>
+          <p class="oferta__pagamento">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.5" /><path d="M5.5 7V5.2a2.5 2.5 0 0 1 5 0V7" /></svg>
+            Tarjeta, PayPal y más · pago seguro
+          </p>
+
+          <a class="btn btn--primario btn--grande oferta__botao" href="#oferta" data-checkout="oferta">
+            <span class="btn__rotulo">Quiero empezar ahora</span>
+            <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+          </a>
+
+          <p class="oferta__garantia">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 19 6v5.4c0 4.3-2.9 7.9-7 9.4-4.1-1.5-7-5.1-7-9.4V6l7-2.8Z" /><path d="m9 12.1 2.1 2.1 4-4.2" /></svg>
+            <span><strong>7 días de garantía.</strong> Si no es para ti, te devolvemos el 100%.</span>
+          </p>
+
+          <div class="oferta__ancora">
+            <p class="oferta__ancora-rotulo">Para comparar</p>
+            <p class="oferta__ancora-valor">US$ 3.000–5.500</p>
+            <p class="oferta__ancora-texto">es lo que cobro a un cliente en Brasil por un sistema a medida.<span class="oferta__ancora-extra"> Aquí aprendes a construir los tuyos.</span></p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+      <!-- ================= GARANTIA · 10 =================
+     Selo circular: o texto "7 DIAS · 100% DE VOLTA ·" gira devagar em volta (SVG textPath),
+     7 arcos (um por dia) acendem um a um e o "7" fica no centro, num disco de vidro.
+     A rolagem dá um giro a mais no selo; no computador ele inclina com o cursor.
+     Movimento reduzido: tudo aceso e parado. -->
+<section class="secao garantia" id="garantia" aria-labelledby="garantia-titulo">
+  <div class="garantia__fundo" aria-hidden="true">
+    <span class="luz garantia__luz"></span>
+  </div>
+
+  <div class="container garantia__grade">
+    <div class="garantia__palco">
+      <div class="garantia__aneis" aria-hidden="true"><i></i><i></i><i></i></div>
+
+      <div class="garantia__selo" role="img" aria-label="Sello: 7 días de garantía, te devolvemos el 100% del valor" data-tilt="6">
+        <div class="garantia__giro">
+          <svg class="garantia__camada garantia__texto-anel" viewBox="0 0 440 440" aria-hidden="true">
+            <defs>
+              <path id="garantia-circulo" d="M220 220m-190 0a190 190 0 1 1 380 0a190 190 0 1 1-380 0" />
+            </defs>
+            <circle class="garantia__aro" cx="220" cy="220" r="214" />
+            <text class="garantia__letras">
+              <textPath href="#garantia-circulo" textLength="1190" lengthAdjust="spacing">7 DÍAS <tspan class="garantia__ponto">·</tspan> REEMBOLSO 100% <tspan class="garantia__ponto">·</tspan> 7 DÍAS <tspan class="garantia__ponto">·</tspan> REEMBOLSO 100% <tspan class="garantia__ponto">·</tspan> 7 DÍAS <tspan class="garantia__ponto">·</tspan> REEMBOLSO 100% <tspan class="garantia__ponto">·</tspan></textPath>
+            </text>
+          </svg>
+        </div>
+
+        <svg class="garantia__camada garantia__mostrador" viewBox="0 0 440 440" aria-hidden="true">
+          <circle class="garantia__aro-interno" cx="220" cy="220" r="170" />
+          <path class="garantia__marcas" d="M233.6 64.59L234.12 58.62M247.09 66.37L248.13 60.46M260.38 69.32L261.93 63.52M273.36 73.41L275.41 67.77M285.93 78.62L288.46 73.18M298 84.9L301 79.7M309.48 92.21L312.92 87.3M320.27 100.5L324.13 95.9M339.5 119.73L344.1 115.87M347.79 130.52L352.7 127.08M355.1 142L360.3 139M361.38 154.07L366.82 151.54M366.59 166.64L372.23 164.59M370.68 179.62L376.48 178.07M373.63 192.91L379.54 191.87M375.41 206.4L381.38 205.88M375.41 233.6L381.38 234.12M373.63 247.09L379.54 248.13M370.68 260.38L376.48 261.93M366.59 273.36L372.23 275.41M361.38 285.93L366.82 288.46M355.1 298L360.3 301M347.79 309.48L352.7 312.92M339.5 320.27L344.1 324.13M320.27 339.5L324.13 344.1M309.48 347.79L312.92 352.7M298 355.1L301 360.3M285.93 361.38L288.46 366.82M273.36 366.59L275.41 372.23M260.38 370.68L261.93 376.48M247.09 373.63L248.13 379.54M233.6 375.41L234.12 381.38M206.4 375.41L205.88 381.38M192.91 373.63L191.87 379.54M179.62 370.68L178.07 376.48M166.64 366.59L164.59 372.23M154.07 361.38L151.54 366.82M142 355.1L139 360.3M130.52 347.79L127.08 352.7M119.73 339.5L115.87 344.1M100.5 320.27L95.9 324.13M92.21 309.48L87.3 312.92M84.9 298L79.7 301M78.62 285.93L73.18 288.46M73.41 273.36L67.77 275.41M69.32 260.38L63.52 261.93M66.37 247.09L60.46 248.13M64.59 233.6L58.62 234.12M64.59 206.4L58.62 205.88M66.37 192.91L60.46 191.87M69.32 179.62L63.52 178.07M73.41 166.64L67.77 164.59M78.62 154.07L73.18 151.54M84.9 142L79.7 139M92.21 130.52L87.3 127.08M100.5 119.73L95.9 115.87M119.73 100.5L115.87 95.9M130.52 92.21L127.08 87.3M142 84.9L139 79.7M154.07 78.62L151.54 73.18M166.64 73.41L164.59 67.77M179.62 69.32L178.07 63.52M192.91 66.37L191.87 60.46M206.4 64.59L205.88 58.62" />
+          <path class="garantia__marcas garantia__marcas--maiores" d="M220 70L220 58M326.07 113.93L334.55 105.45M370 220L382 220M326.07 326.07L334.55 334.55M220 370L220 382M113.93 326.07L105.45 334.55M70 220L58 220M113.93 113.93L105.45 105.45" />
+          <g class="garantia__trilhos">
+            <path d="M227.22 82.19A138 138 0 0 1 323.24 128.43" />
+            <path d="M332.25 139.72A138 138 0 0 1 355.96 243.62" />
+            <path d="M352.75 257.71A138 138 0 0 1 286.3 341.03" />
+            <path d="M273.29 347.3A138 138 0 0 1 166.71 347.3" />
+            <path d="M153.7 341.03A138 138 0 0 1 87.25 257.71" />
+            <path d="M84.04 243.62A138 138 0 0 1 107.75 139.72" />
+            <path d="M116.76 128.43A138 138 0 0 1 212.78 82.19" />
+          </g>
+          <g class="garantia__dias">
+            <g class="garantia__dia"><path class="garantia__dia-halo" d="M227.22 82.19A138 138 0 0 1 323.24 128.43" /><path class="garantia__dia-nucleo" d="M227.22 82.19A138 138 0 0 1 323.24 128.43" /></g>
+            <g class="garantia__dia"><path class="garantia__dia-halo" d="M332.25 139.72A138 138 0 0 1 355.96 243.62" /><path class="garantia__dia-nucleo" d="M332.25 139.72A138 138 0 0 1 355.96 243.62" /></g>
+            <g class="garantia__dia"><path class="garantia__dia-halo" d="M352.75 257.71A138 138 0 0 1 286.3 341.03" /><path class="garantia__dia-nucleo" d="M352.75 257.71A138 138 0 0 1 286.3 341.03" /></g>
+            <g class="garantia__dia"><path class="garantia__dia-halo" d="M273.29 347.3A138 138 0 0 1 166.71 347.3" /><path class="garantia__dia-nucleo" d="M273.29 347.3A138 138 0 0 1 166.71 347.3" /></g>
+            <g class="garantia__dia"><path class="garantia__dia-halo" d="M153.7 341.03A138 138 0 0 1 87.25 257.71" /><path class="garantia__dia-nucleo" d="M153.7 341.03A138 138 0 0 1 87.25 257.71" /></g>
+            <g class="garantia__dia"><path class="garantia__dia-halo" d="M84.04 243.62A138 138 0 0 1 107.75 139.72" /><path class="garantia__dia-nucleo" d="M84.04 243.62A138 138 0 0 1 107.75 139.72" /></g>
+            <g class="garantia__dia"><path class="garantia__dia-halo" d="M116.76 128.43A138 138 0 0 1 212.78 82.19" /><path class="garantia__dia-nucleo" d="M116.76 128.43A138 138 0 0 1 212.78 82.19" /></g>
+          </g>
+        </svg>
+
+        <div class="garantia__camada garantia__disco" aria-hidden="true">
+          <span class="garantia__sete">7</span>
+          <span class="garantia__legenda">días de garantía</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="garantia__texto">
+      <h2 id="garantia-titulo" class="titulo" data-split="palavras">7 días para <em>tener certeza.</em></h2>
+      <p class="texto texto--lead" data-reveal>Entra, mira las clases, instala las skills. Si sientes que no es para ti, solo tienes que pedir el reembolso dentro de los 7 días: recibes <strong>el 100% de tu dinero de vuelta</strong>.</p>
+      <div class="garantia__acoes" data-reveal data-reveal-delay="0.1">
+        <a class="btn btn--secundario garantia__botao" href="#oferta">
+          <span class="btn__rotulo">Empezar con garantía</span>
+          <svg class="garantia__seta" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <!-- ================= DÚVIDAS · 11 =================
+     Acordeão fino com <details>/<summary> (acessível sem JS). No computador, 2 colunas:
+     o título fica preso à esquerda enquanto as perguntas passam; o contato vem embaixo delas. O duvidas.js anima a resposta
+     (opacidade e deslize) e fecha a anterior ao abrir outra. -->
+<section class="secao duvidas" id="duvidas" aria-labelledby="duvidas-titulo">
+  <div class="container duvidas__grade">
+    <header class="duvidas__cabeca">
+      <h2 id="duvidas-titulo" class="titulo" data-split="palavras">Antes de <em>que entres.</em></h2>
+      <p class="texto">Respuestas directas sobre las herramientas, el acceso, el pago, lo que ya está disponible y la garantía.</p>
+    </header>
+
+    <div class="duvidas__lista" data-reveal>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Necesito saber programar?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>No. Aprendes a dirigir la IA: decirle lo que quieres, revisar el resultado y pedirle los ajustes. El código lo escribe la IA.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Qué herramientas voy a usar?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>Claude Code, Supabase, Vercel y Lovable. El primer módulo presenta cada una y hace contigo las configuraciones iniciales, desde cero.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Las herramientas tienen costo?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>Algunas tienen plan gratuito para empezar; la IA requiere una suscripción. En el módulo 1 te muestro qué contratar y cuándo.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Por cuánto tiempo tengo acceso?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>El acceso es de por vida, con las clases nuevas que se agreguen. Puedes verlo a tu ritmo y volver a las clases siempre que lo necesites.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿El curso ya está completo?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>Hoy son 4 módulos y 18 clases disponibles, del primer sistema al área de miembros con pagos. Los módulos “Modelo de negocio con SaaS” y “Construyendo un CRM” y algunas clases de los módulos 2 y 3 están marcados como “próximamente”: se suman a tu acceso en cuanto se lancen.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Cómo funciona la garantía?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>Tienes 7 días para probar. Si sientes que no es para ti, pide el reembolso dentro de ese plazo por el soporte de Hotmart y recibes el 100% de tu dinero de vuelta.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Qué son las skills?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>Son 7 skills que instalas en Claude. Cada una hace una parte del trabajo como lo haría un especialista: el alcance del proyecto, pantallas con aspecto de producto caro, la conexión con el pago, tu propio checkout con Asaas, la auditoría de seguridad, los documentos de privacidad y protección de datos, y la gamificación del área de miembros.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Sirve para vender sistemas a clientes?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>Sí, es lo que hago: hace más de 6 años que creo páginas, videos y sistemas para clientes reales. En el bono ves reuniones reales mías con clientes, desde la primera conversación hasta dejar todo alineado. El curso no promete ganancias: enseña a construir y muestra cómo se conduce un proyecto.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Sirve si todavía no tengo clientes?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>Sí. Puedes crear tu propio sistema primero, para tu negocio o para venderlo por suscripción.</p>
+        </div>
+      </details>
+      <details class="duvidas__item">
+        <summary class="duvidas__pergunta"><span class="duvidas__linha"><span>¿Cómo recibo el acceso?</span><span class="duvidas__icone" aria-hidden="true"></span></span></summary>
+        <div class="duvidas__resposta">
+          <p>Al instante. Pagas por Hotmart, en dólares, con tarjeta, PayPal o medios de pago locales. En cuanto se confirma el pago, recibes el acceso por correo y las clases quedan liberadas en el área de miembros de Upward.</p>
+        </div>
+      </details>
+    </div>
+
+    <aside class="duvidas__contato cartao spot" aria-label="Contacto" data-reveal>
+      <p class="duvidas__contato-titulo">¿Todavía tienes dudas?</p>
+      <p class="duvidas__contato-texto">Habla conmigo por WhatsApp.</p>
+      <a class="duvidas__contato-link" href="https://api.whatsapp.com/send?phone=5588992349401&amp;text=Hola%2C%20me%20gustar%C3%ADa%20resolver%20dudas%20sobre%20el%20curso%20Desarrollo%20de%20Sistemas%20con%20IA" target="_blank" rel="noopener">
+        <span>Resolver dudas por WhatsApp</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+        <span class="sr-only">(se abre en una pestaña nueva)</span>
+      </a>
+    </aside>
+  </div>
+</section>
+
+      <!-- ================= FINAL · 12 =================
+     Chamada final: título grande centralizado (o da copy aprovada), o preço numa linha, um botão
+     (→ #oferta, sem data-checkout) e a linha de garantias. A luz violeta vem de baixo: um horizonte (arco aceso) que sobe com
+     a rolagem e um brilho que respira devagar. Movimento reduzido: tudo parado. -->
+<section class="secao final" id="final" aria-labelledby="final-titulo">
+  <div class="final__fundo" aria-hidden="true">
+    <div class="grade-fundo final__grade"></div>
+    <div class="final__ceu"></div>
+    <div class="final__horizonte"><span class="final__planeta"></span></div>
+  </div>
+
+  <div class="container final__conteudo">
+    <h2 id="final-titulo" class="titulo titulo--hero final__titulo" data-split="palavras">El próximo cliente no pedirá <em>solo un sitio web.</em></h2>
+    <p class="texto texto--lead final__texto" data-reveal>
+      El curso, las 7 skills y las reuniones reales con clientes. <span class="final__preco"><span data-oferta="vezes">Pago único de</span>&nbsp;<span data-oferta="parcela">US$ 197</span></span> <span data-oferta="avista">y acceso de por vida</span>.
+    </p>
+    <div class="final__acao" data-reveal data-reveal-delay="0.08">
+      <a class="btn btn--primario btn--grande final__botao" href="#oferta" data-magnetico="0.22">
+        <span class="btn__rotulo">Quiero construir mi sistema</span>
+        <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+      </a>
+    </div>
+    <ul class="garantias final__garantias" aria-label="Garantías" data-reveal data-reveal-delay="0.16">
+      <li><span data-oferta="garantia">7 días de garantía</span></li>
+      <li>Acceso inmediato</li>
+      <li><span data-oferta="acesso">Acceso de por vida</span></li>
+    </ul>
+  </div>
+</section>
+
+    </main>
+    <!-- RODAPÉ · discreto (sem palavra gigante da marca): logo, links legais e de suporte, o aviso de
+     responsabilidade e a identificação da empresa (como no rodapé do WDF). -->
+<footer class="rodape" id="rodape">
+  <div class="container">
+    <div class="rodape__topo">
+      <a class="rodape__marca" href="#abertura" aria-label="Upward Academy, volver arriba">
+        <img src="/dds-es/assets/upward-logo-DHPXwi1Z.svg" alt="" width="112" height="24" loading="lazy" decoding="async" />
+      </a>
+      <nav class="rodape__links" aria-label="Pie de página">
+        <a href="https://app.upwardacademy.com.br/termos?lang=es" target="_blank" rel="noopener">Términos de uso</a>
+        <a href="https://app.upwardacademy.com.br/privacidade?lang=es" target="_blank" rel="noopener">Política de privacidad</a>
+        <a href="https://api.whatsapp.com/send?phone=5588992349401&amp;text=Hola%2C%20necesito%20soporte%20con%20el%20curso%20Desarrollo%20de%20Sistemas%20con%20IA" target="_blank" rel="noopener">Soporte</a>
+      </nav>
+      <a class="rodape__subir" href="#abertura">
+        <span>Volver arriba</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" /></svg>
+      </a>
+    </div>
+    <p class="rodape__aviso">
+      Aviso de responsabilidad: el curso no promete ganancias. Los valores citados en la página son los que cobro a mis
+      clientes en Brasil. Cada persona obtiene resultados diferentes, que dependen de su dedicación y de su práctica.
+    </p>
+    <div class="rodape__base">
+      <p class="rodape__curso">Desarrollo de Sistemas con IA <span>· con Tom Melo</span></p>
+      <p class="rodape__direitos">© 2026 Upward Academy. Todos los derechos reservados.<span>Upward Creative Academy Ltda · CNPJ 41.911.178/0001-71 · Av. Monsenhor Melo, 569, Mucambo/CE</span></p>
+    </div>
+  </div>
+</footer>
+
+  </body>
+</html>
