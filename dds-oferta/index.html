@@ -46,8 +46,8 @@
     <title>Oferta única · Desenvolvimento de Sistemas com IA | Upward Academy</title>
     <link rel="icon" href="/dds-oferta/assets/upward-icone-DZdji3lB.svg" type="image/svg+xml" />
     <style>html{background:#07060d}</style>
-    <script type="module" crossorigin src="/dds-oferta/assets/index-D96vQXjJ.js"></script>
-    <link rel="stylesheet" crossorigin href="/dds-oferta/assets/index-C353tMTG.css">
+    <script type="module" crossorigin src="/dds-oferta/assets/index-B-cderel.js"></script>
+    <link rel="stylesheet" crossorigin href="/dds-oferta/assets/index-DY6_9P3A.css">
   </head>
   <body>
     <div class="aprovado" role="status">
@@ -249,36 +249,51 @@
               <p class="oferta__avista" data-u="avista" hidden>ou <b data-u="avista-valor">R$ 497</b> à vista</p>
               <p class="oferta__depois">Se quiser comprar depois, vai poder, mas pelo preço normal.</p>
 
+              <!-- forma de pagamento (03/12): uma caixa só, ACIMA do botão. Em cima, a forma que o "Sim" cobra
+                   (o cartão da compra, com as parcelas; ou o Pix, sem cartão salvo), marcada com o check.
+                   Embaixo, as trocas: cada linha leva direto para a outra forma (Pix na tela, cartão novo na área). -->
               <div class="pagamento" data-u="pagamento" hidden>
-                <!-- cartão: final + parcelas; Pix: só o valor -->
-                <p class="pagamento__cartao" data-u="cartao" hidden>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3" /><path d="M2.5 10h19M6 15h4" /></svg>
-                  <span>No cartão final <b data-u="final">0000</b></span>
-                </p>
-                <label class="pagamento__parcelas" data-u="parcelas-campo" hidden>
-                  <span class="sr-only">Parcelas</span>
-                  <select data-u="parcelas"></select>
-                </label>
-                <p class="pagamento__pix" data-u="pix-valor" hidden>
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 9-9 9-9-9z" /><path d="m8.5 12 3.5 3.5 3.5-3.5L12 8.5z" /></svg>
-                  <span data-u="pix-texto">R$ 497 no Pix</span>
-                </p>
+                <p class="pagamento__titulo" id="pagamento-titulo">Forma de pagamento</p>
+                <p class="oferta__erro" data-u="erro" role="alert" hidden></p>
+                <div class="metodos" role="group" aria-labelledby="pagamento-titulo">
+                  <div class="metodo metodo--atual metodo--cartao" data-u="cartao" hidden>
+                    <span class="metodo__texto">
+                      <span class="metodo__nome">Cartão final <b data-u="final">0000</b></span>
+                      <span class="metodo__sub">O mesmo da sua compra</span>
+                    </span>
+                    <label class="metodo__parcelas" data-u="parcelas-campo" hidden>
+                      <span class="sr-only">Parcelas</span>
+                      <select data-u="parcelas"></select>
+                    </label>
+                  </div>
+                  <div class="metodo metodo--atual metodo--pix" data-u="pix-valor" hidden>
+                    <span class="metodo__texto">
+                      <span class="metodo__nome">Pix</span>
+                      <span class="metodo__sub" data-u="pix-texto">R$ 497 no Pix</span>
+                    </span>
+                  </div>
+                  <!-- o texto deste vem do main.js ("Ver o Pix que já foi gerado"/"Pagar no Pix"): ícone e seta são do CSS -->
+                  <button class="metodo metodo--acao metodo--pix oferta__pix-btn" type="button" data-u="ir-pix" hidden>Pagar no Pix</button>
+                  <button class="metodo metodo--acao metodo--pix" type="button" data-u="prefiro-pix" hidden>
+                    <span class="metodo__texto"><span class="metodo__nome">Pagar no Pix</span></span>
+                  </button>
+                  <button class="metodo metodo--acao metodo--cartao-mais" type="button" data-u="outro-cartao" hidden>
+                    <span class="metodo__texto"><span class="metodo__nome">Usar outro cartão</span></span>
+                  </button>
+                  <!-- cartão novo (contrato v3): quem comprou no Pix (ou teve o cartão recusado) paga no cartão na área -->
+                  <button class="metodo metodo--acao metodo--cartao" type="button" data-u="cartao-novo" hidden>
+                    <span class="metodo__texto">
+                      <span class="metodo__nome">Pagar no cartão</span>
+                      <span class="metodo__sub metodo__ate" hidden></span>
+                    </span>
+                  </button>
+                </div>
               </div>
-
-              <p class="oferta__instrucao">É só clicar no botão abaixo e finalizar a sua compra.</p>
 
               <button class="btn btn--primario btn--grande oferta__botao" type="button" data-u="comprar">
                 <span class="btn__rotulo">Sim, quero adicionar</span>
                 <span class="btn__seta" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
               </button>
-              <p class="oferta__erro" data-u="erro" role="alert" hidden></p>
-              <button class="btn btn--secundario oferta__pix-btn" type="button" data-u="ir-pix" hidden>Pagar no Pix</button>
-              <!-- cartão novo (contrato v3): quem comprou no Pix paga no cartão; quem tem cartão salvo pode usar outro -->
-              <button class="btn btn--secundario oferta__cartao-novo" type="button" data-u="cartao-novo" hidden>Pagar no cartão</button>
-              <div class="oferta__outros-meios">
-                <button class="oferta__outro-meio" type="button" data-u="prefiro-pix" hidden>Prefiro pagar no Pix</button>
-                <button class="oferta__outro-meio" type="button" data-u="outro-cartao" hidden>Usar outro cartão</button>
-              </div>
 
               <p class="oferta__garantia">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2 19 6v5.4c0 4.3-2.9 7.9-7 9.4-4.1-1.5-7-5.1-7-9.4V6l7-2.8Z" /><path d="m9 12.1 2.1 2.1 4-4.2" /></svg>
@@ -288,19 +303,34 @@
 
             <!-- Pix: QR + copia e cola -->
             <div class="painel painel--pix">
+              <!-- no celular a pessoa paga no mesmo aparelho: o "copia e cola" vem antes do QR; no computador, o QR primeiro -->
               <p class="painel__titulo">Pague com Pix</p>
-              <p class="texto">Escaneie o QR ou copie o código. A tela atualiza sozinha quando o pagamento cair.</p>
-              <img class="pix__qr" data-u="pix-qr" alt="QR code do Pix" width="220" height="220" />
               <p class="pix__valor" data-u="pix-total"></p>
-              <div class="pix__copia">
-                <input type="text" readonly data-u="pix-codigo" aria-label="Código Pix copia e cola" />
-                <button class="btn btn--claro" type="button" data-u="copiar">Copiar código</button>
-              </div>
               <p class="pix__espera"><span class="ponto-vivo ponto-vivo--acento" aria-hidden="true"></span>Esperando o pagamento…</p>
-              <button class="oferta__outro-meio" type="button" data-u="voltar-cartao" hidden>Voltar para o cartão</button>
-              <button class="oferta__outro-meio" type="button" data-u="pix-cartao-novo" hidden>Prefiro pagar no cartão</button>
-              <p class="pix__nota" data-u="pix-nota" hidden>Ao pagar no cartão, o Pix gerado antes deixa de valer.</p>
+              <p class="texto pix__instrucao">Copie o código ou escaneie o QR. A tela atualiza sozinha quando o pagamento cair.</p>
+              <div class="pix__meios">
+                <div class="pix__copia">
+                  <input type="text" readonly data-u="pix-codigo" aria-label="Código Pix copia e cola" />
+                  <button class="btn btn--primario pix__copiar" type="button" data-u="copiar">Copiar código</button>
+                </div>
+                <img class="pix__qr" data-u="pix-qr" alt="QR code do Pix" width="220" height="220" />
+              </div>
               <p class="oferta__erro" data-u="pix-erro" role="alert" hidden></p>
+              <div class="pix__trocar">
+                <button class="metodo metodo--acao metodo--cartao metodo--solto" type="button" data-u="voltar-cartao" hidden>
+                  <span class="metodo__texto">
+                    <span class="metodo__nome">Voltar para o cartão</span>
+                    <span class="metodo__sub">Final <b class="metodo__final">0000</b></span>
+                  </span>
+                </button>
+                <button class="metodo metodo--acao metodo--cartao metodo--solto" type="button" data-u="pix-cartao-novo" hidden>
+                  <span class="metodo__texto">
+                    <span class="metodo__nome">Pagar no cartão</span>
+                    <span class="metodo__sub metodo__ate" hidden></span>
+                  </span>
+                </button>
+                <p class="pix__nota" data-u="pix-nota" hidden>Ao pagar no cartão, o Pix gerado antes deixa de valer.</p>
+              </div>
             </div>
 
             <!-- aprovado -->
