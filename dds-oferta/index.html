@@ -5,15 +5,37 @@
     <script>
       // O código de uso único chega no fragmento (#u=…). Ler e LIMPAR da barra antes de qualquer outra coisa,
       // para ele não ficar no histórico nem ir em referer. Guardado na aba (sessionStorage) para sobreviver a um F5.
+      // 03/12/2026 (pedido do dono): a oferta também fica no navegador (localStorage 'dds_upsell_v1': código, sessão,
+      // roleta e fim da oferta), para quem FECHA a aba e reabre /dds-oferta/ no mesmo navegador dentro das 24 h. Aqui
+      // só se LÊ o registro; quem grava é o main.js, depois que o servidor abre a oferta (código inválido nunca entra).
       (function () {
-        var c = '';
+        var c = '', K = 'dds_upsell_v1', rec = null, HEX = /^[0-9a-f]{64}$/, abaSemCodigo = false;
+        try {
+          rec = JSON.parse(localStorage.getItem(K) || 'null');
+          if (rec && !(rec.ate > Date.now() && HEX.test(rec.u || ''))) { localStorage.removeItem(K); rec = null; }
+        } catch (e) { rec = null; }
         try {
           var m = /(?:^|[#&])u=([^&]+)/.exec(location.hash || '');
           if (m) c = decodeURIComponent(m[1]);
           if (m) history.replaceState(null, '', location.pathname + location.search);
-          if (c) sessionStorage.setItem('dds_upsell_u', c);
-          else c = sessionStorage.getItem('dds_upsell_u') || '';
+          if (c) {
+            // código de outra compra nesta aba: a sessão e a roleta da anterior não valem para ele
+            if (sessionStorage.getItem('dds_upsell_u') !== c) { sessionStorage.removeItem('dds_upsell_s'); sessionStorage.removeItem('dds_upsell_roleta'); }
+            sessionStorage.setItem('dds_upsell_u', c);
+          } else c = sessionStorage.getItem('dds_upsell_u') || '';
         } catch (e) {}
+        // Aba sem código (fechou e reabriu) ou o mesmo código do registro (link de novo): o registro completa a aba.
+        if (rec && (!c || c === rec.u)) {
+          abaSemCodigo = !c;
+          c = rec.u;
+          try {
+            sessionStorage.setItem('dds_upsell_u', c);
+            if (!sessionStorage.getItem('dds_upsell_s') && HEX.test(rec.s || '')) sessionStorage.setItem('dds_upsell_s', rec.s);
+            if (rec.r) sessionStorage.setItem('dds_upsell_roleta', '1');
+            else if (abaSemCodigo) sessionStorage.removeItem('dds_upsell_roleta');
+          } catch (e) {}
+          if (HEX.test(rec.s || '')) window.__upsellSessao = rec.s;
+        }
         window.__upsellCodigo = c;
       })();
     </script>
@@ -24,7 +46,7 @@
     <title>Oferta única · Desenvolvimento de Sistemas com IA | Upward Academy</title>
     <link rel="icon" href="/dds-oferta/assets/upward-icone-DZdji3lB.svg" type="image/svg+xml" />
     <style>html{background:#07060d}</style>
-    <script type="module" crossorigin src="/dds-oferta/assets/index-y3zCSVaB.js"></script>
+    <script type="module" crossorigin src="/dds-oferta/assets/index-D96vQXjJ.js"></script>
     <link rel="stylesheet" crossorigin href="/dds-oferta/assets/index-C353tMTG.css">
   </head>
   <body>
